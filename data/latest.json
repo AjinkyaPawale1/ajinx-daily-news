@@ -1,128 +1,128 @@
 {
-  "date": "2026-11-28",
-  "displayDate": "Saturday, November 28, 2026",
+  "date": "2026-11-29",
+  "displayDate": "Sunday, November 29, 2026",
   "categories": {
     "us": {
       "label": "US News",
       "icon": "🇺🇸",
-      "subtitle": "Top domestic stories",
+      "subtitle": "Top domestic stories from the last 1–2 days",
       "articles": [
         {
-          "emoji": "⚖️",
-          "title": "Supreme Court to review whether assault-weapons bans violate the Second Amendment",
+          "emoji": "🛍️",
+          "title": "US shoppers spend billions during Black Friday deal hunt",
           "bullets": [
-            "The court agreed to hear challenges to state assault-weapons restrictions.",
-            "The Trump administration argues the bans are unconstitutional.",
-            "The case could reshape gun regulations nationwide."
+            "Black Friday spending remained strong as consumers searched for discounts.",
+            "Retailers leaned on promotions across electronics, apparel and household goods.",
+            "The shopping weekend is a key test of holiday demand."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/769ef245e755e5999d220a74253ff3d6"
+          "source": "AP",
+          "url": "https://apnews.com/article/202af21d2cc7899131eaf7ecbf171b1b"
         },
         {
-          "emoji": "🏛️",
-          "title": "Trump sticks to agenda after midterm rebuke",
+          "emoji": "⛈️",
+          "title": "Thanksgiving storm leaves flooding, outages and travel disruption",
           "bullets": [
-            "AP reports Trump is doubling down after Democratic midterm gains.",
-            "Democrats won majorities in both the House and Senate.",
-            "Analysts described the result as a broad national repudiation."
+            "Heavy rain and wind hit parts of the eastern United States.",
+            "Flooding disrupted roads, rail lines and coastal communities.",
+            "Power outages declined after peaking during the holiday storm."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/89678e61440def22506dff48bcdee301"
-        },
-        {
-          "emoji": "🌧️",
-          "title": "Thanksgiving storms bring flooding, wind and widespread power outages",
-          "bullets": [
-            "Heavy rain and winds hit much of the United States.",
-            "More than 900,000 customers lost power Thursday evening.",
-            "Trump signed a Florida disaster declaration after earlier flooding."
-          ],
-          "source": "Associated Press",
+          "source": "AP",
           "url": "https://apnews.com/article/e8bc9bc454c933dacffe89b1139c4d3c"
         },
         {
-          "emoji": "🛍️",
-          "title": "Black Friday shoppers turn out despite inflation and bad weather",
+          "emoji": "🚢",
+          "title": "US military disables another vessel near Iran blockade zone",
           "bullets": [
-            "Shoppers visited malls and stores after Thanksgiving meals.",
-            "Some used AI tools to compare discounts and deals.",
-            "Mall of America reported stronger first-hour attendance than last year."
+            "The US military reported action against a ship in the Gulf of Oman.",
+            "Officials said the vessel tried to breach a naval blockade on Iranian ports.",
+            "The incident adds to tensions around shipping routes near Iran."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/21e10113de5d5941024b3220bec29433"
+          "source": "AP News Summary",
+          "url": "https://tmneeste.producer.immergo.tv/story/370532142/ap-news-summary-at-210-am-est-1"
         },
         {
-          "emoji": "🔐",
-          "title": "US Air Force cloud breach prompts Cyber Command damage review",
+          "emoji": "🏛️",
+          "title": "Colorado Republican holds seat after difficult GOP midterm showing",
           "bullets": [
-            "Reuters reported hackers breached the Air Force’s Cloud One platform.",
-            "US Cyber Command began assessing potential damage.",
-            "Application updates and migrations were reportedly halted."
+            "Rep. Jeff Hurd emerged as a rare Colorado Republican success story.",
+            "Republicans faced losses across the state’s congressional delegation.",
+            "Hurd emphasized a low-drama, work-focused political approach."
           ],
-          "source": "Reuters / Wikipedia current-events index",
-          "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States"
+          "source": "AP",
+          "url": "https://apnews.com/article/dad8e779f9b128942ea1c7a3beffad0a"
+        },
+        {
+          "emoji": "✈️",
+          "title": "Post-Thanksgiving travel expected to test airports and roads",
+          "bullets": [
+            "Travel projections pointed to heavy Sunday return traffic.",
+            "Airports prepared for one of the holiday period’s busiest days.",
+            "Weather disruptions remained a concern after the Thanksgiving storm."
+          ],
+          "source": "Reuters / The Wall Street Journal",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/mi_th/2026-11-21/front-page.pdf"
         }
       ]
     },
     "global": {
       "label": "Global",
       "icon": "🌍",
-      "subtitle": "Top worldwide stories",
+      "subtitle": "Major worldwide developments",
       "articles": [
         {
-          "emoji": "🇺🇦",
-          "title": "Zelenskyy urges US to pressure Putin over Ukraine war",
+          "emoji": "🕊️",
+          "title": "Israeli military kills Palestinian in occupied West Bank",
           "bullets": [
-            "Zelenskyy called for stronger US pressure on Putin.",
-            "He questioned Trump’s description of Putin as a “friend.”",
-            "The war is nearing its fifth year since Russia’s invasion."
+            "AP reported a Palestinian was killed in the occupied West Bank.",
+            "The incident came amid continuing violence across the region.",
+            "The story was part of AP’s latest Middle East coverage."
           ],
-          "source": "Associated Press summary via News Channel Nebraska",
-          "url": "https://metro.newschannelnebraska.com/story/370531915/ap-news-summary-at-1238-am-est-1"
+          "source": "AP",
+          "url": "https://apnews.com/article/3c8ad3d80773d80de6ed5968ae912c75"
         },
         {
-          "emoji": "🚢",
-          "title": "US military says it disabled another ship trying to breach Mideast blockade",
+          "emoji": "🛡️",
+          "title": "Pakistan to send troops to Saudi Arabia after Houthi attacks",
           "bullets": [
-            "The US military reported another interdiction in the Mideast.",
-            "The ship was described as trying to breach a blockade.",
-            "The update came amid continuing regional tensions."
+            "Pakistan’s military announced a deployment to Saudi Arabia.",
+            "Officials said troops will help strengthen Saudi defenses.",
+            "The move follows repeated attacks by Yemen’s Houthi rebels."
           ],
-          "source": "Associated Press summary via News Channel Nebraska",
-          "url": "https://metro.newschannelnebraska.com/story/370531915/ap-news-summary-at-1238-am-est-1"
+          "source": "AP",
+          "url": "https://apnews.com/article/581f201c5b710f57282ba1965c81b68a"
         },
         {
-          "emoji": "🇫🇷",
-          "title": "Former French Prime Minister Dominique de Villepin returns to politics",
+          "emoji": "🇨🇭",
+          "title": "Swiss voters poised to loosen arms export rules",
           "bullets": [
-            "De Villepin is re-entering French politics at age 73.",
-            "He is seeking to block Marine Le Pen’s presidential path.",
-            "The move adds a new figure to France’s political contest."
+            "Early results showed support for easing Swiss weapons-export restrictions.",
+            "The vote tested Switzerland’s neutrality debate.",
+            "Switzerland remains a notable arms supplier in global rankings."
           ],
-          "source": "Associated Press summary via News Channel Nebraska",
-          "url": "https://metro.newschannelnebraska.com/story/370531915/ap-news-summary-at-1238-am-est-1"
+          "source": "AP",
+          "url": "https://apnews.com/article/b8922fa3c149e88220398332bcce50e0"
         },
         {
-          "emoji": "🇪🇺",
-          "title": "EU leaders wrestle over long-term budget and Ukraine financing",
+          "emoji": "🇰🇷",
+          "title": "South Korea’s Lee says North Korea-China summit is desirable",
           "bullets": [
-            "EU leaders debated the bloc’s 2028–2034 budget proposal.",
-            "They also discussed future financing for Ukraine.",
-            "The seven-year budget requires unanimous approval from all 27 members."
+            "South Korea’s leader addressed prospects for a North Korea-China summit.",
+            "He said such a meeting would be desirable but hard to predict.",
+            "The remarks came amid continuing regional diplomacy concerns."
           ],
-          "source": "Reuters via Gulf Times",
-          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/11/27/main-20261127-1-1795728851.pdf?ts=1795728851"
+          "source": "Reuters via StreetInsider",
+          "url": "https://www.streetinsider.com/Reuters/Morning%2BBid"
         },
         {
-          "emoji": "🌊",
-          "title": "Strengthening El Niño brings early effects across regions",
+          "emoji": "🇪🇸",
+          "title": "Spain holds general election",
           "bullets": [
-            "Time reported this El Niño is among the strongest on record.",
-            "Warm oceans are influencing weather and coastal conditions.",
-            "NOAA expects a wetter southern US winter in affected areas."
+            "Spain’s 2026 general election was held on November 29.",
+            "The vote drew international attention across European politics.",
+            "Results were expected to shape Spain’s next government."
           ],
-          "source": "Time",
-          "url": "https://time.com/article/2026/11/25/el-ni-o-is-strengthening-here-s-where-its-effects-are-already-showing-up/"
+          "source": "Wikipedia current-events aggregation",
+          "url": "https://en.wikipedia.org/wiki/2026"
         }
       ]
     },
@@ -132,59 +132,59 @@
       "subtitle": "Top stories from India",
       "articles": [
         {
+          "emoji": "🚗",
+          "title": "Thirteen killed as SUV crashes into heavy vehicle in Jharkhand",
+          "bullets": [
+            "A deadly road accident was reported in Jharkhand’s Ramgarh district.",
+            "Indian Express reported 13 fatalities in the SUV collision.",
+            "Prime Minister Narendra Modi announced ex-gratia assistance."
+          ],
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-29-november-2026-jharkhand-ramgarh-road-accident-pm-modi-ex-gratia-rahul-gandhi-sheikh-hasina-10983026/lite/"
+        },
+        {
           "emoji": "🗳️",
-          "title": "Kharge calls INDIA bloc meeting on delimitation",
+          "title": "INDIA bloc leaders rush to meet Stalin over delimitation bill",
           "bullets": [
-            "Mallikarjun Kharge called a meeting of INDIA bloc parties.",
-            "Delimitation is listed as a key discussion issue.",
-            "Supriya Sule was reported likely to skip the meeting."
+            "Opposition leaders sought talks with Tamil Nadu Chief Minister M.K. Stalin.",
+            "The meeting focused on the delimitation bill debate.",
+            "The issue has drawn concern from southern political leaders."
           ],
-          "source": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/breaking-news-live-updates-28-november-2026-india-bloc-meeting-punjab-up-elections-delimitation-aqi-kerala-deepam-row-accident-10981877/"
+          "source": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/india-news/ht-evening-news-brief-november-29-india-bloc-leaders-meet-mk-stalin-over-delimitation-bill-sheikh-hasina-bangladesh-return-ramayana-dhruv-jurel-101795954953729.html"
         },
         {
-          "emoji": "⛓️",
-          "title": "Eight Andhra families rescued from alleged bonded labour in Telangana",
+          "emoji": "🎤",
+          "title": "Modi addresses Bhupen Hazarika centenary finale in Delhi",
           "bullets": [
-            "The Indian Express reported the rescue in its live updates.",
-            "The families were from Andhra Pradesh.",
-            "Authorities treated the case as alleged bonded labour."
+            "Prime Minister Modi attended the centenary finale for Bhupen Hazarika.",
+            "The event was held in Delhi on Sunday.",
+            "The programme celebrated Hazarika’s cultural and musical legacy."
           ],
-          "source": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/?productID=376"
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/india-india-international-breaking-news-today-november-29/liveblog/136255159.cms"
         },
         {
-          "emoji": "🪔",
-          "title": "Karthigai Deepam lit on Madurai hilltop under Supreme Court-appointed judges’ watch",
+          "emoji": "💧",
+          "title": "Indian bottled-water scrutiny continues after unsafe Bisleri sample report",
           "bullets": [
-            "The ceremonial lamp was lit on Thiruparankundram Hill.",
-            "Judges appointed by the Supreme Court oversaw the event.",
-            "CRPF security was reported around the site."
+            "Reuters reported Indian regulators found a Bisleri water sample unsafe.",
+            "Authorities planned testing across bottled-water companies.",
+            "The issue raised wider concerns about packaged drinking water safety."
           ],
-          "source": "Hindustan Times / Wikipedia current-events index",
-          "url": "https://www.hindustantimes.com/india-news/page-2228"
+          "source": "Reuters / Gulf Times",
+          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/11/29/main-20261129-1-1795901874.pdf?ts=1795901874"
         },
         {
-          "emoji": "💉",
-          "title": "WHO experts say India may miss 2026 measles elimination target",
+          "emoji": "🛡️",
+          "title": "India election website flaw fixed after Reuters findings",
           "bullets": [
-            "WHO experts warned India may miss its 2026 goal.",
-            "The concern persists despite high immunisation numbers.",
-            "The issue was flagged in Indian Express coverage."
+            "Reuters found a flaw in India’s Election Commission website.",
+            "The issue exposed some voters’ sensitive documents and personal details.",
+            "The flaw was fixed after Reuters alerted the institution."
           ],
-          "source": "NEXT IAS citing The Indian Express",
-          "url": "https://www.nextias.com/ca/headlines-of-the-day/28-11-2026/89747"
-        },
-        {
-          "emoji": "🏦",
-          "title": "Rahul Madan takes charge as IBBI chairperson",
-          "bullets": [
-            "Rahul Madan took charge of the Insolvency and Bankruptcy Board of India.",
-            "The appointment took effect on November 25, 2026.",
-            "The update was attributed to an IBBI release."
-          ],
-          "source": "Blackbook Current Affairs",
-          "url": "https://blackbook.co.in/current-affairs/pdf/blackbook-current-affairs-28-november-2026-english-one-liner.pdf"
+          "source": "Reuters / Gulf Times",
+          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/11/28/main-20261128-1-1795817076.pdf?ts=1795817076"
         }
       ]
     },
@@ -194,59 +194,59 @@
       "subtitle": "Market movers and trading themes",
       "articles": [
         {
-          "emoji": "🚀",
-          "title": "S&P 500, Nasdaq and Dow rally in shortened Friday session",
+          "emoji": "📊",
+          "title": "US indexes rebound to end a volatile week higher",
           "bullets": [
-            "The S&P 500 rose 1.60% on Friday.",
-            "The Nasdaq Composite gained 2.31%.",
-            "The Dow Jones Industrial Average climbed 1.18%."
+            "AP said major US indexes rose in Friday’s shortened session.",
+            "Stocks swung sharply earlier in the holiday week.",
+            "The rebound followed weakness tied to AI-stock concerns."
           ],
-          "source": "Associated Press / Nexqual market data",
+          "source": "AP",
           "url": "https://apnews.com/article/04dab6079cf7f3dfe7285a3cc1f240a2"
         },
         {
+          "emoji": "🚀",
+          "title": "Nasdaq posts strongest weekly gain in months after tech rebound",
+          "bullets": [
+            "The Wall Street Journal reported a powerful rebound in major indexes.",
+            "Nasdaq logged its best week in seven months.",
+            "The S&P 500 had its biggest weekly jump since April 2025."
+          ],
+          "source": "The Wall Street Journal",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/wsj/2026-11-28/front-page.pdf"
+        },
+        {
           "emoji": "💾",
-          "title": "AI and chip stocks rebound after volatile week",
+          "title": "SanDisk jumps as AI-linked storage demand lifts shares",
           "bullets": [
-            "AP said stocks jumped after erratic technology trading.",
-            "Reuters reported battered AI stocks gained into Friday’s close.",
-            "The rebound helped Wall Street post its best week in over a year."
+            "Market trackers listed SanDisk among the biggest S&P 500 movers.",
+            "Shares rose sharply during Friday’s market rebound.",
+            "AI-related storage demand remained a key trading theme."
           ],
-          "source": "Associated Press / Reuters via KleverStock",
-          "url": "https://uat-www.kleverstock.live/news-detail-page/20261128/Wall-Street-Ends-Higher-As-Battered-AI-Stocks-Gain-In-Volatile-Week/75626"
+          "source": "Intraday Markets / StockMarketWatch",
+          "url": "https://intradaymarkets.com/"
         },
         {
-          "emoji": "🧬",
-          "title": "Vertex shares slide after FDA delay on kidney-drug decision",
+          "emoji": "🖨️",
+          "title": "HP rallies among large-cap market movers",
           "bullets": [
-            "Vertex was listed among Friday’s largest notable decliners.",
-            "The move followed an FDA delay on a kidney-drug decision.",
-            "COT-Trading showed VRTX down more than 5%."
+            "DailyHub listed HP among notable top movers.",
+            "The move came during a broad post-Thanksgiving equity rally.",
+            "Large-cap tech and hardware names regained investor attention."
           ],
-          "source": "COT-Trading / TipRanks / Investing.com aggregation",
-          "url": "https://www.cot-trading.com/market-movers"
+          "source": "DailyHub",
+          "url": "https://dailyhub.io/daily/2026-11-28"
         },
         {
-          "emoji": "💽",
-          "title": "SanDisk leads notable gainers in Friday’s US close",
+          "emoji": "🌿",
+          "title": "Central Garden & Pet sinks while indexes climb",
           "bullets": [
-            "Swingfolio listed SNDK as a top Friday mover.",
-            "The stock was shown up 15.96%.",
-            "The gain came during a broader AI-and-chip rebound."
+            "DailyHub identified Central Garden & Pet as a notable decliner.",
+            "The drop contrasted with gains in major US indexes.",
+            "The stock stood out among Friday’s post-holiday movers."
           ],
-          "source": "Swingfolio / Yahoo Finance data",
-          "url": "https://swingfolio.com/daily/us/2026-11-27/afternoon"
-        },
-        {
-          "emoji": "🍫",
-          "title": "Hershey appears among active US market movers",
-          "bullets": [
-            "A MarkitDigital market report listed Hershey among active movers.",
-            "Hershey closed at 183.28 in the table.",
-            "The report showed a 3.81% day gain."
-          ],
-          "source": "MarkitDigital World Markets report",
-          "url": "https://markets.ptc.ft.markitdigital.com/data/dataarchive/ajax/fetchreport?documentKey=688_GWSM_261127&reportCode=GWSM"
+          "source": "DailyHub",
+          "url": "https://dailyhub.io/daily/2026-11-28"
         }
       ]
     },
@@ -257,120 +257,120 @@
       "articles": [
         {
           "emoji": "🛒",
-          "title": "Retailers see resilient Black Friday traffic despite higher prices",
+          "title": "Black Friday sales show consumers still spending selectively",
           "bullets": [
-            "AP reported shoppers pursued deals despite inflation concerns.",
-            "NRF expected prices to drive about half of holiday sales growth.",
-            "Retail executives described consumers as surprisingly resilient."
+            "US shoppers spent billions during Black Friday sales.",
+            "Discounts drove demand across major retail categories.",
+            "Retailers are watching whether momentum continues through Cyber Monday."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/21e10113de5d5941024b3220bec29433"
+          "source": "AP",
+          "url": "https://apnews.com/article/202af21d2cc7899131eaf7ecbf171b1b"
         },
         {
-          "emoji": "📊",
-          "title": "Jobs and sentiment data take focus for US economy-watchers",
+          "emoji": "📦",
+          "title": "Amazon sale deals face deception allegation from think tank",
           "bullets": [
-            "AP said upcoming reports will examine the economy from several angles.",
-            "Friday’s jobs report will detail November hiring.",
-            "Industry and consumer sentiment updates are also due."
+            "A Guardian-linked market feed reported allegations about Amazon sale deals.",
+            "The claim focused on whether discounts misled customers.",
+            "The story circulated during the peak holiday shopping period."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/5afaa3815f4e852e12f750fb4f983471"
+          "source": "The Guardian via Intraday Markets",
+          "url": "https://intradaymarkets.com/"
         },
         {
-          "emoji": "🚀",
-          "title": "SpaceX secures $44 billion funding deal tied to Nvidia chip purchases",
+          "emoji": "🧥",
+          "title": "Altria considers potential Imperial Brands acquisition",
           "bullets": [
-            "TechRadar cited Reuters reporting on a major SpaceX funding deal.",
-            "Senior secured notes mature in April 2033.",
-            "The financing is tied to Nvidia Vera Rubin chip purchases."
+            "Market reports said Altria confirmed it was considering Imperial Brands.",
+            "Altria shares slipped in premarket trading after the news.",
+            "A deal would reshape parts of the global tobacco business."
           ],
-          "source": "TechRadar / Reuters",
-          "url": "https://www.techradar.com/pro/spacex-secures-usd44-billion-funding-deal-to-snap-up-nvidia-vera-rubin-chips"
+          "source": "WhistleBuzz",
+          "url": "https://whistlebuzz.com/world/2026/11/28/todays-most-moving-stocks-live-updates-7/"
         },
         {
-          "emoji": "🛰️",
-          "title": "Airbus satellite merger with Leonardo and Thales advances European space push",
+          "emoji": "🖥️",
+          "title": "Dell raises full-year AI server outlook",
           "bullets": [
-            "Axios cited Bloomberg on Airbus merging satellite operations.",
-            "Leonardo and Thales are part of the planned joint venture.",
-            "The venture would compete more directly with SpaceX."
+            "Dell raised its full-year AI server guide to $78 billion.",
+            "The update followed strong demand for AI infrastructure.",
+            "Shares recorded their best day since 2003, according to the report."
           ],
-          "source": "Axios / Bloomberg",
-          "url": "https://www.axios.com/newsletters/axios-pro-rata-a3e26c0f-6d85-4b97-8f1c-aa734828f95b"
+          "source": "Velocity Financial Brokers / CNBC",
+          "url": "https://velocityfinancialbrokers.com/research/weekly/2026-11-28-weekly-market-report.pdf"
         },
         {
-          "emoji": "📺",
-          "title": "Atairos seeks sale of Ocean Outdoor, report says",
+          "emoji": "🧾",
+          "title": "US companies divert apparel orders from Bangladesh to India",
           "bullets": [
-            "Axios cited Reuters on a potential Ocean Outdoor sale.",
-            "The UK outdoor advertising operator could fetch about £800 million.",
-            "Atairos is reportedly exploring the transaction."
+            "Reuters reported brands shifted orders away from Bangladesh.",
+            "About $254 million of orders moved between November 1 and 18.",
+            "Most redirected orders went to neighboring India."
           ],
-          "source": "Axios / Reuters",
-          "url": "https://www.axios.com/newsletters/axios-pro-rata-a3e26c0f-6d85-4b97-8f1c-aa734828f95b"
+          "source": "Reuters / Business Standard",
+          "url": "https://www.business-standard.com/author/reuters/workspace/business-standard-web/undefined"
         }
       ]
     },
     "tech": {
       "label": "Tech",
       "icon": "💻",
-      "subtitle": "Technology and AI headlines",
+      "subtitle": "Technology and AI developments",
       "articles": [
         {
+          "emoji": "🤖",
+          "title": "Nvidia chip sellers seek buyers after US tightens China AI access",
+          "bullets": [
+            "CNBC reported unusual volumes of Nvidia GPUs entering resale markets.",
+            "The surge followed tighter US rules on Chinese remote chip access.",
+            "Thousands of advanced GPUs were reportedly offered for sale."
+          ],
+          "source": "CNBC via Reddit aggregation",
+          "url": "https://www.reddit.com/r/wallstreetbets/comments/1y5gv45/nvidia_sellers_seek_new_buyers_as_us_curbs_china/"
+        },
+        {
           "emoji": "🧠",
-          "title": "AI math breakthroughs spark speculation about next scientific advances",
+          "title": "Neuralink receives FDA approval for LINK brain-implant trial",
           "bullets": [
-            "Axios reported major math discoveries from OpenAI, Anthropic and Google.",
-            "The breakthroughs renewed debate over AI’s scientific capabilities.",
-            "Companies may be holding back additional results."
+            "Neuralink received FDA approval to launch a LINK implant trial.",
+            "The trial advances human brain-computer interface development.",
+            "The report noted growing competition from Chinese BCI efforts."
           ],
-          "source": "Axios",
-          "url": "https://www.axios.com/"
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/ai-platforms-assistants/neuralink-just-got-fda-approval-to-a-launch-a-trial-of-its-link-brain-implant-as-china-steps-up-plans-to-leapfrog-the-us-in-brain-computer-interfaces"
         },
         {
-          "emoji": "🛰️",
-          "title": "FCC clears SpaceX plan for one million data centers in space",
+          "emoji": "🧩",
+          "title": "Nvidia customer Megaspeed faces scrutiny over China links",
           "bullets": [
-            "The Wall Street Journal front page reported the FCC clearance.",
-            "The approval was described as a major regulatory win.",
-            "The proposed scale could transform the night sky."
+            "TIME examined red flags involving Nvidia customer Megaspeed.",
+            "Congressional disclosures showed chip-license requests tied to Chinese entities.",
+            "Megaspeed said it conducts lawful business and retained outside counsel."
           ],
-          "source": "The Wall Street Journal",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/wsj/2026-11-27/front-page.pdf"
-        },
-        {
-          "emoji": "🔒",
-          "title": "US tightens scrutiny of AI-chip flows to China",
-          "bullets": [
-            "Reuters-linked reports described expanded US chip-control enforcement.",
-            "Washington is deploying export-control officers to embassies.",
-            "The focus is preventing advanced AI chips from reaching China."
-          ],
-          "source": "Reuters via Gulf Times / WSJ",
-          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/11/28/business-20261128-1-1795816939.pdf?ts=1795816939"
-        },
-        {
-          "emoji": "🕵️",
-          "title": "Nvidia-linked Megaspeed faces renewed scrutiny over China exposure",
-          "bullets": [
-            "Time examined red flags around Nvidia customer Megaspeed.",
-            "Congressional disclosures showed export-license requests involving advanced chips.",
-            "Megaspeed said it conducts lawful business and retained external counsel."
-          ],
-          "source": "Time",
+          "source": "TIME",
           "url": "https://time.com/article/2026/11/25/nvidia-megaspeed-china-investment/"
         },
         {
-          "emoji": "☁️",
-          "title": "US Air Force Cloud One breach adds to November technology-outage concerns",
+          "emoji": "⚙️",
+          "title": "US AI chip export controls gain momentum after Nvidia controversy",
           "bullets": [
-            "Reuters reported the Cloud One intrusion on November 27.",
-            "NBC also confirmed the breach, according to the current-events index.",
-            "The incident followed a month of high-profile technology disruptions."
+            "Congressional interest in tighter AI-chip controls increased.",
+            "The push focused on restricting China’s access to advanced chips.",
+            "The issue followed scrutiny of Nvidia-related export approvals."
           ],
-          "source": "Reuters / NBC News via Wikipedia current-events index",
-          "url": "https://en.wikipedia.org/wiki/November_2026_technology_outages"
+          "source": "CNBC Television",
+          "url": "https://www.youtube.com/watch?v=vwa5lEbtRA4"
+        },
+        {
+          "emoji": "🛡️",
+          "title": "Nvidia forms board committee for export-control oversight",
+          "bullets": [
+            "Nvidia created a committee for national-security and export-control oversight.",
+            "The move followed controversy around China-linked chip access.",
+            "Export compliance remains central to the AI-chip industry."
+          ],
+          "source": "Wikipedia current-events aggregation",
+          "url": "https://en.wikipedia.org/wiki/Nvidia"
         }
       ]
     }
