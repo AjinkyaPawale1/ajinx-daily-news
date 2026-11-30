@@ -1,0 +1,378 @@
+{
+  "date": "2026-11-30",
+  "displayDate": "Monday, November 30, 2026",
+  "categories": {
+    "us": {
+      "label": "US News",
+      "icon": "🇺🇸",
+      "subtitle": "Top domestic stories from the last 1–2 days",
+      "articles": [
+        {
+          "emoji": "🏛️",
+          "title": "White House downplays Nvidia security concerns as Jensen Huang heads to Capitol Hill",
+          "bullets": [
+            "Trump adviser said alleged Nvidia lapses were not confirmed as a China-access risk.",
+            "Huang faced congressional scrutiny over advanced chip access and company governance.",
+            "The issue tied technology policy to national security oversight in Washington."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/5d49d292fa11694f31e006229b9d51c9"
+        },
+        {
+          "emoji": "⛳",
+          "title": "Trump and Vance golf in Florida before week focused on Nvidia scrutiny",
+          "bullets": [
+            "President Trump and Vice President JD Vance played golf together Sunday morning.",
+            "AP described the pairing as rare ahead of Nvidia-related congressional attention.",
+            "The White House week was expected to center on chipmaker oversight questions."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/51e5b2d59dde257803c1b231951eec87"
+        },
+        {
+          "emoji": "📉",
+          "title": "US economic calendar turns to November jobs report and Fed meeting signals",
+          "bullets": [
+            "This week’s calendar includes November nonfarm payrolls data.",
+            "Markets are watching labor data before the December 8–9 FOMC meeting.",
+            "October’s jobs report had previously come in hotter than expected."
+          ],
+          "source": "Kiplinger",
+          "url": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
+        },
+        {
+          "emoji": "💜",
+          "title": "Cincinnati data show sharp reported rape increase through first nine months of 2026",
+          "bullets": [
+            "Axios cited Major Cities Chiefs Association figures for Cincinnati.",
+            "Reported rapes rose nearly 60% versus the same 2025 period.",
+            "A local nonprofit reported record single-day family assistance demand in November."
+          ],
+          "source": "Axios",
+          "url": "https://www.axios.com/newsletters/axios-cincinnati-9953f844-1610-4808-bbf1-b6d1fa1613ec"
+        },
+        {
+          "emoji": "🌎",
+          "title": "US futures rise as Nvidia remains central to Washington and Wall Street focus",
+          "bullets": [
+            "US futures rose early Monday as investors watched Nvidia developments.",
+            "AP noted AI-focused technology companies drove 2026 Wall Street gains.",
+            "Oil prices were on pace for a steep November monthly decline."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/8957deb2d799308d1aeada9f4f2dd158"
+        }
+      ]
+    },
+    "global": {
+      "label": "Global",
+      "icon": "🌍",
+      "subtitle": "Major worldwide stories from the last 1–2 days",
+      "articles": [
+        {
+          "emoji": "🦠",
+          "title": "Congo Ebola death toll reaches 6,000 as health workers face attacks",
+          "bullets": [
+            "AP reported at least 6,000 deaths in eastern Congo’s outbreak.",
+            "Government data were posted Sunday, according to the report.",
+            "Health workers continued facing attacks and misinformation."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/65c53256ebeb80fa1156072517622a4a"
+        },
+        {
+          "emoji": "🛢️",
+          "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+          "bullets": [
+            "Seven major oil-exporting countries issued a Sunday statement.",
+            "They cited concerns over attacks on energy infrastructure and shipping disruption.",
+            "The group had kept production steady for November and December."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/e5c80bd54ebd8c28e051ccdc209a0baa"
+        },
+        {
+          "emoji": "🏭",
+          "title": "China manufacturing contracts for second straight month in November",
+          "bullets": [
+            "China factory activity contracted again in November.",
+            "AP reported weak domestic demand offset stronger export signs.",
+            "AI investment continued supporting parts of business activity."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/21710f07118ff4fbe4eb261eff941948"
+        },
+        {
+          "emoji": "⛏️",
+          "title": "Congo suspends cobalt exports to support prices",
+          "bullets": [
+            "Congo announced a temporary cobalt export ban effective Monday.",
+            "The country is the world’s largest cobalt producer.",
+            "Cobalt is critical for rechargeable batteries and clean-energy supply chains."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/8940b18155b090c03e74aefe30f0ecb5"
+        },
+        {
+          "emoji": "📈",
+          "title": "Global stocks rally in risk-heavy week as Spain election lifts Europe sentiment",
+          "bullets": [
+            "Reuters reported MSCI’s All-World index rose 0.5%.",
+            "Spain’s snap election result helped support European equity sentiment.",
+            "US futures also pointed toward gains on Wall Street."
+          ],
+          "source": "Reuters via London South East",
+          "url": "https://www.lse.co.uk/news/global-markets-stocks-rally-in-risk-heavy-week-nvidia-back-in-spotlight-tk075ezwjs1lbcf.html"
+        }
+      ]
+    },
+    "india": {
+      "label": "India News",
+      "icon": "🇮🇳",
+      "subtitle": "Top India stories from the last 1–2 days",
+      "articles": [
+        {
+          "emoji": "🏛️",
+          "title": "PM Modi urges women be honoured ahead of special Parliament session",
+          "bullets": [
+            "Indian Express live updates covered Modi’s remarks on women’s honour.",
+            "The comments came before a special Parliament session.",
+            "Delimitation and women’s quota issues were central to the session context."
+          ],
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-30-november-2026-pm-narendra-modi-special-parliament-session-delimitation-womens-quota-stalin-supriya-sule-10984168/lite/"
+        },
+        {
+          "emoji": "🗳️",
+          "title": "Special Parliament session centers on delimitation and women’s quota debate",
+          "bullets": [
+            "The Indian Express tracked the November 30 political developments live.",
+            "The session included issues tied to representation and electoral boundaries.",
+            "Opposition leaders including Stalin and Supriya Sule were referenced in coverage."
+          ],
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-30-november-2026-pm-narendra-modi-special-parliament-session-delimitation-womens-quota-stalin-supriya-sule-10984168/lite/"
+        },
+        {
+          "emoji": "📅",
+          "title": "Government reconvenes Lok Sabha after unusually long gap between sittings",
+          "bullets": [
+            "A Kashmir Observer report cited a government request to reconvene Lok Sabha.",
+            "Lok Sabha was set to reconvene Monday, November 30.",
+            "The gap reportedly became the longest unprorogued break between sittings."
+          ],
+          "source": "Kashmir Observer",
+          "url": "https://epaper.kashmirobserver.net/uploads/epaper/2026-11/6b08fb1522c9f.pdf"
+        },
+        {
+          "emoji": "🧾",
+          "title": "Rajya Sabha scheduled to reconvene on December 2 for essential government business",
+          "bullets": [
+            "Kashmir Observer cited Union minister Kiren Rijiju’s post on X.",
+            "Rajya Sabha was requested to reconvene Wednesday, December 2.",
+            "The government described the agenda as essential business."
+          ],
+          "source": "Kashmir Observer",
+          "url": "https://epaper.kashmirobserver.net/uploads/epaper/2026-11/6b08fb1522c9f.pdf"
+        },
+        {
+          "emoji": "🔐",
+          "title": "India election body website flaw fixed after Reuters findings",
+          "bullets": [
+            "Gulf Times carried a Reuters item on India’s election body website flaw.",
+            "The flaw was fixed after Reuters findings, according to the report.",
+            "The story appeared in coverage crawled within the last two days."
+          ],
+          "source": "Reuters via Gulf Times",
+          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/11/28/main-20261128-1-1795817076.pdf?ts=1795817076"
+        }
+      ]
+    },
+    "stocks": {
+      "label": "US Stocks",
+      "icon": "📊",
+      "subtitle": "Market movers and trading themes",
+      "articles": [
+        {
+          "emoji": "🤖",
+          "title": "US stock futures rise as AI rebound steadies markets",
+          "bullets": [
+            "AP reported US futures higher early Monday.",
+            "Nvidia and other AI-linked shares remained in focus.",
+            "Technology stocks continued driving broad 2026 market moves."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/8957deb2d799308d1aeada9f4f2dd158"
+        },
+        {
+          "emoji": "🧠",
+          "title": "Nvidia spotlight intensifies as Jensen Huang heads to Capitol Hill",
+          "bullets": [
+            "The chipmaker’s governance and security questions remained market-moving issues.",
+            "AP reported White House officials downplayed confirmed China-access risks.",
+            "Nvidia remained central to AI-stock sentiment."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/5d49d292fa11694f31e006229b9d51c9"
+        },
+        {
+          "emoji": "🌐",
+          "title": "Global markets rally as investors brace for jobs data and Nvidia news",
+          "bullets": [
+            "Reuters reported the MSCI All-World index up 0.5%.",
+            "The index was still heading for a November decline.",
+            "US labor data later in the week remained a key rate signal."
+          ],
+          "source": "Reuters via London South East",
+          "url": "https://www.lse.co.uk/news/global-markets-stocks-rally-in-risk-heavy-week-nvidia-back-in-spotlight-tk075ezwjs1lbcf.html"
+        },
+        {
+          "emoji": "📆",
+          "title": "Investors await November payrolls before December Fed decision",
+          "bullets": [
+            "Reuters-polled economists expected November employment to rise by 90,000 jobs.",
+            "The jobs report was due Friday, December 4.",
+            "Rate expectations remained central for equities and bonds."
+          ],
+          "source": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/economy-news/take-five-a-december-to-remember-5055121"
+        },
+        {
+          "emoji": "💻",
+          "title": "Nasdaq futures extend gains as Asian technology rally supports sentiment",
+          "bullets": [
+            "Sell The News tracked Nasdaq futures gains on November 30.",
+            "Its recap cited Reuters and CNBC market headlines.",
+            "AI-linked stocks and Asian technology shares helped the rebound."
+          ],
+          "source": "Sell The News / Reuters / CNBC",
+          "url": "https://sellthenews.org/live/timemachine/2026-11-30"
+        }
+      ]
+    },
+    "business": {
+      "label": "Business",
+      "icon": "💼",
+      "subtitle": "Corporate and economic stories",
+      "articles": [
+        {
+          "emoji": "🛢️",
+          "title": "OPEC+ statement flags energy infrastructure and maritime-route risks",
+          "bullets": [
+            "Major producers warned disruptions could increase market volatility.",
+            "They ended a meeting without disclosing 2027 production targets.",
+            "The group said it would continue monitoring the situation."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/e5c80bd54ebd8c28e051ccdc209a0baa"
+        },
+        {
+          "emoji": "⛏️",
+          "title": "Congo’s cobalt export halt jolts battery-metal supply chains",
+          "bullets": [
+            "The export suspension took effect Monday, November 30.",
+            "Congo’s regulator described it as temporary.",
+            "The move aimed to shore up global cobalt prices."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/8940b18155b090c03e74aefe30f0ecb5"
+        },
+        {
+          "emoji": "🏭",
+          "title": "China factory activity weakens as domestic spending stays soft",
+          "bullets": [
+            "Official manufacturing activity contracted for a second month.",
+            "AP said weak domestic demand weighed on business activity.",
+            "Exports and AI investment provided some offsetting support."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/21710f07118ff4fbe4eb261eff941948"
+        },
+        {
+          "emoji": "💱",
+          "title": "Dollar edges toward 20-month high amid AI stock rally and Fed bets",
+          "bullets": [
+            "Reuters reported the dollar strengthened Monday in Tokyo trading.",
+            "AI-fueled stock gains supported broader risk appetite.",
+            "Markets also priced expectations for tighter Federal Reserve policy."
+          ],
+          "source": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news?_bhlid=aeccce0081dbf3511cb85b16a88c5f908dfeece3&page=0"
+        },
+        {
+          "emoji": "🧑‍💼",
+          "title": "Rising cost pressures weigh on UK business optimism, surveys show",
+          "bullets": [
+            "Reuters headlines via Euronext reported weaker UK business optimism.",
+            "Cost pressures remained a constraint for companies.",
+            "The update came alongside other European economic indicators."
+          ],
+          "source": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news?_bhlid=aeccce0081dbf3511cb85b16a88c5f908dfeece3&page=0"
+        }
+      ]
+    },
+    "tech": {
+      "label": "Tech",
+      "icon": "🧪",
+      "subtitle": "Technology and AI developments",
+      "articles": [
+        {
+          "emoji": "🧠",
+          "title": "Nvidia security questions dominate Washington tech agenda",
+          "bullets": [
+            "White House officials addressed alleged Nvidia security lapses Monday.",
+            "Officials stopped short of confirming China accessed restricted technology.",
+            "The issue links AI chips, exports and national security."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/5d49d292fa11694f31e006229b9d51c9"
+        },
+        {
+          "emoji": "⚙️",
+          "title": "AI investment supports China business activity despite manufacturing contraction",
+          "bullets": [
+            "China manufacturing still contracted in November.",
+            "AP reported AI investment helped offset broader weakness.",
+            "Weak domestic demand remained a drag on factories."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/21710f07118ff4fbe4eb261eff941948"
+        },
+        {
+          "emoji": "🔋",
+          "title": "Congo cobalt export ban raises battery-technology supply concerns",
+          "bullets": [
+            "Cobalt is essential for many rechargeable batteries.",
+            "Congo is the world’s biggest producer of the critical metal.",
+            "The export ban began Monday, November 30."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/8940b18155b090c03e74aefe30f0ecb5"
+        },
+        {
+          "emoji": "🤖",
+          "title": "Samsung plans humanoid robot reveal at CES, Reuters reports",
+          "bullets": [
+            "SiliconReport’s wire archive cited Reuters reporting on Samsung’s plans.",
+            "The item said Samsung planned a humanoid robot CES reveal.",
+            "The story was listed among November 29 technology headlines."
+          ],
+          "source": "Reuters via SiliconReport",
+          "url": "https://www.siliconreport.com/wire/archive/2026-11"
+        },
+        {
+          "emoji": "☁️",
+          "title": "AI chip restrictions pressure cloud providers and China-linked capacity",
+          "bullets": [
+            "AI Edge Briefing summarized CNBC and Financial Times reporting on Nvidia chips.",
+            "Cloud providers reportedly faced restrictions involving Chinese-company rentals.",
+            "Reuters reporting cited delays for some Chinese AI model developers."
+          ],
+          "source": "AI Edge Briefing / CNBC / Reuters / Financial Times",
+          "url": "https://aiedgebriefing.com/2026-11-30/"
+        }
+      ]
+    }
+  }
+}
