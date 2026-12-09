@@ -1,376 +1,376 @@
 {
-  "date": "2026-12-08",
-  "displayDate": "Tuesday, December 8, 2026",
+  "date": "2026-12-09",
+  "displayDate": "Wednesday, December 9, 2026",
   "categories": {
     "us": {
       "label": "US News",
       "icon": "🇺🇸",
-      "subtitle": "Top domestic headlines",
+      "subtitle": "Top domestic stories from the last 1–2 days",
       "articles": [
         {
           "emoji": "🏛️",
-          "title": "Congress races to avoid Friday government shutdown",
+          "title": "US civil rights agency drops long-running workforce demographic reporting rule",
           "bullets": [
-            "House and Senate Republicans pursued different funding strategies.",
-            "The deadline is Friday at midnight.",
-            "Disputes include funding scope and Iran-war limits."
+            "The EEOC voted Tuesday to end a 60-year-old company demographic reporting requirement.",
+            "The rule affected tens of thousands of US employers.",
+            "Civil rights groups warned the change could reduce visibility into workplace inequities."
           ],
-          "source": "AP",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/414123f6d77d9a4a31414b944ba9378a"
+        },
+        {
+          "emoji": "💵",
+          "title": "Republicans split over funding strategy as shutdown deadline nears",
+          "bullets": [
+            "House and Senate Republicans pursued different plans before Friday’s midnight deadline.",
+            "The split complicated efforts to keep federal agencies funded.",
+            "Congress is trying to finish work before a new Democratic majority arrives."
+          ],
+          "source": "Associated Press",
           "url": "https://apnews.com/article/516ec15186510b1d87525d4340ddf67c"
         },
         {
           "emoji": "⚛️",
-          "title": "Senate vote tests Trump’s proposed Saudi nuclear deal",
+          "title": "Senate rejects bid to block Trump’s Saudi civilian nuclear deal",
           "bullets": [
-            "Democrats forced a vote on blocking the agreement.",
-            "The deal faces scrutiny amid the Iran war.",
-            "Washington and Riyadh are seeking a regional endgame."
+            "Senators turned away an effort to reject the administration’s Saudi nuclear agreement.",
+            "Supporters described the deal as an economic and diplomatic win.",
+            "Critics raised concerns about enrichment technology and proliferation risks."
           ],
-          "source": "AP",
+          "source": "Associated Press",
           "url": "https://apnews.com/article/917b545384a26f5c5f8a606d5962f81a"
         },
         {
-          "emoji": "🛢️",
-          "title": "US sanctions network accused of moving Iranian oil",
+          "emoji": "⛪",
+          "title": "Anglican Church in North America archbishop resigns after church trial",
           "bullets": [
-            "Treasury targeted alleged illicit shipping facilitators.",
-            "Officials called it part of economic pressure on Iran.",
-            "The campaign has avoided directly targeting major powers."
+            "The denomination’s top leader resigned Tuesday after a church court ruling.",
+            "He was found guilty of violating ordination vows through verbal manipulation.",
+            "The court cleared him of sexual immorality and abuse-of-power allegations."
           ],
-          "source": "AP",
-          "url": "https://apnews.com/article/4320ba3cca0e468421aa5a514b46f512"
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/aeeba254342985d58a6c9f859d9ca98d"
         },
         {
-          "emoji": "💻",
-          "title": "US indictment alleges Megaspeed helped smuggle Nvidia chips to China",
+          "emoji": "🏦",
+          "title": "Trump urges Fed rate cut ahead of expected rate decision",
           "bullets": [
-            "The indictment names a Singapore-based cloud company.",
-            "It alleges facilitation of Nvidia AI-chip smuggling.",
-            "The case deepens scrutiny of export controls."
+            "Trump sent a message urging Federal Reserve officials to lower interest rates.",
+            "The message came before an expected Fed rate increase.",
+            "Reports said Trump aide Natalie Harp emailed members of the Fed board."
           ],
-          "source": "AP",
-          "url": "https://apnews.com/article/c8614fe35c78ba7f54b6bd28c1cd306c"
-        },
-        {
-          "emoji": "🏥",
-          "title": "US and Russia abstain as UN condemns attacks on hospitals",
-          "bullets": [
-            "The Security Council condemned attacks on health facilities.",
-            "The resolution cited conflicts including Gaza and Ukraine.",
-            "The US and Russia abstained from the vote."
-          ],
-          "source": "AP",
-          "url": "https://apnews.com/article/4fdc3eea5783c521bd41319cbd441aab"
+          "source": "TIME",
+          "url": "https://time.com/article/2026/12/09/trump-federal-reserve-rate-hike-kevin-warsh-inflation/"
         }
       ]
     },
     "global": {
       "label": "Global",
       "icon": "🌍",
-      "subtitle": "Major worldwide developments",
+      "subtitle": "Trending worldwide stories from the last 1–2 days",
       "articles": [
         {
-          "emoji": "🇺🇦",
-          "title": "Zelenskyy urges stronger US pressure on Russia",
+          "emoji": "🇳🇱",
+          "title": "Dutch minister heads to Washington over proposed ASML China restrictions",
           "bullets": [
-            "Zelenskyy called for more pressure after Trump’s aid threat.",
-            "He warned against pulling Putin from isolation.",
-            "The war nears five years since Russia’s full invasion."
+            "Sjoerd Sjoerdsma traveled to Washington for last-minute lobbying.",
+            "The bill would further restrict ASML machine sales to Chinese companies.",
+            "ASML’s lithography tools are central to the global chip supply chain."
           ],
-          "source": "AP",
-          "url": "https://apnews.com/article/62b1e79b0b03b0775d2ca2f34086e1d1"
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/d0054b543e6cc7ce79021e20a7278af8"
         },
         {
-          "emoji": "🏥",
-          "title": "UN demands halt to hospital attacks in conflicts",
+          "emoji": "🇧🇩",
+          "title": "Bangladesh garment workers fired or suspended after wage protests",
           "bullets": [
-            "The UN condemned attacks on medical facilities.",
-            "Gaza, Ukraine, Sudan, Myanmar and Congo were cited.",
-            "The US and Russia abstained."
+            "Union leaders said nearly 2,500 workers were fired or suspended.",
+            "The workers joined protests last month demanding higher wages.",
+            "The affected workers came from as many as 25 factories."
           ],
-          "source": "AP",
-          "url": "https://apnews.com/article/4fdc3eea5783c521bd41319cbd441aab"
+          "source": "Reuters / The Hindu",
+          "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.09_12_2026.pdf#page=14"
         },
         {
-          "emoji": "🕊️",
-          "title": "US ambassador urges accountability for West Bank settler attacks",
+          "emoji": "🇦🇫",
+          "title": "Pakistan says airstrike in Afghanistan killed militants linked to Balochistan attack",
           "bullets": [
-            "The ambassador said Israel must hold settlers accountable.",
-            "The remarks came amid broader Mideast diplomacy.",
-            "Palestinian Authority leader Mahmoud Abbas attended talks in Jordan."
+            "Pakistan said security forces carried out an overnight airstrike in southwestern Afghanistan.",
+            "Officials said more than three dozen militants were killed.",
+            "The targets were described as linked to the Reko Diq mine attack."
           ],
-          "source": "AP",
-          "url": "https://apnews.com/article/273f4f3e788df478e3ff08848d947cad"
+          "source": "The Hindu",
+          "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.09_12_2026.pdf#page=14"
         },
         {
-          "emoji": "🇰🇪",
-          "title": "Kenyan court nullifies $2.5 billion ‘America First’ health deal",
+          "emoji": "🏛️",
+          "title": "British lawmakers approve initial Parliament refurbishment plan",
           "bullets": [
-            "A Kenyan court voided the health agreement.",
-            "The US-Kenya deal was signed in December 2025.",
-            "The US had committed $1.6 billion."
+            "Lawmakers voted Tuesday for an initial £3 billion refurbishment plan.",
+            "The project targets the aging Houses of Parliament complex.",
+            "Officials framed the work as necessary to preserve a major democratic symbol."
           ],
-          "source": "AP",
-          "url": "https://apnews.com/article/5a425c813ff3891261a349809506328f"
+          "source": "Reuters / Foundation for Defense of Democracies",
+          "url": "https://www.fdd.org/overnight-brief/december-9-2026/"
         },
         {
-          "emoji": "🌧️",
-          "title": "Storms batter Gaza displacement camps along the coast",
+          "emoji": "🚢",
+          "title": "US sanctions Iranian oil-network shipping activity",
           "bullets": [
-            "AP’s top-stories roundup cited storms hitting Gaza camps.",
-            "The report focused on displaced people near the coastline.",
-            "The update came amid continuing Mideast humanitarian concerns."
+            "New restrictions targeted maritime commerce tied to Iran’s oil network.",
+            "The measures were reported alongside broader international shipping concerns.",
+            "The sanctions formed part of continuing US pressure on Iranian energy flows."
           ],
-          "source": "AP NewsMinute",
-          "url": "https://www.youtube.com/watch?v=vb8aoIiN57M"
+          "source": "Shadow / AP",
+          "url": "https://www.shadow.inc/resources/top-news-stories-today"
         }
       ]
     },
     "india": {
       "label": "India News",
       "icon": "🇮🇳",
-      "subtitle": "Top India headlines",
+      "subtitle": "Top India stories from the last 1–2 days",
       "articles": [
         {
-          "emoji": "🕉️",
-          "title": "Akhilesh Yadav and Dimple Yadav visit Ayodhya Ram temple",
+          "emoji": "🚤",
+          "title": "Nine killed in Rohtas boat accident in Bihar",
           "bullets": [
-            "The visit led Indian Express’s live India updates.",
-            "It drew political reactions during the day.",
-            "The story was tracked in real time."
+            "At least nine people died in a boat accident in Rohtas district.",
+            "Local residents said the final death toll was still being clarified.",
+            "Officials expressed condolences after the incident."
           ],
-          "source": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/india-news-live-updates-8-december-2026-delhi-mumbai-weather-akhilesh-yadav-ayodhya-visit-breaking-updates-10996107/"
+          "source": "The Hindu",
+          "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_delhi.09_12_2026.pdf#page=14"
         },
         {
           "emoji": "🤝",
-          "title": "India and Canada expected to discuss trade and defence pacts",
+          "title": "India-Canada CEPA talks may slip beyond Modi’s Ottawa visit",
           "bullets": [
-            "Modi is due to visit Canada later this week.",
-            "A defence framework agreement is on the agenda.",
-            "CEPA talks may see a negotiated conclusion."
+            "Government sources said last-minute issues could delay the trade negotiations.",
+            "The December 11–12 Ottawa window may not produce completion.",
+            "The talks involve the India-Canada Comprehensive Economic Partnership Agreement."
           ],
-          "source": "The Indian Express",
-          "url": "https://epaperarchive.indianexpress.com/viewepaper/4229687/Delhi/December-08-2026"
-        },
-        {
-          "emoji": "🌪️",
-          "title": "Cyclonic Storm Kaani forms over the Indian Ocean",
-          "bullets": [
-            "IMD said a deep depression intensified into Kaani.",
-            "The storm was southeast of India and near Sri Lanka.",
-            "Rainfall advisories covered parts of northern India."
-          ],
-          "source": "India Meteorological Department",
-          "url": "https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/9f0404ca6fe2da22918d306ed22f340f.pdf#page=1"
-        },
-        {
-          "emoji": "🗳️",
-          "title": "Supreme Court to hear challenge to election-commission appointments law",
-          "bullets": [
-            "A five-judge Constitution Bench listed the case.",
-            "Petitions challenge the 2023 appointment law.",
-            "The case concerns CEC and Election Commissioner appointments."
-          ],
-          "source": "The Indian Express",
-          "url": "https://epaperarchive.indianexpress.com/viewepaper/4229687/Delhi/December-08-2026"
+          "source": "The Hindu",
+          "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.09_12_2026.pdf#page=1"
         },
         {
           "emoji": "⚖️",
-          "title": "Delhi court to hear wrestlers’ appeal in Brij Bhushan case",
+          "title": "Mumbai attacks accused declared proclaimed offenders by NIA court",
           "bullets": [
-            "Women wrestlers appealed Brij Bhushan Sharan Singh’s acquittal.",
-            "Arguments were scheduled to begin in Delhi court.",
-            "The case concerns sexual-harassment allegations."
+            "A special NIA court declared eight accused proclaimed offenders.",
+            "The list included Hafiz Saeed and Zakiur Rehman Lakhvi.",
+            "The case concerns the 2008 Mumbai terror attacks."
           ],
-          "source": "The Indian Express",
-          "url": "https://epaperarchive.indianexpress.com/viewepaper/4229687/Delhi/December-08-2026"
+          "source": "ANI / Wikipedia current events",
+          "url": "https://en.wikipedia.org/wiki/2026_in_India"
+        },
+        {
+          "emoji": "🍶",
+          "title": "Odisha opposition demands minister’s removal after spurious liquor deaths",
+          "bullets": [
+            "Congress and BJD intensified criticism of Odisha’s BJP government.",
+            "They demanded Excise Minister Prithviraj Harichandan’s removal.",
+            "The demand followed 38 spurious-liquor deaths in Balasore."
+          ],
+          "source": "The Hindu",
+          "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_delhi.09_12_2026.pdf#page=9"
+        },
+        {
+          "emoji": "🛂",
+          "title": "UK seeks to deport Kiran Kaur to India, report says",
+          "bullets": [
+            "The UK sought to deport Kiran Kaur, according to the report.",
+            "Kaur is described as the mother of Nowak killer.",
+            "The Hindu sought confirmation from the Indian High Commission in London."
+          ],
+          "source": "The Hindu",
+          "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.09_12_2026.pdf#page=14"
         }
       ]
     },
     "stocks": {
       "label": "US Stocks",
       "icon": "📈",
-      "subtitle": "Market movers and trading themes",
+      "subtitle": "Top US market movers from the last 1–2 days",
       "articles": [
         {
-          "emoji": "📉",
-          "title": "Big Tech weighs on Wall Street after two-day selloff",
+          "emoji": "💻",
+          "title": "Tech rebound lifts S&P 500, Dow and Nasdaq",
           "bullets": [
-            "AP said large technology companies pressured indexes.",
-            "Nvidia, Tesla and other megacaps weighed on markets.",
-            "Lennar and JPMorgan also declined."
+            "Technology shares rebounded after a two-day sell-off.",
+            "The rally helped major US indexes close higher Tuesday.",
+            "Large-cap tech names again drove much of the market move."
           ],
-          "source": "AP",
+          "source": "Associated Press",
           "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
         },
         {
-          "emoji": "🤖",
-          "title": "Nvidia remains market focus after chip-smuggling allegations",
+          "emoji": "📉",
+          "title": "Chip stocks weaken before Fed decision",
           "bullets": [
-            "An indictment alleged Megaspeed helped smuggle Nvidia AI chips.",
-            "The news added pressure around export-control risks.",
-            "Nvidia’s large market value magnifies index effects."
+            "Nasdaq 100 futures fell as chip-equipment shares slid premarket.",
+            "Asian semiconductor names also weakened overnight.",
+            "Traders focused on the Fed decision due later Wednesday."
           ],
-          "source": "AP",
-          "url": "https://apnews.com/article/c8614fe35c78ba7f54b6bd28c1cd306c"
+          "source": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+        },
+        {
+          "emoji": "📊",
+          "title": "Charter, AppLovin and Fortinet lead S&P 500 gainers",
+          "bullets": [
+            "Trefis listed CHTR, APP and FTNT among S&P 500 winners.",
+            "AutoZone, Albemarle and Otis were among notable losers.",
+            "The report said 223 S&P 500 stocks rose and 278 fell."
+          ],
+          "source": "Trefis",
+          "url": "https://www.trefis.com/stock/spy/articles/632301/sp-500-movers-winners-chtr-app-ftnt-losers-azo-alb-otis/2026-12-09?from=home_notification"
         },
         {
           "emoji": "🚗",
-          "title": "Tesla shares remain under pressure amid tech weakness",
+          "title": "Tesla slips again after ending SpaceX merger talks",
           "bullets": [
-            "AP listed Tesla among major tech decliners.",
-            "Market roundups cited Tesla as a major index drag.",
-            "The move came during broader AI-stock volatility."
+            "Tesla fell another 0.9% Tuesday, AP reported.",
+            "The stock had dropped 10.4% on Monday.",
+            "The decline followed the end of Tesla-SpaceX merger talks."
           ],
-          "source": "AP / The Concept Trading",
-          "url": "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b"
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
         },
         {
-          "emoji": "🪙",
-          "title": "Coinbase leads S&P 500 winners in daily movers screen",
+          "emoji": "🧸",
+          "title": "Chewy jumps premarket after earnings beat",
           "bullets": [
-            "Trefis listed COIN among S&P 500 winners.",
-            "Crypto-linked equities outperformed in its movers table.",
-            "The article tracked winners and losers for December 8."
+            "Chewy shares rose more than 10% in premarket trading.",
+            "The move followed the company’s earnings beat.",
+            "The stock was among the day’s highlighted US premarket movers."
           ],
-          "source": "Trefis",
-          "url": "https://www.trefis.com/stock/spy/articles/632030/sp-500-movers-winners-coin-chtr-dash-losers-sndk-tsla-be/2026-12-08"
-        },
-        {
-          "emoji": "🧾",
-          "title": "SanDisk, Tesla and Bloom Energy listed among S&P 500 laggards",
-          "bullets": [
-            "Trefis listed SNDK, TSLA and BE among losers.",
-            "The screen covered S&P 500 movers on December 8.",
-            "The moves reflected continued volatility in risk assets."
-          ],
-          "source": "Trefis",
-          "url": "https://www.trefis.com/stock/spy/articles/632030/sp-500-movers-winners-coin-chtr-dash-losers-sndk-tsla-be/2026-12-08"
+          "source": "Swingfolio / CNBC",
+          "url": "https://swingfolio.com/daily/us/2026-12-09/morning"
         }
       ]
     },
     "business": {
       "label": "Business",
       "icon": "💼",
-      "subtitle": "Corporate and economy stories",
+      "subtitle": "Top corporate and economy stories from the last 1–2 days",
       "articles": [
         {
-          "emoji": "🧾",
-          "title": "Thomson Reuters agrees to acquire Brazil e-invoicing firm Qive",
+          "emoji": "❄️",
+          "title": "Samsung to buy Modexus for $14.5 billion in data-center cooling push",
           "bullets": [
-            "Axios reported Thomson Reuters agreed to buy Qive.",
-            "Qive is a Brazilian e-invoice management platform.",
-            "The startup had raised about $60 million."
+            "Samsung Electronics agreed to acquire Modexus Solutions for $14.5 billion.",
+            "Reuters described it as Samsung’s largest-ever acquisition.",
+            "The deal expands Samsung’s role in data-center cooling."
           ],
-          "source": "Axios Pro Rata",
-          "url": "https://www.axios.com/newsletters/axios-pro-rata-c1e8e40b-1579-4d03-bf91-31681f16d5bf"
+          "source": "Reuters / WSAU",
+          "url": "https://wsau.com/more-blog/?back_page_name=News&back_url=%2Fnews%2F90%2F&categories=2272-19%2C2272-528&column_width=0&display_author_name=no&display_date=yes&display_view=no&el_class=&items_per_more_page=25&items_per_page=25&layout=0&length_of_article_summary=320&offset=-145&promo_position=default&sort=publish_date&target="
         },
         {
-          "emoji": "🛢️",
-          "title": "MidOcean and ADNOC explore bid for Australia’s Santos",
+          "emoji": "🧘",
+          "title": "Lululemon exits footwear business",
           "bullets": [
-            "Axios cited Bloomberg on early takeover talks.",
-            "MidOcean Energy is backed by EIG Global Energy Partners.",
-            "Santos is an Australian oil-and-gas company."
+            "Lululemon said it is leaving the footwear business.",
+            "The company entered footwear in 2022 under former CEO Calvin McDonald.",
+            "The update was highlighted in Axios’s market briefing."
           ],
-          "source": "Axios Pro Rata / Bloomberg",
-          "url": "https://www.axios.com/newsletters/axios-pro-rata-c1e8e40b-1579-4d03-bf91-31681f16d5bf"
+          "source": "Axios",
+          "url": "https://www.axios.com/newsletters/axios-closer-80160f95-345e-42ec-b15d-0c078f268edd"
         },
         {
-          "emoji": "🏥",
-          "title": "Nordic Capital completes $800 million BWX medical carveout",
+          "emoji": "🏦",
+          "title": "Citigroup expected to remain under regulatory consent orders into 2027",
           "bullets": [
-            "The carveout includes BWX Technologies’ medical business.",
-            "The unit includes stable medical isotopes operations.",
-            "Axios reported completion of the transaction."
+            "Banking watchdogs reportedly said Citi still has data-reporting work to finish.",
+            "Axios said Citigroup shares were down 1.6%.",
+            "The consent orders concern regulatory fixes at the bank."
           ],
-          "source": "Axios Pro Rata",
-          "url": "https://www.axios.com/newsletters/axios-pro-rata-c1e8e40b-1579-4d03-bf91-31681f16d5bf"
+          "source": "Axios",
+          "url": "https://www.axios.com/newsletters/axios-closer-80160f95-345e-42ec-b15d-0c078f268edd"
         },
         {
-          "emoji": "🏘️",
-          "title": "Warburg Pincus withdraws $1.5 billion Ingenia takeover bid",
+          "emoji": "✈️",
+          "title": "Navan raises fiscal 2027 outlook on corporate travel demand",
           "bullets": [
-            "Warburg Pincus pulled its bid for Ingenia Communities.",
-            "AVID Properties remained the only bidder.",
-            "Ingenia operates retirement communities and holiday parks."
+            "Navan raised its annual revenue and operating-income forecasts Tuesday.",
+            "The company cited sustained demand for business travel.",
+            "Navan provides corporate travel and expense management services."
           ],
-          "source": "Axios Pro Rata",
-          "url": "https://www.axios.com/newsletters/axios-pro-rata-c1e8e40b-1579-4d03-bf91-31681f16d5bf"
+          "source": "Reuters / WSAU",
+          "url": "https://wsau.com/more-blog/?back_page_name=News&back_url=%2Fnews%2F90%2F&categories=2272-19%2C2272-528&column_width=0&display_author_name=no&display_date=yes&display_view=no&el_class=&items_per_more_page=25&items_per_page=25&layout=0&length_of_article_summary=320&offset=-145&promo_position=default&sort=publish_date&target="
         },
         {
-          "emoji": "📺",
-          "title": "TIME reports 2026 revenue growth and global expansion",
+          "emoji": "🏭",
+          "title": "Japan manufacturers’ confidence eases from five-year high",
           "bullets": [
-            "TIME said 2026 brought revenue growth.",
-            "The company highlighted business diversification and global expansion.",
-            "It cited partnerships and rankings with Statista."
+            "A Reuters poll showed Japanese factory confidence slipped in December.",
+            "Respondents cited concerns about rising costs and profit pressure.",
+            "The decline followed a five-year high the prior month."
           ],
-          "source": "TIME",
-          "url": "https://time.com/article/2026/12/07/time-accelerates-revenue-growth-business-diversification-and-global-expansion-in-2026/"
+          "source": "Reuters / WSAU",
+          "url": "https://wsau.com/more-blog/?back_page_name=News&back_url=%2Fnews%2F90%2F&categories=2272-19%2C2272-528&column_width=0&display_author_name=no&display_date=yes&display_view=no&el_class=&items_per_more_page=25&items_per_page=25&layout=0&length_of_article_summary=320&offset=-145&promo_position=default&sort=publish_date&target="
         }
       ]
     },
     "tech": {
       "label": "Tech",
-      "icon": "💻",
-      "subtitle": "Technology and AI headlines",
+      "icon": "🧠",
+      "subtitle": "Top technology stories from the last 1–2 days",
       "articles": [
         {
-          "emoji": "🤖",
-          "title": "Microsoft president urges legal limits for dangerous AI capabilities",
+          "emoji": "🧩",
+          "title": "US indictment alleges Nvidia AI chips were diverted to China",
           "bullets": [
-            "Brad Smith called for AI safety guardrails.",
-            "He urged legal limits on dangerous capabilities.",
-            "The comments joined wider industry regulation calls."
+            "The Justice Department unsealed an indictment Tuesday.",
+            "Prosecutors alleged servers containing Nvidia AI chips were diverted to China.",
+            "The case involved a Chinese executive working on behalf of Megaspeed."
           ],
-          "source": "AP",
-          "url": "https://apnews.com/article/d5b36b40e9086d99e62387ff016e37dc"
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/67fe564c3127ff479cc61f6b170ee8e5"
         },
         {
-          "emoji": "🔌",
-          "title": "US indictment alleges Nvidia AI chips were smuggled to China",
+          "emoji": "🇳🇱",
+          "title": "ASML restrictions become focus of Dutch-US chip diplomacy",
           "bullets": [
-            "The case names Singapore-based Megaspeed.",
-            "Prosecutors allege facilitation of advanced-chip smuggling.",
-            "It adds pressure to US export-control enforcement."
+            "The Dutch trade minister headed to Washington to lobby against new restrictions.",
+            "The measure would curb ASML sales to Chinese companies.",
+            "ASML machines are essential for advanced semiconductor manufacturing."
           ],
-          "source": "AP",
-          "url": "https://apnews.com/article/c8614fe35c78ba7f54b6bd28c1cd306c"
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/d0054b543e6cc7ce79021e20a7278af8"
         },
         {
-          "emoji": "🧠",
-          "title": "Axios reports Nvidia-China probe raises DeepSeek questions",
+          "emoji": "🖥️",
+          "title": "MIT quantum lab buys Google supercomputing machine",
           "bullets": [
-            "Lawmakers released Nvidia hearing transcripts.",
-            "Axios linked Mellanox technology access to DeepSeek questions.",
-            "The report centers on a past China-related deal."
+            "MIT announced the purchase Wednesday morning.",
+            "Terms of the sale were not disclosed.",
+            "Axios said the deal could intensify quantum-computing competition."
+          ],
+          "source": "Axios Boston",
+          "url": "https://www.axios.com/local/boston/2026/12/09/mit-buys-google-supercomputing-machine"
+        },
+        {
+          "emoji": "📰",
+          "title": "McClatchy journalists told to use AI content-scaling tool weekly",
+          "bullets": [
+            "Unionized McClatchy journalists were told to use the tool at least weekly.",
+            "The tool creates stories summarizing reporters’ previous work.",
+            "The mandate was reported in Axios Media Trends."
           ],
           "source": "Axios",
-          "url": "https://www.axios.com/2026/12/08/nvidia-china-mellanox-deepseek-jensen"
+          "url": "https://www.axios.com/newsletters/axios-media-trends-9b49e400-f345-11f1-a7a7-c580f5ee8247"
         },
         {
           "emoji": "🔐",
-          "title": "AI cryptography fears spur fresh security concerns",
+          "title": "Australia’s under-16 social media ban turns one with limited impact",
           "bullets": [
-            "Tech briefing cited reports on AI and cryptography risks.",
-            "Binance reportedly moved bitcoin to fresh wallets.",
-            "Major tech firms urged stronger encryption adoption."
+            "Reuters reported the world-first ban reaches its first anniversary Thursday.",
+            "Studies found teen usage has barely changed.",
+            "Compliance and enforcement remain central questions around the law."
           ],
-          "source": "The Hindu / Sifted tech briefing",
-          "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.08_12_2026.pdf#page=13"
-        },
-        {
-          "emoji": "🏗️",
-          "title": "Meta drops data-center nondisclosure demands for governments",
-          "bullets": [
-            "A tech roundup said Meta ended active NDA requirements.",
-            "The move followed similar steps by Amazon and Microsoft.",
-            "The policy concerned data-center projects with officials."
-          ],
-          "source": "The day's tech, sifted",
-          "url": "https://sift.yasint.dev/2026-12-08.html"
+          "source": "Reuters / WSAU",
+          "url": "https://wsau.com/more-blog/?back_page_name=News&back_url=%2Fnews%2F90%2F&categories=2272-19%2C2272-528&column_width=0&display_author_name=no&display_date=yes&display_view=no&el_class=&items_per_more_page=25&items_per_page=25&layout=0&length_of_article_summary=320&offset=-145&promo_position=default&sort=publish_date&target="
         }
       ]
     }
