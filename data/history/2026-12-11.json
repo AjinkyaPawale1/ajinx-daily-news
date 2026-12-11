@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-11",
+  "displayDate": "Friday, December 11, 2026",
+  "categories": {
+    "us": {
+      "label": "US News",
+      "icon": "🇺🇸",
+      "subtitle": "Top domestic stories from the last 1–2 days",
+      "articles": [
+        {
+          "emoji": "🏛️",
+          "title": "Senate moves toward vote to avert midnight government shutdown",
+          "bullets": [
+            "Senate leaders expected passage of a House funding bill before Friday’s deadline.",
+            "Republicans dropped a broader year-end package amid time pressure.",
+            "Trump said officials were working to avoid a shutdown."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/345a82bc368112e4615bca100d831313"
+        },
+        {
+          "emoji": "🪖",
+          "title": "Defense bill would block Trump’s Department of War rebranding",
+          "bullets": [
+            "Lawmakers neared agreement on a roughly $1 trillion defense policy bill.",
+            "The measure would reject renaming the Defense Department.",
+            "It would require details on Iran war costs and military firings."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/b49a62fa840d3f07852ac4d8a1e23993"
+        },
+        {
+          "emoji": "🌾",
+          "title": "House prepares farm bill vote with bipartisan support",
+          "bullets": [
+            "The five-year bill would strengthen safety-net programs for farmers.",
+            "It delays looming SNAP cost-share changes for two years.",
+            "The measure drew unusual buy-in from both parties."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/776d9ada83725235ce650b4cb83e5e43"
+        },
+        {
+          "emoji": "🥊",
+          "title": "Trump signs Muhammad Ali American Boxing Revival Act",
+          "bullets": [
+            "The law updates federal boxing regulations.",
+            "It sets requirements for minimum boxer earnings.",
+            "It also expands healthcare benefits and training access."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/da1045e56c499f64d0b14e24ac964f4c"
+        },
+        {
+          "emoji": "🏗️",
+          "title": "Trump TikTok-settlement plan for DC projects draws legal criticism",
+          "bullets": [
+            "Critics objected to using $300 million from a TikTok settlement.",
+            "Funds were shifted toward National Park Service-linked Washington projects.",
+            "Advocates said parks face a large maintenance backlog."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/dcfbf7e9719f609a09a4a4fe605bbe6c"
+        }
+      ]
+    },
+    "global": {
+      "label": "Global",
+      "icon": "🌍",
+      "subtitle": "Top worldwide stories from the last 1–2 days",
+      "articles": [
+        {
+          "emoji": "💣",
+          "title": "Car bomb in Kyiv kills four, including senior Ukrainian commander",
+          "bullets": [
+            "A car bomb exploded in central Kyiv on Friday.",
+            "Four people were killed, including a senior Ukrainian military commander.",
+            "The attack came amid the ongoing Russia-Ukraine war."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/78b77d819e3b19773f01337bd4335d73"
+        },
+        {
+          "emoji": "🦠",
+          "title": "Congo Ebola outbreak tops 13,000 confirmed cases",
+          "bullets": [
+            "Eastern Congo’s Ebola outbreak surpassed 13,000 confirmed cases.",
+            "Government data showed the milestone on Friday.",
+            "Violence continues obstructing containment efforts."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/7a07ad57121926020b555aecd57a5fe5"
+        },
+        {
+          "emoji": "🚢",
+          "title": "Tanker fired on in Gulf of Aden amid wider Mideast tensions",
+          "bullets": [
+            "A tanker was shot at in the Gulf of Aden.",
+            "World leaders congratulated Israel’s new prime minister, Gadi Eisenkot.",
+            "Iran also reported closures tied to fuel use and influenza."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/f03f37209ff8d72b30ebb10b2fc0210a"
+        },
+        {
+          "emoji": "🇫🇷",
+          "title": "French Prime Minister Lecornu survives no-confidence votes",
+          "bullets": [
+            "Sébastien Lecornu survived two no-confidence votes Friday.",
+            "He then invoked constitutional powers to advance the budget.",
+            "The episode highlighted dependence on the far right."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/b40abcb5f5a84b22826f001543d8ca4f"
+        },
+        {
+          "emoji": "🇨🇳",
+          "title": "China confirms Xi Jinping will attend G20 summit in Florida",
+          "bullets": [
+            "China said Xi Jinping will attend next week’s G20 summit.",
+            "Beijing declined to say whether the US trade truce would be extended.",
+            "Xi plans to outline proposals for global economic growth."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/94e8982d64faf43f20c6ef1e95e9efc1"
+        }
+      ]
+    },
+    "india": {
+      "label": "India News",
+      "icon": "🇮🇳",
+      "subtitle": "Top India-linked stories from the last 1–2 days",
+      "articles": [
+        {
+          "emoji": "🤝",
+          "title": "Modi visits Canada with free-trade deal in sight",
+          "bullets": [
+            "Narendra Modi began a Canada visit on December 11.",
+            "The trip follows years of diplomatic strain after expulsions.",
+            "Both sides are seeking progress on trade and security cooperation."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/04764c626bb9d83a1aa1f2711492f429"
+        },
+        {
+          "emoji": "🔐",
+          "title": "India and Canada seek intelligence-sharing safeguards",
+          "bullets": [
+            "Officials aimed to finalize safeguards for sensitive information sharing.",
+            "The effort follows the countries’ 2023 diplomatic rupture.",
+            "The accord could support closer defense and technology cooperation."
+          ],
+          "source": "Reuters via WNWN-FM",
+          "url": "https://wincountry.com/2026/12/10/india-canada-seek-safeguards-for-intelligence-sharing-after-2023-rupture/"
+        },
+        {
+          "emoji": "✈️",
+          "title": "Modi’s December 10–17 foreign tour includes Canada, US and Belgium",
+          "bullets": [
+            "India’s foreign ministry announced Modi’s multi-country itinerary.",
+            "The trip includes the Czech Republic, Canada, US and Belgium.",
+            "Trade and investment are key agenda items."
+          ],
+          "source": "Reuters via MarketScreener",
+          "url": "https://uk.marketscreener.com/news/india-pm-modi-to-visit-czech-republic-canada-us-belgium-from-december-10-17-ce7851d3da8af521"
+        },
+        {
+          "emoji": "🏦",
+          "title": "Citigroup reportedly injects $2.4 billion to expand India operations",
+          "bullets": [
+            "Bloomberg reported Citigroup added $2.4 billion for India expansion.",
+            "The item appeared in Reuters-linked market headlines Friday.",
+            "The move underscores large banks’ continued India focus."
+          ],
+          "source": "Reuters / Bloomberg via StreetInsider",
+          "url": "https://new.streetinsider.com/Reuters/Asia%2Bshares%2Bbend%2Bunder%2BAI%2Bstress%3B%2BApple%2Bearnings%2Bloom/images/news2/272/27267775/LYNXNPEMA101F.jpg"
+        },
+        {
+          "emoji": "📈",
+          "title": "India inflation expected to rise in November, Reuters poll says",
+          "bullets": [
+            "A Reuters poll expected higher November inflation.",
+            "Elevated food prices were cited as a driver.",
+            "The report came ahead of official inflation data."
+          ],
+          "source": "Reuters via The Economic Times",
+          "url": "https://economictimes.indiatimes.com/topic/reuters-india/news"
+        }
+      ]
+    },
+    "stocks": {
+      "label": "US Stocks",
+      "icon": "📈",
+      "subtitle": "Top market movers and US market stories",
+      "articles": [
+        {
+          "emoji": "📉",
+          "title": "Dow plunges more than 1,500 points in sharp Wall Street selloff",
+          "bullets": [
+            "The Dow fell 1,586.58 points on Thursday.",
+            "The S&P 500 and Nasdaq also dropped about 3%.",
+            "AI financing worries and Fed-rate concerns weighed on sentiment."
+          ],
+          "source": "Reuters / Yahoo Finance via YouTube summary",
+          "url": "https://www.youtube.com/watch?v=CoZ6tuhsgOc"
+        },
+        {
+          "emoji": "🧠",
+          "title": "AI-linked stocks under pressure as financing worries spread",
+          "bullets": [
+            "AI financing concerns hit major technology shares.",
+            "Data-center funding stress weighed on sentiment.",
+            "The selloff affected both stocks and the broader economy outlook."
+          ],
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/11/nvidia-financing-nscale-ai"
+        },
+        {
+          "emoji": "🛢️",
+          "title": "US futures point higher as oil tumbles after Israel power shift",
+          "bullets": [
+            "US market futures were higher early Friday.",
+            "Oil prices fell after Israel’s political transition.",
+            "The move followed a volatile week for global markets."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/c7c4583ff8491399ed73805531756146"
+        },
+        {
+          "emoji": "💻",
+          "title": "Broadcom rises after strong AI semiconductor revenue report",
+          "bullets": [
+            "Broadcom shares rose about 2% Thursday.",
+            "AI semiconductor revenue reportedly surged 245%.",
+            "The move contrasted with wider tech-market weakness."
+          ],
+          "source": "Reuters / Yahoo Finance via YouTube summary",
+          "url": "https://www.youtube.com/watch?v=CoZ6tuhsgOc"
+        },
+        {
+          "emoji": "👞",
+          "title": "Birkenstock tumbles after weak guidance and inventory concerns",
+          "bullets": [
+            "Birkenstock shares fell sharply in Thursday premarket trading.",
+            "Investors reacted to weak 2027 guidance.",
+            "Inventory issues raised concerns about consumer demand."
+          ],
+          "source": "Yahoo Finance / Reuters / CNBC via YouTube summary",
+          "url": "https://www.youtube.com/watch?v=qO6WdjZg33s"
+        }
+      ]
+    },
+    "business": {
+      "label": "Business",
+      "icon": "💼",
+      "subtitle": "Top corporate and economy stories",
+      "articles": [
+        {
+          "emoji": "🏦",
+          "title": "Fed rate hike fuels market and business uncertainty",
+          "bullets": [
+            "The Federal Reserve raised rates by 25 basis points Wednesday.",
+            "Markets focused on signals for additional hikes.",
+            "Trump publicly criticized Fed policy after the decision."
+          ],
+          "source": "AP / Kiplinger",
+          "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+        },
+        {
+          "emoji": "🏨",
+          "title": "Trump’s Doral G20 plans renew scrutiny of presidency and private business",
+          "bullets": [
+            "Trump is set to host world leaders at Trump National Doral.",
+            "Critics said the venue raises conflict-of-interest concerns.",
+            "Some leaders reportedly will not stay at the property."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/99bcadf28fd540e4e044f11c35162b91"
+        },
+        {
+          "emoji": "❄️",
+          "title": "Samsung to buy Modexus Solutions in $14.5 billion cash deal",
+          "bullets": [
+            "Samsung agreed to buy Modexus Solutions for $14.5 billion.",
+            "Modexus makes commercial HVAC and data-center cooling systems.",
+            "The deal expands Samsung’s AI-infrastructure exposure."
+          ],
+          "source": "Axios / CNBC",
+          "url": "https://www.axios.com/newsletters/axios-pro-rata-8259697b-a43a-4870-986d-b38d3fa0b26e"
+        },
+        {
+          "emoji": "💳",
+          "title": "Plaid hires bankers for potential 2027 IPO",
+          "bullets": [
+            "Plaid reportedly hired bankers for an IPO process.",
+            "The offering could come in the first quarter of 2027.",
+            "Reports suggested a valuation around $15 billion or more."
+          ],
+          "source": "Reuters via TechSnif",
+          "url": "https://techsnif.com/archive?m=12&y=2026"
+        },
+        {
+          "emoji": "🏭",
+          "title": "BII plans £1.7 billion investment in India, report says",
+          "bullets": [
+            "British International Investment planned a major India commitment.",
+            "The reported investment totaled about £1.7 billion.",
+            "The story appeared in a December 11 news digest citing Reuters."
+          ],
+          "source": "Reuters via GovJobs",
+          "url": "https://www.govjobs.net.in/News-Digest-for-11-December-2026-Top-20-Latest-News-7436/page-2"
+        }
+      ]
+    },
+    "tech": {
+      "label": "Tech",
+      "icon": "🧪",
+      "subtitle": "Top technology stories",
+      "articles": [
+        {
+          "emoji": "🛡️",
+          "title": "State agencies face cyberattacks after loss of web-security grants",
+          "bullets": [
+            "Cyberattacks are hitting state government agencies.",
+            "Many agencies lost federal grant funding for web security.",
+            "States are suing the Trump administration over the funding."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/e8eeb570a6fc22d015c21898e498d609"
+        },
+        {
+          "emoji": "🤖",
+          "title": "JPMorgan and Microsoft leaders warn Congress on AI cyberthreats",
+          "bullets": [
+            "Jamie Dimon and Brad Smith briefed lawmakers this week.",
+            "They warned AI-enabled cyberattacks could disrupt critical infrastructure.",
+            "Banks and technology companies were cited as vulnerable targets."
+          ],
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/11/jamie-dimon-brad-smith-ai-cyberattacks-congress"
+        },
+        {
+          "emoji": "🛰️",
+          "title": "US generals alarmed by China’s rapid space developments",
+          "bullets": [
+            "Senior US generals warned about China’s fast space advances.",
+            "Reuters reported China is developing satellite-based missile-interceptor technology.",
+            "US officials tied capabilities to budget and security concerns."
+          ],
+          "source": "Axios / Reuters",
+          "url": "https://www.axios.com/2026/12/10/chinas-incredibly-fast-space-developments-alarm-top-generals"
+        },
+        {
+          "emoji": "🧾",
+          "title": "Nvidia pledges end-to-end compliance model after congressional scrutiny",
+          "bullets": [
+            "Jensen Huang testified before the House Intelligence Committee Thursday.",
+            "Nvidia said it would retain ownership of supplied AI systems.",
+            "The plan includes end-user disclosures, licenses and inspections."
+          ],
+          "source": "DailyHub / Bloomberg",
+          "url": "https://bysunup.com/edition/2026-12-11"
+        },
+        {
+          "emoji": "🔐",
+          "title": "SEC proposes crypto broker-dealer rule changes",
+          "bullets": [
+            "The SEC proposed changes covering crypto broker-dealer requirements.",
+            "Rules addressed custody and capital requirements for crypto assets.",
+            "The proposal was reported in Friday market briefs."
+          ],
+          "source": "Reuters via DailyHub",
+          "url": "https://dailyhub.io/daily/2026-12-11"
+        }
+      ]
+    }
+  }
+}
