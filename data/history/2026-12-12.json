@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-12",
+  "displayDate": "Saturday, December 12, 2026",
+  "categories": {
+    "us": {
+      "label": "US News",
+      "icon": "🇺🇸",
+      "subtitle": "Top domestic stories from the last 1–2 days",
+      "articles": [
+        {
+          "emoji": "🏛️",
+          "title": "Senate passes stopgap funding bill, sending it to Trump",
+          "bullets": [
+            "The Senate approved legislation to avert a government shutdown.",
+            "The bill passed hours before a midnight deadline.",
+            "The measure was sent to President Trump for signature."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/f9c60caef79b0dda325e992fea08aa74"
+        },
+        {
+          "emoji": "⚖️",
+          "title": "Supreme Court to review Trump administration’s U.S. attorney appointments",
+          "bullets": [
+            "The court will hear disputes over unconfirmed federal prosecutor appointments.",
+            "The cases involve Trump administration efforts to keep appointees in charge.",
+            "Lower-court challenges have questioned the legality of the arrangements."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/0a22621e9eb6c82488ce786a9e687fac"
+        },
+        {
+          "emoji": "🛡️",
+          "title": "Trump orders federal cybersecurity review as AI attacks rise",
+          "bullets": [
+            "Trump issued a memo addressing AI-driven cyber threats.",
+            "The review targets vulnerabilities in critical infrastructure and government systems.",
+            "Agencies were directed to consider stronger AI cybersecurity tools."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/29551f3dce15430cab197919bfaa04f6"
+        },
+        {
+          "emoji": "🏦",
+          "title": "Fed Governor Cook says White House hearing is an ‘ambush’",
+          "bullets": [
+            "Lisa Cook said she would not attend a White House hearing.",
+            "The hearing was scheduled for December 14.",
+            "The dispute followed criticism over interest rates and market losses."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/0b581df281c3cff9ceb78857a88be5a9"
+        },
+        {
+          "emoji": "🌎",
+          "title": "World leaders gather in Miami for G20 summit",
+          "bullets": [
+            "G20 leaders are arriving in Miami for the summit.",
+            "The meeting comes amid deepening global divisions.",
+            "Questions remain about the forum’s influence and relevance."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/2fae2c5c166e7c91132910f8aaa9356c"
+        }
+      ]
+    },
+    "global": {
+      "label": "Global",
+      "icon": "🌍",
+      "subtitle": "Top worldwide stories from the last 1–2 days",
+      "articles": [
+        {
+          "emoji": "🌐",
+          "title": "G20 leaders head to Miami amid doubts over multilateral forums",
+          "bullets": [
+            "World leaders are gathering for the G20 summit in Miami.",
+            "The summit faces questions about global forums’ effectiveness.",
+            "Wars, economic strains, and AI risks are expected themes."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/2fae2c5c166e7c91132910f8aaa9356c"
+        },
+        {
+          "emoji": "🕊️",
+          "title": "Russia and Ukraine reported to prepare holiday ceasefire and prisoner exchange",
+          "bullets": [
+            "Trump said Putin agreed to temporary holiday ceasefires.",
+            "A 3,404-person prisoner exchange was reportedly finalized in Abu Dhabi.",
+            "The ceasefire windows cover New Year’s and Orthodox Christmas periods."
+          ],
+          "source": "Wikipedia summary citing Reuters / BBC News",
+          "url": "https://en.wikipedia.org/wiki/Timeline_of_the_second_Trump_presidency_%282026_Q4%29"
+        },
+        {
+          "emoji": "🇮🇱",
+          "title": "Israel forms new government under Gadi Eisenkot",
+          "bullets": [
+            "Israel’s parliament approved a minority government led by Gadi Eisenkot.",
+            "The vote ended Benjamin Netanyahu’s latest term as prime minister.",
+            "The change affected regional diplomacy and market sentiment."
+          ],
+          "source": "CNBC summary via Swingfolio",
+          "url": "https://swingfolio.com/daily/us/2026-12-11/morning"
+        },
+        {
+          "emoji": "🇦🇺",
+          "title": "Australia says AI is fueling major cyberattacks",
+          "bullets": [
+            "Australia reported cyberattacks across retail, banking, and services.",
+            "A major grocer remained offline for a fourth day.",
+            "Prime Minister Anthony Albanese planned talks with AI company leaders."
+          ],
+          "source": "Reuters via Gulf Times",
+          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/12/main-20261212-1-1797024907.pdf?ts=1797024907#page=9"
+        },
+        {
+          "emoji": "🇬🇧",
+          "title": "UK investigates apparent leak of passport details",
+          "bullets": [
+            "The UK is probing an apparent leak of passport information.",
+            "Reportedly affected people include royals and former prime ministers.",
+            "A researcher identified vulnerabilities in immigration systems of six countries."
+          ],
+          "source": "Wikipedia summary citing UK reports",
+          "url": "https://en.wikipedia.org/wiki/2026_in_the_United_Kingdom"
+        }
+      ]
+    },
+    "india": {
+      "label": "India News",
+      "icon": "🇮🇳",
+      "subtitle": "Top India stories from the last 1–2 days",
+      "articles": [
+        {
+          "emoji": "🤝",
+          "title": "Modi visits Canada as India-Canada ties show signs of reset",
+          "bullets": [
+            "Prime Minister Modi is visiting Canada for bilateral talks.",
+            "Trade discussions are expected to feature prominently.",
+            "Reports describe a reset after earlier diplomatic tensions."
+          ],
+          "source": "The Indian Express / Hindustan Times",
+          "url": "https://indianexpress.com/article/india/india-breaking-news-live-updates-december-12-2026-punjab-up-election-weather-today-pm-modi-canada-visit-11002320/lite/"
+        },
+        {
+          "emoji": "🇨🇿",
+          "title": "India and Czech Republic elevate ties to strategic partnership",
+          "bullets": [
+            "Modi met Czech Prime Minister Andrej Babis in Prague.",
+            "Both countries aim to double bilateral trade in five years.",
+            "Seven agreements covered defence, nuclear cooperation, and railways."
+          ],
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/india-breaking-news-live-updates-december-12-2026-punjab-up-election-weather-today-pm-modi-canada-visit-11002320/lite/"
+        },
+        {
+          "emoji": "💧",
+          "title": "India-Bangladesh Ganga Water Treaty expires without renewal",
+          "bullets": [
+            "The 30-year Ganges Water Sharing Treaty expired on December 12.",
+            "Talks remain deadlocked over lean-season Farakka water allocation.",
+            "The issue affects India-Bangladesh river-sharing diplomacy."
+          ],
+          "source": "The Hindu / Indian Express / NEXT IAS",
+          "url": "https://www.nextias.com/ca/headlines-of-the-day/12-12-2026/90680/"
+        },
+        {
+          "emoji": "🐄",
+          "title": "Karnataka passes cow protection bill amid BJP protest",
+          "bullets": [
+            "Karnataka passed a new cow protection and animal preservation bill.",
+            "The 2026 bill repeals the earlier 2020 law.",
+            "Reports cite stricter penalties and cattle welfare provisions."
+          ],
+          "source": "New Indian Express / Deccan Herald / NDTV via Mundi Fact",
+          "url": "https://mundifact.com/briefing/india/2026-12-12"
+        },
+        {
+          "emoji": "🚔",
+          "title": "Delhi University teacher arrested in wife’s dowry death case",
+          "bullets": [
+            "Rahul Kumar was arrested after his wife’s death in Northwest Delhi.",
+            "Police registered charges related to dowry death.",
+            "Her father alleged a Rs 2 crore demand in the FIR."
+          ],
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/india-breaking-news-live-updates-december-12-2026-punjab-up-election-weather-today-pm-modi-canada-visit-11002320/lite/"
+        }
+      ]
+    },
+    "stocks": {
+      "label": "US Stocks",
+      "icon": "📈",
+      "subtitle": "Top U.S. market movers and market stories",
+      "articles": [
+        {
+          "emoji": "📊",
+          "title": "Nasdaq and S&P 500 rebound after tech-led selloff",
+          "bullets": [
+            "The Nasdaq Composite and S&P 500 ended higher Friday.",
+            "Investors reassessed Thursday’s steep technology-led losses.",
+            "Reuters cited a drop in oil as part of the market backdrop."
+          ],
+          "source": "Reuters via StreetInsider",
+          "url": "https://www.streetinsider.com/?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "emoji": "💻",
+          "title": "Dell shares fall after report on Nvidia server sales overhaul",
+          "bullets": [
+            "Dell shares fell around 5% in Friday premarket trading.",
+            "The Wall Street Journal reported Nvidia planned sales-model changes.",
+            "The report pressured AI server revenue expectations."
+          ],
+          "source": "StreetInsider / Wall Street Journal",
+          "url": "https://www.streetinsider.com/?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "emoji": "🟢",
+          "title": "Broadcom jumps after market digests AI-chip outlook",
+          "bullets": [
+            "Broadcom shares were cited as jumping about 9%.",
+            "The move came during Friday’s technology-stock rebound.",
+            "Chip stocks recovered after the prior session’s AI-linked selloff."
+          ],
+          "source": "Reuters / Bloomberg summary via YouTube market wrap",
+          "url": "https://www.youtube.com/watch?v=D_3lOs19GrA"
+        },
+        {
+          "emoji": "🛢️",
+          "title": "Oil slump drags energy names as crude drops nearly 6%",
+          "bullets": [
+            "U.S. crude fell about 5.8% in late trade.",
+            "Exxon Mobil was cited down more than 5%.",
+            "Energy shares lagged as geopolitical risk premium eased."
+          ],
+          "source": "CNBC summary via YouTube market wrap",
+          "url": "https://www.youtube.com/watch?v=BO83bxNz0lM"
+        },
+        {
+          "emoji": "🏭",
+          "title": "GE Vernova drops after JPMorgan downgrade",
+          "bullets": [
+            "GE Vernova fell 12.7% for the week.",
+            "JPMorgan downgraded the stock to Neutral.",
+            "The downgrade cited peaking power orders and free cash flow."
+          ],
+          "source": "CNBC via Common Sense Desk",
+          "url": "https://commonsensedesk.com/news/stock-market-this-week-biggest-winners-losers-december-11-2026/"
+        }
+      ]
+    },
+    "business": {
+      "label": "Business",
+      "icon": "💼",
+      "subtitle": "Top corporate and business stories",
+      "articles": [
+        {
+          "emoji": "🤖",
+          "title": "Vance to urge CEOs to share AI gains with workers",
+          "bullets": [
+            "Vice President Vance planned remarks to top CEOs in Miami.",
+            "He was expected to warn about backlash against concentrated AI gains.",
+            "The remarks came as executives gathered around the G20."
+          ],
+          "source": "Axios",
+          "url": "https://www.axios.com"
+        },
+        {
+          "emoji": "🏦",
+          "title": "JPMorgan and Microsoft leaders warn Congress on AI cyber risk",
+          "bullets": [
+            "Jamie Dimon and Brad Smith briefed lawmakers on AI cyber threats.",
+            "They urged Congress to act before attacks threaten critical systems.",
+            "The briefing compared risks to past financial-crisis warnings."
+          ],
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/11/jamie-dimon-brad-smith-ai-cyberattacks-congress"
+        },
+        {
+          "emoji": "🏗️",
+          "title": "AI data-center financing concerns unsettle credit markets",
+          "bullets": [
+            "Reuters reported debt tied to AI buildout is worrying credit markets.",
+            "Concerns rose after a data-center pause highlighted funding costs.",
+            "The issue weighed on AI infrastructure sentiment."
+          ],
+          "source": "Reuters via The Fleet Dispatch",
+          "url": "https://thefleetdispatch.com/"
+        },
+        {
+          "emoji": "✈️",
+          "title": "Boeing jetliner deliveries dip in November",
+          "bullets": [
+            "Reuters reported Boeing deliveries declined in November.",
+            "The update came amid closely watched aircraft production trends.",
+            "Delivery figures remain important for Boeing cash flow."
+          ],
+          "source": "Reuters via The Boom Bust",
+          "url": "https://www.theboombust.com/post/pre-market-brief-saturday-december-12-2026-markets-closed"
+        },
+        {
+          "emoji": "🧘",
+          "title": "Lululemon exits footwear business after weak performance",
+          "bullets": [
+            "Lululemon said it is leaving the footwear category.",
+            "The company entered footwear in 2022 under a previous CEO.",
+            "Bloomberg reported footwear remained a small share of sales."
+          ],
+          "source": "Axios / Bloomberg",
+          "url": "https://www.axios.com/newsletters/axios-closer-80160f95-345e-42ec-b15d-0c078f268edd"
+        }
+      ]
+    },
+    "tech": {
+      "label": "Tech",
+      "icon": "💻",
+      "subtitle": "Top technology stories from the last 1–2 days",
+      "articles": [
+        {
+          "emoji": "🛡️",
+          "title": "Trump orders cybersecurity review focused on AI-fueled attacks",
+          "bullets": [
+            "The administration ordered a review of federal cybersecurity posture.",
+            "The memo cited AI-enhanced attacks and system outages.",
+            "Agencies were told to upgrade legacy technology and defenses."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/29551f3dce15430cab197919bfaa04f6"
+        },
+        {
+          "emoji": "🧠",
+          "title": "OpenAI reportedly rolls out GPT-6.3 Astra model",
+          "bullets": [
+            "Reports said OpenAI is rolling out GPT-6.3 Astra.",
+            "The model is described as natively perceiving audio and video.",
+            "The rollout was reported by The Verge and tech aggregators."
+          ],
+          "source": "The Verge via EpiFive",
+          "url": "https://www.epifive.com/news/live/2026-12-12"
+        },
+        {
+          "emoji": "📦",
+          "title": "Stolen OAuth token linked to malicious npm package attack",
+          "bullets": [
+            "A compromised Nx Console extension was reportedly involved.",
+            "Attackers used a stolen OAuth token in the campaign.",
+            "Malicious npm packages were part of the software-supply-chain attack."
+          ],
+          "source": "BBC Technology via ByteBrief",
+          "url": "https://bytebrief.ai/brief/2026-12-12"
+        },
+        {
+          "emoji": "🔐",
+          "title": "Tech companies call for faster post-quantum cryptography transition",
+          "bullets": [
+            "Eight major tech companies issued a joint security statement.",
+            "Participants included OpenAI, Anthropic, Google, and Microsoft.",
+            "They urged accelerated adoption of post-quantum cryptography."
+          ],
+          "source": "Wikipedia summary citing Reuters / BBC News",
+          "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States"
+        },
+        {
+          "emoji": "🇨🇳",
+          "title": "U.S. charges Chinese executive over Nvidia servers sent to China",
+          "bullets": [
+            "Federal prosecutors added Shuwei Shao to a Nvidia server case.",
+            "The indictment concerns alleged diversion of AI servers to China.",
+            "The case involves Singapore-based neocloud company Megaspeed."
+          ],
+          "source": "Reuters / Axios",
+          "url": "https://www.axios.com/newsletters/axios-closer-80160f95-345e-42ec-b15d-0c078f268edd"
+        }
+      ]
+    }
+  }
+}
