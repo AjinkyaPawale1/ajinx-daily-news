@@ -1,376 +1,376 @@
 {
-  "date": "2026-12-13",
-  "displayDate": "Sunday, December 13, 2026",
+  "date": "2026-12-14",
+  "displayDate": "Monday, December 14, 2026",
   "categories": {
     "us": {
       "label": "US News",
       "icon": "🇺🇸",
-      "subtitle": "Top domestic headlines from the last 1–2 days",
+      "subtitle": "Top domestic stories in the United States",
       "articles": [
         {
-          "emoji": "⛳",
-          "title": "Judge blocks Trump’s Washington public golf-course renovation plan",
-          "bullets": [
-            "A federal judge issued a preliminary injunction against the planned course renovation.",
-            "The ruling is another setback to Trump’s Washington redevelopment agenda.",
-            "The dispute centers on a historic public golf course in Washington, D.C."
-          ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/cdf90840e8183f47f1f45d690ce84c7d"
-        },
-        {
           "emoji": "🏛️",
-          "title": "Trump signs stopgap bill averting a government shutdown",
+          "title": "Trump signs stopgap bill funding US government through March",
           "bullets": [
-            "The legislation funds most federal agencies through March 19.",
-            "Trump signed the measure Saturday after Congress passed narrower funding legislation.",
-            "Veterans Affairs, military construction and legislative branch funding received full-year money."
+            "Trump signed a stopgap spending bill after Senate passage.",
+            "The measure funds most federal agencies through March 19.",
+            "The bill averted a shutdown before a midnight deadline."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/f13c82f6a5b1f25e14dc8a0cf4792a03"
+          "source": "Time / AP",
+          "url": "https://time.com/article/2026/12/12/trump-signs-stopgap-funding-bill-to-fund-government-through-march/"
         },
         {
-          "emoji": "🕌",
-          "title": "Deadly Milwaukee mosque attack intensifies concerns for US Muslims",
+          "emoji": "📊",
+          "title": "AP-NORC poll finds prices remain Americans’ top worry",
           "bullets": [
-            "AP reported the attack capped a year of trauma and political gains for Muslim Americans.",
-            "Muslim American leaders linked the incident to broader anti-Muslim hate concerns.",
-            "The story follows major midterm victories hailed by Muslim American groups."
+            "A new AP-NORC poll shows rising frustration over elevated prices.",
+            "Many respondents named the economy among top 2027 priorities.",
+            "Technology and AI also appeared more often in public concerns."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/c70eb31dc2cce60b7fd6b643e28bf66c"
+          "source": "AP",
+          "url": "https://apnews.com/article/dd005da8be564dcf83e0e0e09de5276e"
         },
         {
-          "emoji": "🕯️",
-          "title": "Rallies across US honor Chinese immigrant killed in NYC subway attack",
+          "emoji": "🌋",
+          "title": "Kilauea volcano erupts again in Hawaii",
           "bullets": [
-            "Thousands joined rallies, marches and vigils across multiple US cities.",
-            "Demonstrators demanded accountability after Jacky Liang’s fatal subway beating.",
-            "Los Angeles protesters carried signs reading “Stop Asian Hate” and “Justice for Jacky Liang.”"
+            "Lava spewed from a crater at Hawaii’s Kilauea volcano.",
+            "The eruption was included in AP’s Monday top stories.",
+            "Officials continued monitoring volcanic activity on the island."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/612cd5e5255642b4eec070f0ac06e8a7"
+          "source": "AP / Yahoo News",
+          "url": "https://www.yahoo.com/news/videos/ap-top-stories-december-14-115933043.html"
         },
         {
-          "emoji": "🤝",
-          "title": "Carney arrives for G20 with more assertive Canada stance toward Trump",
+          "emoji": "🚀",
+          "title": "SpaceX launches US Space Force national security payload",
           "bullets": [
-            "Canadian Prime Minister Mark Carney is attending the Florida G20 summit.",
-            "AP says Carney’s public challenges to Trump boosted his global profile.",
-            "US and Canadian officials continue trying to resolve trade tensions."
+            "A Falcon 9 launched from California with a Space Force payload.",
+            "The mission was listed among AP’s December 14 top stories.",
+            "The launch added to SpaceX’s national-security flight record."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/ff47fe18b5680b3084b0dad88f5294dd"
+          "source": "AP / Yahoo News",
+          "url": "https://www.yahoo.com/news/videos/ap-top-stories-december-14-115933043.html"
+        },
+        {
+          "emoji": "🎬",
+          "title": "‘Zero A.D.’ tops box office, ending ‘Hunger Games’ run",
+          "bullets": [
+            "The Angel Studios biblical drama opened with $14 million.",
+            "It ended three weeks of ‘Hunger Games’ box-office leadership.",
+            "Christopher Nolan’s ‘The Odyssey’ rerelease also added $3.3 million."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/8fba3f81d81f5d8bc26acfedf1820378"
         }
       ]
     },
     "global": {
       "label": "Global",
       "icon": "🌍",
-      "subtitle": "Major worldwide developments from the last 1–2 days",
+      "subtitle": "Major worldwide developments",
       "articles": [
         {
-          "emoji": "🌐",
-          "title": "G20 leaders gather in Florida as Trump hosts summit at Doral",
+          "emoji": "🤝",
+          "title": "World leaders gather in Florida for Trump-hosted G20 summit",
           "bullets": [
-            "World leaders are arriving for the December 14–15 G20 leaders’ summit.",
-            "Trump is hosting the gathering at Trump National Doral near Miami.",
-            "Trade, security and geopolitical crises are expected to dominate discussions."
+            "Leaders are meeting at Trump’s Miami-area golf club.",
+            "Talks are expected to cover AI, trade and Ukraine.",
+            "Some leaders are absent from the two-day summit."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/ff47fe18b5680b3084b0dad88f5294dd"
+          "source": "AP",
+          "url": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d"
         },
         {
-          "emoji": "🇨🇳",
-          "title": "Trump and Xi prepare to meet amid Nvidia-related US-China tensions",
+          "emoji": "🇸🇦",
+          "title": "Trump again urges Saudi Arabia to normalize relations with Israel",
           "bullets": [
-            "Trump and Xi are preparing for another in-person meeting.",
-            "AP says Nvidia fallout has complicated the US-China relationship.",
-            "Advanced chips and AI infrastructure remain central to the dispute."
+            "Trump pressed Saudi Arabia to join the Abraham Accords framework.",
+            "He addressed the issue while discussing a pending nuclear agreement.",
+            "He stopped short of repeating earlier White House warnings."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/1b294e807f6d707c04d60dd84d83a0ab"
+          "source": "AP",
+          "url": "https://apnews.com/article/7f1523cf68d6c746cd9815d9b2ac705c"
         },
         {
-          "emoji": "⛏️",
-          "title": "Peru Senate votes to end informal-mining oversight program",
+          "emoji": "🇨🇦",
+          "title": "Former Canadian Prime Minister Paul Martin dies at 88",
           "bullets": [
-            "Peru’s Senate approved ending the REINFO mining formalization program.",
-            "The vote was 40–13, with two abstentions.",
-            "The program is scheduled to terminate on December 31."
+            "Paul Martin served as Canada’s prime minister from 2003.",
+            "He previously helped eliminate Canada’s federal deficit as finance minister.",
+            "Canadian officials praised his national and global impact."
           ],
-          "source": "Reuters via Devdiscourse",
-          "url": "https://www.devdiscourse.com/article/international/4020547-reuters-world-news-summary?amp="
+          "source": "AP",
+          "url": "https://apnews.com/article/b7fd5b25bbaa78c9f7dc1d3de0454bfe"
         },
         {
-          "emoji": "🇮🇷",
-          "title": "Trump walks back threat to target Iranian power plants",
+          "emoji": "🕊️",
+          "title": "Australia marks first anniversary of Hanukkah attack",
           "bullets": [
-            "CFR’s daily brief said Trump retreated from the power-plant threat.",
-            "The item was included in its December 13 world-news briefing.",
-            "Iran tensions remain part of the wider international agenda."
+            "Australia marked one year since a Hanukkah-related attack.",
+            "AP listed ongoing fear and trauma among Jewish communities.",
+            "The anniversary was included in Monday’s top world headlines."
           ],
-          "source": "Council on Foreign Relations / Reuters",
-          "url": "https://link.cfr.org/public/44846958"
+          "source": "AP / Yahoo News",
+          "url": "https://www.yahoo.com/news/videos/ap-top-stories-december-14-115933043.html"
         },
         {
-          "emoji": "🛢️",
-          "title": "Oil prices fall to lowest level since August",
+          "emoji": "💥",
+          "title": "Serbia tightens security after deadly explosives-factory blasts",
           "bullets": [
-            "Reuters reported crude futures fell sharply Friday.",
-            "Rising inventories and slowing US-economy concerns pressured oil prices.",
-            "The move influenced broader market sentiment before the new week."
+            "Serbia increased security at military and defense facilities.",
+            "Explosions at an explosives factory killed 14 people.",
+            "More than 1,700 people were reported injured."
           ],
-          "source": "Reuters via StreetInsider",
-          "url": "https://www.streetinsider.com/?mode=f42"
+          "source": "AP / News Channel Nebraska",
+          "url": "https://metro.newschannelnebraska.com/story/370536231/ap-news-summary-at-130-am-est-1"
         }
       ]
     },
     "india": {
       "label": "India News",
       "icon": "🇮🇳",
-      "subtitle": "Top India-focused headlines and scheduled developments",
+      "subtitle": "Top stories from India",
       "articles": [
         {
-          "emoji": "✈️",
-          "title": "Modi’s Canada visit in focus as December 13 news agenda opens",
+          "emoji": "🚔",
+          "title": "Three militants arrested in Manipur over alleged extortion",
           "bullets": [
-            "Dainik Jagran listed Modi’s Canada visit among major December 13 developments.",
-            "The agenda includes India-Canada economic and diplomatic issues.",
-            "The story follows renewed attention to trade and critical-minerals cooperation."
+            "Indian Express reported three militant arrests in Manipur.",
+            "Authorities linked the arrests to alleged extortion activities.",
+            "The update was part of December 14 live India coverage."
           ],
-          "source": "Dainik Jagran English",
-          "url": "https://english.dainikjagranmpcg.com/top-stories/december-13-news-top-india-and-world-news-events/article-51039"
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/india-news-live-updates-14-december-2026-delhi-mumbai-weather-breaking-news-g20-modi-trump-miami-udaipur-microsoft-outage-indigo-cancellation-11004669/lite/"
         },
         {
-          "emoji": "🌊",
-          "title": "Ganga water treaty expiry becomes major India-Bangladesh watch item",
+          "emoji": "🛂",
+          "title": "BSF detects 150-metre cross-border tunnel in Samba sector",
           "bullets": [
-            "Dainik Jagran flagged the Ganga treaty expiry as a key December 13 issue.",
-            "The water-sharing agreement is politically sensitive for India and Bangladesh.",
-            "The item appeared in the outlet’s top India-world events roundup."
+            "The tunnel was found in Jammu and Kashmir’s Samba sector.",
+            "Reports said it was dug from the Pakistani side.",
+            "The discovery followed a foiled infiltration attempt."
           ],
-          "source": "Dainik Jagran English",
-          "url": "https://english.dainikjagranmpcg.com/top-stories/december-13-news-top-india-and-world-news-events/article-51039"
+          "source": "NDTV / India Today / Deccan Herald via Mundi Fact",
+          "url": "https://mundifact.com/briefing/india/2026-12-14"
         },
         {
-          "emoji": "💼",
-          "title": "Reliance settlement worth ₹16,371 crore leads India business agenda",
+          "emoji": "⛏️",
+          "title": "Explosion at Asansol coal mine leaves worker dead, dozens missing",
           "bullets": [
-            "Dainik Jagran listed a ₹16,371-crore Reliance settlement among major events.",
-            "The item was part of its December 13 India and world roundup.",
-            "The case adds to a busy day for Indian corporate news."
+            "News18 reported one worker dead after the blast.",
+            "Nearly 50 people were reported missing at Chinakuri No. 3 mine.",
+            "The mine is located in Asansol, West Bengal."
           ],
-          "source": "Dainik Jagran English",
-          "url": "https://english.dainikjagranmpcg.com/top-stories/december-13-news-top-india-and-world-news-events/article-51039"
+          "source": "News18 via Belgaum Today",
+          "url": "https://belgaum.today/briefing/2026-12-14"
         },
         {
           "emoji": "🤝",
-          "title": "India-Canada CEPA finalization dominates Sunday political coverage",
+          "title": "India and Canada announce task force on transnational crime",
           "bullets": [
-            "Republic TV’s December 13 live coverage highlighted India-Canada CEPA finalization.",
-            "The broadcast also linked the issue to Modi’s diplomatic schedule.",
-            "Trade, energy and critical minerals are central themes in the pact."
+            "India and Canada announced a joint task force.",
+            "The focus includes transnational crime and narcotics.",
+            "The announcement appeared in The Hindu’s December 14 edition."
           ],
-          "source": "Republic TV",
-          "url": "https://www.youtube.com/watch?v=Aar6MnvyKuU"
+          "source": "The Hindu",
+          "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_delhi.14_12_2026.pdf#page=14"
         },
         {
-          "emoji": "🏏",
-          "title": "India-Pakistan cricket highlighted among major December 13 events",
+          "emoji": "💸",
+          "title": "Yogi Adityanath targets December 25 for first ₹10,000 payout",
           "bullets": [
-            "Dainik Jagran included India-Pakistan cricket in its day-ahead roundup.",
-            "The fixture sits alongside major political and economic developments.",
-            "Sports remained a high-interest national story for Sunday audiences."
+            "Uttar Pradesh’s chief minister set a December 25 target.",
+            "The payout is under the CM Kamal Scheme.",
+            "Hindustan Times reported the update on December 14."
           ],
-          "source": "Dainik Jagran English",
-          "url": "https://english.dainikjagranmpcg.com/top-stories/december-13-news-top-india-and-world-news-events/article-51039"
+          "source": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/india-news/page-15809"
         }
       ]
     },
     "stocks": {
       "label": "US Stocks",
       "icon": "📈",
-      "subtitle": "Key US market movers and drivers",
+      "subtitle": "Market movers and Wall Street developments",
       "articles": [
         {
-          "emoji": "📊",
-          "title": "Nasdaq rises as tech stocks rebound after selloff",
+          "emoji": "🟢",
+          "title": "US stock futures tick higher before busy Wall Street week",
           "bullets": [
-            "AP said US stocks held firmer Friday after the prior selloff.",
-            "The Nasdaq Composite gained as AI-linked stocks stabilized.",
-            "Lower oil prices also helped support broader market sentiment."
+            "US futures rose early Monday after a volatile week.",
+            "Oracle earnings are due after Monday’s market close.",
+            "Micron Technology reports later in the week."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
+          "source": "AP",
+          "url": "https://apnews.com/article/12f8d875dd55c856d37575647ac9437c"
         },
         {
           "emoji": "🧠",
-          "title": "AI data-center stocks stabilize after earlier pressure",
+          "title": "Anthropic shares fall as first investor lockup expires",
           "bullets": [
-            "AP noted stability in stocks tied to AI data-center buildouts.",
-            "The move helped offset weakness from the previous session.",
-            "Investors remain focused on AI capital-spending and financing risks."
+            "Anthropic stock was down more than 3.5% premarket.",
+            "The decline came as an early-investor lockup expired.",
+            "AI stocks remained under scrutiny after recent selling."
           ],
-          "source": "Associated Press",
+          "source": "AP",
+          "url": "https://apnews.com/article/12f8d875dd55c856d37575647ac9437c"
+        },
+        {
+          "emoji": "🍎",
+          "title": "Magnificent Seven stocks become a mixed bag in 2026",
+          "bullets": [
+            "Axios said the group is down 4.8% on average this year.",
+            "Performance has diverged among Apple, Nvidia and peers.",
+            "Analysts questioned whether the label still remains useful."
+          ],
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/14/mag-7-stocks-apple-nvidia"
+        },
+        {
+          "emoji": "📉",
+          "title": "Stocks rebound modestly after Thursday’s sharp selloff",
+          "bullets": [
+            "AP said US stocks held firmer on Friday.",
+            "Lower oil prices helped support the market.",
+            "AI data-center-related stocks showed relative stability."
+          ],
+          "source": "AP",
           "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
         },
         {
-          "emoji": "🛢️",
-          "title": "Energy shares lag as crude oil drops",
+          "emoji": "💾",
+          "title": "Micron and memory stocks draw focus before earnings",
           "bullets": [
-            "Reuters reported oil futures fell to their lowest level since August.",
-            "Lower oil prices pressured energy-sector sentiment.",
-            "Rising inventories and slowing-growth concerns weighed on crude."
+            "Micron reports Thursday in a closely watched chip update.",
+            "Kiplinger cited strong DRAM and NAND pricing conditions.",
+            "Memory-stock guidance revisions remain a market focus."
           ],
-          "source": "Reuters via StreetInsider",
-          "url": "https://www.streetinsider.com/?mode=f42"
-        },
-        {
-          "emoji": "💻",
-          "title": "Dell drops after report Nvidia plans data-center product overhaul",
-          "bullets": [
-            "StreetInsider reported Dell shares fell about 5% in premarket trading Friday.",
-            "The move followed a Wall Street Journal report about Nvidia product changes.",
-            "The report added pressure to AI-infrastructure-linked hardware names."
-          ],
-          "source": "StreetInsider / Wall Street Journal",
-          "url": "https://www.streetinsider.com/?mode=f42"
-        },
-        {
-          "emoji": "🧾",
-          "title": "Synopsys jumps after record fiscal 2026 results",
-          "bullets": [
-            "StreetInsider reported Synopsys rose 7% in after-hours trading.",
-            "The company reported record fourth-quarter and full-year fiscal 2026 results.",
-            "The gain made Synopsys a notable late-week tech mover."
-          ],
-          "source": "StreetInsider",
-          "url": "https://www.streetinsider.com/?mode=f42"
+          "source": "Kiplinger",
+          "url": "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks"
         }
       ]
     },
     "business": {
       "label": "Business",
       "icon": "💼",
-      "subtitle": "Corporate and economic stories shaping business news",
+      "subtitle": "Corporate and economic stories",
       "articles": [
         {
-          "emoji": "🏢",
-          "title": "Vance tells Fortune 100 CEOs Trump won immigration argument",
+          "emoji": "🛢️",
+          "title": "BP agrees to sell North Sea business to Serica Energy",
           "bullets": [
-            "Vice President JD Vance addressed corporate leaders on immigration policy.",
-            "He urged companies to fill jobs with Americans before hiring overseas.",
-            "Vance also suggested wider employee stock ownership to share profits."
+            "BP agreed to sell the unit for up to $3.6 billion.",
+            "The deal includes contingent payments.",
+            "BP said it is simplifying its portfolio."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/33e62d28f3abcb438ffad6bd223927f9"
+          "source": "Reuters via Logistics News",
+          "url": "https://logistics.maritimeprofessional.com/transportation/2026/12/14/wall-street-journal-december-14"
         },
         {
-          "emoji": "🏛️",
-          "title": "Federal funding bill averts shutdown risk for businesses",
+          "emoji": "✈️",
+          "title": "Cash-strapped Indian carrier extends suspension of regular flights",
           "bullets": [
-            "Trump signed legislation funding most agencies through March 19.",
-            "The measure removes an immediate shutdown threat to federal operations.",
-            "Congress used narrower House legislation after Senate Democrats blocked broader efforts."
+            "The airline had initially suspended regular flights until December 10.",
+            "The suspension was extended by another seven days.",
+            "PTI cited officials aware of the matter."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/f13c82f6a5b1f25e14dc8a0cf4792a03"
+          "source": "PTI / Reuters via Gulf Times",
+          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/14/business-20261214-1-1797197782.pdf?ts=1797197782#page=2"
+        },
+        {
+          "emoji": "🏦",
+          "title": "Vance warns CEOs to share wealth or risk socialism",
+          "bullets": [
+            "JD Vance addressed wealth inequality in a warning to executives.",
+            "He said Republicans can no longer ignore the issue.",
+            "He cited Bank of America’s employee stock awards."
+          ],
+          "source": "Time",
+          "url": "https://time.com/article/2026/12/13/jd-vance-has-a-warning-for-america-s-ceos-share-the-wealth-or-risk-socialism/"
         },
         {
           "emoji": "🏗️",
-          "title": "Vietnam concludes US trade talks as Trump Tower project is fast-tracked",
+          "title": "Vietnam tariff pact linked to zero duties on US industrial goods",
           "bullets": [
-            "Vietnam said results of US trade talks will be announced soon.",
-            "Hanoi is fast-tracking a $920 million Trump Tower project.",
-            "The US goods trade deficit with Vietnam has grown sharply in 2026."
+            "US officials said Vietnam would reduce industrial-goods tariffs to zero.",
+            "Most US agricultural goods would also receive zero tariffs.",
+            "The issue surfaced before the Florida G20 summit."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/85a698745c502e6a8fbeb563e094288c"
+          "source": "AP",
+          "url": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d"
         },
         {
-          "emoji": "📉",
-          "title": "Investors look to Oracle and Micron after tech-stock pullback",
+          "emoji": "🏠",
+          "title": "Homebuilder earnings watched after weak housing-market year",
           "bullets": [
-            "Reuters said investors are watching Oracle and Micron earnings next week.",
-            "Recent tech-stock weakness reflects concerns about AI buildout risks.",
-            "Retail sales, producer inflation and manufacturing data are also due."
+            "Kiplinger flagged major consumer-discretionary earnings this week.",
+            "Housing-related stocks remain pressured by weak home sales.",
+            "Investors are watching post-close results on Wednesday."
           ],
-          "source": "Reuters via Gulf Times",
-          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/13/business-20261213-1-1797114053.pdf?ts=1797114053#page=3"
-        },
-        {
-          "emoji": "🧾",
-          "title": "SEC proposes relief from off-channel communications rules",
-          "bullets": [
-            "DailyHub cited Financial Advisor reporting on the SEC proposal.",
-            "The plan would offer advisers liability protections and technology flexibility.",
-            "It would also ease some long-standing recordkeeping requirements."
-          ],
-          "source": "DailyHub / Financial Advisor",
-          "url": "https://dailyhub.io/daily/2026-12-13"
+          "source": "Kiplinger",
+          "url": "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks"
         }
       ]
     },
     "tech": {
       "label": "Tech",
-      "icon": "🤖",
-      "subtitle": "Technology and AI headlines from the last 1–2 days",
+      "icon": "💻",
+      "subtitle": "Technology and AI developments",
       "articles": [
         {
-          "emoji": "🧩",
-          "title": "Nvidia fallout complicates Trump-Xi talks on chips and AI",
+          "emoji": "🤖",
+          "title": "G20 agenda to include artificial-intelligence governance",
           "bullets": [
-            "AP reported Nvidia issues are worsening US-China technology tensions.",
-            "Advanced chips, AI models and data centers are central to the dispute.",
-            "Trump and Xi are preparing to meet again around the G20 summit."
+            "AI governance is expected to feature at the Florida G20 summit.",
+            "Trade and Ukraine are also on the agenda.",
+            "The summit begins Monday at Trump’s golf club."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/1b294e807f6d707c04d60dd84d83a0ab"
+          "source": "AP",
+          "url": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d"
+        },
+        {
+          "emoji": "🇳🇱",
+          "title": "Dutch government opposes US chip provision affecting ASML sales to China",
+          "bullets": [
+            "The provision appears in a US defense spending bill.",
+            "It could restrict ASML lithography-machine sales to Chinese firms.",
+            "The Dutch government opposes the proposed language."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d"
         },
         {
           "emoji": "🔐",
-          "title": "Border cyber flaws exposed passport data of prominent figures",
+          "title": "Tech companies back US push for post-quantum cryptography",
           "bullets": [
-            "DailyHub cited CNBC reporting on passport-data exposure.",
-            "The affected names included Sam Altman, Bill Gates and royals.",
-            "The report adds to concerns about sensitive government-data security."
+            "Amazon, Apple, Cloudflare, Microsoft and Oracle backed US guidance.",
+            "The guidance urges migration to NIST post-quantum standards.",
+            "Officials warned organizations to prepare faster for emerging threats."
           ],
-          "source": "DailyHub / CNBC",
-          "url": "https://dailyhub.io/daily/2026-12-13"
+          "source": "AP",
+          "url": "https://apnews.com/article/a3b2a091e71e6ab8c166fe07f1cbe0cf"
         },
         {
-          "emoji": "🖥️",
-          "title": "Musk says neoclouds face bleak prospects after Nscale pauses project",
+          "emoji": "🛰️",
+          "title": "SpaceX launches Falcon 9 with US Space Force payload",
           "bullets": [
-            "DailyHub cited Insider reporting on Nscale’s paused data-center campus.",
-            "The flagship project was estimated to cost nearly $70 billion.",
-            "Musk said neocloud providers have little hope."
+            "The launch carried a national-security payload for the Space Force.",
+            "It departed from California on a Falcon 9 rocket.",
+            "AP included the mission in Monday’s top stories."
           ],
-          "source": "DailyHub / Insider",
-          "url": "https://dailyhub.io/daily/2026-12-13"
+          "source": "AP / Yahoo News",
+          "url": "https://www.yahoo.com/news/videos/ap-top-stories-december-14-115933043.html"
         },
         {
-          "emoji": "⚡",
-          "title": "SpaceX explores Bloom fuel cells for massive Texas data center",
+          "emoji": "📱",
+          "title": "Axios highlights social-media and AI worries in Washington",
           "bullets": [
-            "TechRadar reported SpaceX wants Bloom fuel cells for a Texas data center.",
-            "The proposed deployment would total about 4.3 gigawatts.",
-            "The plan has raised questions about air-pollution permitting thresholds."
+            "Axios reported rising attention to social-media concerns.",
+            "The newsletter cited a $600,000 ad buy in congressional districts.",
+            "Technology issues are increasingly visible in public polling."
           ],
-          "source": "TechRadar",
-          "url": "https://www.techradar.com/pro/spacex-wants-to-power-its-new-texas-data-center-in-texas-using-bloom-fuel-cells-and-some-potentially-suspect-circuiting-of-air-pollution-laws"
-        },
-        {
-          "emoji": "🛡️",
-          "title": "Trump orders AI tools used to strengthen federal cybersecurity",
-          "bullets": [
-            "AP’s live coverage said Trump directed agencies to use advanced AI tools.",
-            "The order targets cybersecurity improvements and legacy technology upgrades.",
-            "Agencies may consider disconnecting some systems from the internet."
-          ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/345a82bc368112e4615bca100d831313"
+          "source": "Axios",
+          "url": "https://www.axios.com/newsletters/axios-am-3d38c23e-1b24-4426-82b0-e4ef2261896c"
         }
       ]
     }
