@@ -1,376 +1,376 @@
 {
-  "date": "2026-12-16",
-  "displayDate": "Wednesday, December 16, 2026",
+  "date": "2026-12-17",
+  "displayDate": "Thursday, December 17, 2026",
   "categories": {
     "us": {
       "label": "US News",
       "icon": "🇺🇸",
-      "subtitle": "Top domestic headlines from the last 1–2 days",
+      "subtitle": "Top domestic stories from the last 1–2 days",
       "articles": [
         {
-          "emoji": "🏛️",
-          "title": "Trump defends hosting G20 at his Doral resort",
+          "emoji": "📄",
+          "title": "Trump vetoes Epstein files bill, setting up possible override fight",
           "bullets": [
-            "Trump rejected corruption concerns during a post-G20 news conference.",
-            "He said the resort was the best location for the summit.",
-            "The event drew scrutiny over public duties and private business interests."
+            "President Trump vetoed legislation requiring more Epstein-related files to be released.",
+            "AP reported the veto came ahead of a midnight deadline.",
+            "Congress could attempt an override if supporters have sufficient votes."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/581fbb14c0355814e7f8657aeb9c9912"
+          "source": "AP",
+          "url": "https://apnews.com/article/14fa6bd167f3d963478b39b570112299"
         },
         {
-          "emoji": "🌎",
-          "title": "G20 summit in Florida ends with focus on Trump, Xi and Putin",
+          "emoji": "🤖",
+          "title": "Trump administration begins tracking AI’s impact on the US economy",
           "bullets": [
-            "Trump gave Xi Jinping high-profile treatment during the summit.",
-            "Putin addressed leaders by video amid criticism over Ukraine.",
-            "AI governance, trade and Ukraine divided leaders at the gathering."
+            "Federal officials began measuring how artificial intelligence is reshaping economic activity.",
+            "The effort comes amid rising concern over jobs, productivity, and national competitiveness.",
+            "The update was part of AP’s live coverage of US policy developments."
           ],
-          "source": "Associated Press",
+          "source": "AP",
           "url": "https://apnews.com/article/3ebbfc0c52330da83ab6a9a2298fa724"
         },
         {
           "emoji": "⚖️",
-          "title": "Trump deposition set in $10 billion BBC defamation lawsuit",
+          "title": "Trump deposition scheduled in $10 billion BBC defamation lawsuit",
           "bullets": [
-            "Trump is scheduled to sit for a deposition starting January 19.",
-            "The lawsuit concerns a BBC edit that the broadcaster apologized for.",
-            "BBC leadership changes followed controversy over the edit."
+            "Trump is set to sit for a deposition starting January 19.",
+            "The lawsuit concerns BBC editing of remarks from January 6, 2021.",
+            "AP reported the date could overlap with the World Economic Forum in Davos."
           ],
-          "source": "Associated Press",
+          "source": "AP",
           "url": "https://apnews.com/article/aca07d5f22096f1483768085db600647"
         },
         {
-          "emoji": "💵",
-          "title": "AI stock boom helps support US consumer spending",
+          "emoji": "🏛️",
+          "title": "House Democrats maneuver around Jeffries leadership vote fallout",
           "bullets": [
-            "AP reported equity gains are boosting higher-income consumer spending.",
-            "Inflation remains a major affordability concern for households.",
-            "Economists cited a wealth effect from strong stock-market performance."
+            "Axios reported several Democrats reversed earlier opposition to Hakeem Jeffries.",
+            "The moves followed internal pressure over committee assignments and party unity.",
+            "The episode reflects post-election Democratic leadership tensions."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/85eaba9c4fe83968e8c28aed506965cd"
+          "source": "Axios",
+          "url": "https://www.axios.com/newsletters/axios-hill-leaders-22f73900-f960-11f1-bf19-59b88520fbe4"
         },
         {
-          "emoji": "📉",
-          "title": "Wall Street falls as Big Tech weakness weighs on indexes",
+          "emoji": "🕵️",
+          "title": "Alaska closes US Senate race investigation with no criminal findings",
           "bullets": [
-            "Major indexes declined as technology shares extended losses.",
-            "Nvidia, Apple and Microsoft were among key stocks pressuring markets.",
-            "Investors questioned AI valuations and future profit expectations."
+            "Alaska officials closed an investigation connected to a US Senate race.",
+            "AP’s news summary said officials found no criminal laws broken.",
+            "The case remained part of national political coverage on December 17."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf"
+          "source": "AP / WV News",
+          "url": "https://www.wvnews.com/newsfeed/us/ap-news-summary-at-12-04-a-m-est/article_ef2469e2-14a9-5faf-93ab-0b2e5f916d1a.html"
         }
       ]
     },
     "global": {
       "label": "Global",
       "icon": "🌍",
-      "subtitle": "Top worldwide developments from the last 1–2 days",
+      "subtitle": "Top worldwide stories from the last 1–2 days",
       "articles": [
         {
+          "emoji": "🏘️",
+          "title": "Israel advances approval for more settler homes in West Bank",
+          "bullets": [
+            "Israel moved forward with approvals for additional settler housing.",
+            "AP included the development in its latest Middle East coverage.",
+            "The move drew attention amid continuing regional violence and diplomacy."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/fe52ff71767eec4d6bbf1ddc672993aa"
+        },
+        {
+          "emoji": "🚨",
+          "title": "WHO says reported Yemen casualties surged in mid-December",
+          "bullets": [
+            "WHO said reported casualties in Yemen rose sharply from December 9 to 14.",
+            "AP reported the average increased to about 140 casualties per day.",
+            "The rise worsened humanitarian concerns across the conflict zone."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/fe52ff71767eec4d6bbf1ddc672993aa"
+        },
+        {
           "emoji": "🤝",
-          "title": "G20 wraps in Miami with divisions over AI, trade and Ukraine",
+          "title": "US envoys oversee prisoner swap between Russia and Ukraine",
           "bullets": [
-            "World leaders ended the summit without clear unity on major disputes.",
-            "Putin’s video appearance drew strong criticism from European leaders.",
-            "AI governance and trade remained central points of disagreement."
+            "AP reported US envoys oversaw a swap involving more than 2,000 prisoners.",
+            "The exchange came amid continued diplomacy over the Russia-Ukraine war.",
+            "Trump’s comments at a G20 news conference highlighted allied disagreements."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/82bb74d00ac9029900fabd2302971d4e"
+          "source": "AP",
+          "url": "https://apnews.com/article/3ebbfc0c52330da83ab6a9a2298fa724"
         },
         {
-          "emoji": "🇺🇦",
-          "title": "Russia and Ukraine conduct major prisoner exchange",
+          "emoji": "🛫",
+          "title": "Trump says Turkey will quickly receive F-35 jets",
           "bullets": [
-            "Reuters reported a large exchange involving Ukrainian and Russian prisoners.",
-            "The swap unfolded amid renewed diplomacy around ceasefire proposals.",
-            "Further releases were expected as part of the broader arrangement."
+            "Trump said Turkey would quickly receive F-35 aircraft it has long sought.",
+            "The statement followed Turkey’s removal of a Russian air-defense system.",
+            "AFP coverage appeared in Kuwait Times’ December 17 international edition."
           ],
-          "source": "Sky News / Reuters",
-          "url": "https://news.sky.com/story/ukraine-war-latest-zelenskyy-backs-christmas-ceasefire-putin-agrees-12541713"
+          "source": "AFP / Kuwait Times",
+          "url": "https://kuwaittimes.com/uploads/pdf/2026/12/17/kt_pdf-20261217-1.pdf?ts=221644#page=6"
         },
         {
-          "emoji": "🇬🇧",
-          "title": "UK plans household charge to fund the BBC",
+          "emoji": "⚖️",
+          "title": "Philippine Vice President Sara Duterte removed after impeachment conviction",
           "bullets": [
-            "The UK government proposed charging every household to fund the BBC.",
-            "The plan follows controversy involving the broadcaster and Trump.",
-            "The BBC remains Britain’s largest media organization."
+            "Wikipedia’s current-events entry reported Duterte was convicted in an impeachment trial.",
+            "The entry said she was removed from office and barred from public service.",
+            "The story was listed as a December 17 global political development."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/403b9d4dc6d9a320d384ba44c07fcf3b"
-        },
-        {
-          "emoji": "🇨🇳",
-          "title": "Xi receives prominent role at Trump-hosted G20",
-          "bullets": [
-            "Trump gave Xi unusually visible treatment during the summit.",
-            "AP reported limited concrete outcomes from their meetings.",
-            "China promoted trade openness while tensions over technology continued."
-          ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/8c93a32c9f9637ec74d31b4d4e047150"
-        },
-        {
-          "emoji": "🇪🇺",
-          "title": "European leaders present united front against Putin at G20",
-          "bullets": [
-            "European leaders used the summit to condemn Russia’s war in Ukraine.",
-            "They argued Putin could immediately halt the fighting.",
-            "The dispute highlighted gaps between Europe and Trump’s approach."
-          ],
-          "source": "Le Monde",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/15/europe-presents-united-front-against-putin-at-g20_6804416_4.html"
+          "source": "Wikipedia Current Events",
+          "url": "https://en.wikipedia.org/wiki/2026"
         }
       ]
     },
     "india": {
       "label": "India News",
       "icon": "🇮🇳",
-      "subtitle": "Top India-related headlines from the last 1–2 days",
+      "subtitle": "Top India stories from the last 1–2 days",
       "articles": [
         {
-          "emoji": "🤝",
-          "title": "India and US announce major step toward interim trade deal",
-          "bullets": [
-            "India and the US said talks reached substantial conclusion.",
-            "Piyush Goyal and Jamieson Greer signed a joint statement in Miami.",
-            "Final tariff details remained pending after nearly two years of talks."
-          ],
-          "source": "The Indian Express",
-          "url": "https://epaperarchive.indianexpress.com/viewepaper/4232665/Delhi/December-16-2026"
-        },
-        {
           "emoji": "⛏️",
-          "title": "Rescue concerns grow after Asansol-area coal mine blast",
+          "title": "Coal mine disaster in India leaves at least 33 dead",
           "bullets": [
-            "Indian news coverage focused on a coal mine blast near Asansol.",
-            "Reports cited trapped miners and ongoing rescue efforts.",
-            "The incident drew national attention on December 16."
+            "El País reported at least 33 people died in a coal mine incident.",
+            "Reuters-linked reporting said around 30 others were missing.",
+            "The article said unions raised safety concerns after the disaster."
           ],
-          "source": "NDTV India",
-          "url": "https://www.youtube.com/watch?v=wZ1Y90FnAB4"
+          "source": "El País / Reuters",
+          "url": "https://elpais.com/internacional/2026-12-17/decenas-de-muertos-y-desaparecidos-en-una-mina-de-carbon-en-la-india.html"
         },
         {
-          "emoji": "⚖️",
-          "title": "Supreme Court rules on TET requirement for special educators",
+          "emoji": "🤝",
+          "title": "India-EU free trade agreement signed",
           "bullets": [
-            "The court said RCI-recognized special educators need not clear general TET.",
-            "The ruling concerns appointments for teaching children with disabilities.",
-            "The decision was reported in December 16 legal headlines."
+            "Indian Opinion reported the India-European Union FTA was signed on December 17.",
+            "Italian Prime Minister Giorgia Meloni welcomed the agreement.",
+            "The deal was listed among India’s top stories of the day."
           ],
-          "source": "DT Next",
-          "url": "https://www.dtnext.in/videos/dt-next-news-recap-what-are-the-top-headlines-of-today-december-16-2026"
+          "source": "Indian Opinion",
+          "url": "https://indianopinion.org/today/"
         },
         {
-          "emoji": "🤼",
-          "title": "Delhi High Court suspends Vinesh Phogat ban",
+          "emoji": "🎖️",
+          "title": "India marks Vijay Diwas with tributes to 1971 war heroes",
           "bullets": [
-            "The court suspended the Wrestling Federation of India’s six-month ban.",
-            "The order allows Vinesh Phogat to participate in upcoming competitions.",
-            "Multiple Indian outlets reported the development in today’s briefing."
+            "Top leaders paid homage to soldiers from the 1971 India-Pakistan war.",
+            "The commemoration marked India’s victory and Bangladesh’s liberation.",
+            "Coverage appeared in The Hindu’s December 17 international edition PDF."
           ],
-          "source": "Mundi Fact / NDTV / Times of India",
-          "url": "https://mundifact.com/briefing/india/2026-12-16"
+          "source": "The Hindu",
+          "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.17_12_2026.pdf#page=5"
         },
         {
           "emoji": "🌫️",
-          "title": "IMD warns dense fog to continue across parts of India",
+          "title": "Fog disrupts travel across parts of India",
           "bullets": [
-            "Dense fog is likely over northwest, east and northeast India.",
-            "Very dense fog was forecast for parts of Uttar Pradesh and Bihar.",
-            "IMD also tracked remnants of Severe Cyclonic Storm Kaani."
+            "Indian Opinion’s daily briefing flagged fog-related travel problems.",
+            "The disruption affected operational planning and passenger movement.",
+            "The story was included among India’s urgent issues on December 17."
           ],
-          "source": "India Meteorological Department",
-          "url": "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2016-12-2026.pdf"
+          "source": "Indian Opinion",
+          "url": "https://indianopinion.org/today/"
+        },
+        {
+          "emoji": "🚢",
+          "title": "Shipwreck search continues in India-related coverage",
+          "bullets": [
+            "Indian Opinion listed a shipwreck search among urgent daily developments.",
+            "The briefing grouped it with mine rescue and travel disruption updates.",
+            "The story remained active in December 17 India news coverage."
+          ],
+          "source": "Indian Opinion",
+          "url": "https://indianopinion.org/today/"
         }
       ]
     },
     "stocks": {
       "label": "US Stocks",
       "icon": "📈",
-      "subtitle": "Top US market movers and market-moving themes",
+      "subtitle": "Top market movers and market stories",
       "articles": [
         {
+          "emoji": "📊",
+          "title": "US futures rise after Wall Street’s best day in weeks",
+          "bullets": [
+            "AP reported US futures were positioned to extend Wednesday’s rally.",
+            "Chip stocks helped drive the prior session’s rebound.",
+            "Investors awaited Micron earnings after Thursday’s closing bell."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/6594b5c3c6efd1493441d36fc1199bab"
+        },
+        {
+          "emoji": "💾",
+          "title": "Micron jumps after expanded Apple partnership",
+          "bullets": [
+            "Micron surged 7.9% in the prior session, according to AP.",
+            "The move followed an expanded partnership with Apple.",
+            "Micron was scheduled to report earnings after Thursday’s close."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/6594b5c3c6efd1493441d36fc1199bab"
+        },
+        {
           "emoji": "🧠",
-          "title": "Nvidia slides as AI stock weakness pressures markets",
+          "title": "Nvidia rebounds as chip shares rally",
           "bullets": [
-            "Nvidia fell 3.6% in AP’s market report.",
-            "The stock has lost about half its value since an October high.",
-            "AI valuation concerns continued weighing on major indexes."
+            "Yahoo Finance reported Nvidia helped lead a chip-sector rebound.",
+            "Reuters-linked coverage said Nvidia’s CEO briefed lawmakers on foreign-national relationships.",
+            "The rebound followed recent pressure tied to China shipment scrutiny."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf"
+          "source": "Yahoo Finance / Reuters",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
         },
         {
-          "emoji": "🍎",
-          "title": "Apple declines as mega-cap tech stocks retreat",
+          "emoji": "🖥️",
+          "title": "Oracle gains as software and semiconductor names lift market",
           "bullets": [
-            "Apple fell 1.5% during the latest Wall Street selloff.",
-            "The decline added pressure to the broader market.",
-            "Investors remained cautious on stretched Big Tech valuations."
+            "Finance AI reported Oracle rose 3.79% in Wednesday’s rally.",
+            "Nvidia and Broadcom also advanced in the session.",
+            "The gains helped technology lead the broader rebound."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf"
-        },
-        {
-          "emoji": "🪟",
-          "title": "Microsoft drops alongside other AI-linked technology leaders",
-          "bullets": [
-            "Microsoft slid 1.4% in the market selloff.",
-            "The move reflected broader weakness among influential tech stocks.",
-            "Big Tech declines pulled indexes lower."
-          ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf"
-        },
-        {
-          "emoji": "☁️",
-          "title": "Cloudflare and Relay Therapeutics appear among active movers",
-          "bullets": [
-            "MoveScans listed Cloudflare and Relay Therapeutics among notable movers.",
-            "The roundup tracked market-hour stock moves on December 15.",
-            "The report also cited Pfizer’s soft 2027 forecast."
-          ],
-          "source": "MoveScans",
-          "url": "https://movescans.com/top-stock-movers-today-dec-15-2026/"
+          "source": "Finance AI / CNBC / Reuters",
+          "url": "https://financeai.info/briefs/130"
         },
         {
           "emoji": "🏭",
-          "title": "Worthington shares jump in premarket after earnings beat",
+          "title": "TSMC confirms $22.6 billion Texas chip plant plan",
           "bullets": [
-            "Swingfolio reported Worthington up about 16% premarket.",
-            "The move followed fiscal second-quarter adjusted EPS above expectations.",
-            "The report cited CNBC estimates for the earnings comparison."
+            "AP reported TSMC confirmed plans for a new Texas chip facility.",
+            "The investment is expected to total about $22.6 billion.",
+            "The announcement added momentum to US semiconductor manufacturing news."
           ],
-          "source": "Swingfolio / CNBC",
-          "url": "https://swingfolio.com/daily/us/2026-12-16/morning"
+          "source": "AP",
+          "url": "https://apnews.com/article/6594b5c3c6efd1493441d36fc1199bab"
         }
       ]
     },
     "business": {
       "label": "Business",
       "icon": "💼",
-      "subtitle": "Top corporate and economy stories",
+      "subtitle": "Top corporate and economic stories",
       "articles": [
         {
-          "emoji": "🛢️",
-          "title": "India’s crude oil imports fall to lowest since August",
-          "bullets": [
-            "Business Standard cited Reuters on India’s November crude imports.",
-            "Imports fell 16% in November, according to the report.",
-            "The decline marked the lowest level since August."
-          ],
-          "source": "Reuters / Business Standard",
-          "url": "https://www.business-standard.com/author/reuters/workspace/business-standard-web/undefined"
-        },
-        {
           "emoji": "🏦",
-          "title": "CEO confidence remains resilient despite cost pressures",
+          "title": "Some lenders resist OpenAI push for more borrowing capacity",
           "bullets": [
-            "Axios reported CEOs remain upbeat despite recent market turbulence.",
-            "Executives named technology and cybersecurity as major cost pressures.",
-            "Visa CEO Ryan McInerny is taking a bigger Washington role."
+            "AI News cited Reuters reporting on OpenAI’s bank-borrowing discussions.",
+            "Some lenders reportedly pushed back before a planned IPO.",
+            "The story highlights financing pressure around large-scale AI expansion."
           ],
-          "source": "Axios",
-          "url": "https://www.axios.com/newsletters/axios-macro-bd74e550-f58b-11f1-8ce9-49ba894261d5"
+          "source": "AI News / Reuters",
+          "url": "https://www.aienews.org/digest/2026-12-17/"
         },
         {
-          "emoji": "📰",
-          "title": "BBC funding overhaul would charge every UK household",
+          "emoji": "🍎",
+          "title": "Apple expands partnership with Micron",
           "bullets": [
-            "The UK proposed replacing the BBC license model with household funding.",
-            "The broadcaster has faced political pressure and leadership changes.",
-            "The move would affect news, sports and entertainment operations."
+            "AP reported Micron rallied after announcing an expanded Apple partnership.",
+            "The agreement supported development of memory chips in the US.",
+            "The deal became a major corporate catalyst for chip stocks."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/403b9d4dc6d9a320d384ba44c07fcf3b"
+          "source": "AP",
+          "url": "https://apnews.com/article/6594b5c3c6efd1493441d36fc1199bab"
         },
         {
-          "emoji": "💊",
-          "title": "Pfizer outlook weighs on investor sentiment",
+          "emoji": "🏭",
+          "title": "TSMC announces second major US manufacturing base",
           "bullets": [
-            "MoveScans cited CNBC reporting on Pfizer’s soft 2027 forecast.",
-            "The company expects a $5 billion patent-expiration hit.",
-            "Pfizer was among stocks discussed in market-mover coverage."
+            "TSMC confirmed a Texas chip plant in a state-government statement.",
+            "The project follows the company’s Arizona manufacturing footprint.",
+            "DailyHub described it as a major US semiconductor expansion."
           ],
-          "source": "MoveScans / CNBC",
-          "url": "https://movescans.com/top-stock-movers-today-dec-15-2026/"
+          "source": "DailyHub / Reuters",
+          "url": "https://dailyhub.io/daily/2026-12-17"
         },
         {
-          "emoji": "☕",
-          "title": "Starbucks and Macy’s CEOs appear in CNBC business interviews",
+          "emoji": "📉",
+          "title": "Commerce Secretary Howard Lutnick faces scrutiny over Nvidia controversy",
           "bullets": [
-            "CNBC’s Mad Money featured exclusive interviews with Starbucks and Macy’s.",
-            "The segment also covered Oracle’s latest earnings beat.",
-            "Corporate earnings remained a key investor focus this week."
+            "Le Monde reported Lutnick was set to testify before Senate Banking.",
+            "The scrutiny centers on Nvidia chips allegedly diverted to China.",
+            "The controversy has become a major corporate-policy issue for Washington."
           ],
-          "source": "CNBC",
-          "url": "https://www.youtube.com/watch?v=7IW06Wh1E8c"
+          "source": "Le Monde",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/17/us-commerce-secretary-howard-lutnick-caught-up-in-the-nvidia-storm_6805966_4.html"
+        },
+        {
+          "emoji": "🛍️",
+          "title": "Nike earnings due alongside Micron in heavy reporting day",
+          "bullets": [
+            "Investing.com listed Thursday, December 17, as a heavy earnings day.",
+            "Micron and Nike were among closely watched reports.",
+            "Investors monitored results for signals on consumers and AI demand."
+          ],
+          "source": "Investing.com",
+          "url": "https://in.investing.com/news/stock-market-news/key-earnings-reports-for-the-week-of-dec-1418-2026-93CH-5757020"
         }
       ]
     },
     "tech": {
       "label": "Tech",
       "icon": "💻",
-      "subtitle": "Top technology and AI headlines",
+      "subtitle": "Top technology stories from the last 1–2 days",
       "articles": [
         {
           "emoji": "⚖️",
-          "title": "Four states sue major AI companies over safety measures",
+          "title": "Four states sue major AI firms over high-risk model releases",
           "bullets": [
-            "The lawsuit targets OpenAI, Meta, Anthropic, Google and SpaceX.",
-            "Chinese AI companies DeepSeek, Alibaba, Moonshot and Zhipu are also named.",
-            "States seek stronger safeguards before high-risk AI releases."
+            "Attorneys general from four states sued nine AI companies.",
+            "Defendants include OpenAI, Google, Meta, Anthropic, SpaceX, and Chinese firms.",
+            "The suit seeks court action before high-risk AI training and releases."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/c04a27399f3094ae1889776549b9e252"
+          "source": "AI;DR",
+          "url": "https://aidr.today/date/2026-12-17?lang=en"
         },
         {
-          "emoji": "🏛️",
-          "title": "OpenAI leaders push for new federal AI regulator",
+          "emoji": "🔐",
+          "title": "Tech companies call for faster post-quantum cryptography transition",
           "bullets": [
-            "Sam Altman and Greg Brockman proposed a dedicated US AI agency.",
-            "The idea includes coordination with a similar international body.",
-            "OpenAI says the approach should keep the US technologically ahead."
+            "Eight major technology companies issued a joint statement on cryptography.",
+            "The statement urged faster movement toward post-quantum protections.",
+            "The issue gained urgency amid AI and encryption-security concerns."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/14e2ef3f802a02e266c9feddda746e7a"
+          "source": "Wikipedia / Reuters",
+          "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States"
         },
         {
-          "emoji": "🧩",
-          "title": "Nvidia halts China shipments of export-compliant AI chips",
+          "emoji": "🧒",
+          "title": "Google reportedly agrees to record FTC child-privacy settlement",
           "bullets": [
-            "Reuters reported Nvidia paused shipments of several China-bound AI chips.",
-            "Products include L20, RTX Pro 5000 and RTX Pro 6000D.",
-            "The halt came despite the chips meeting current US export rules."
+            "ToolSift reported Google agreed to pay $1 billion over FTC claims.",
+            "The claims involved Gemini features for users under 13.",
+            "The settlement also affected Google’s AI rollout in schools."
           ],
-          "source": "Tom’s Hardware / Reuters",
-          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business"
+          "source": "ToolSift.ai / Reuters / TechCrunch",
+          "url": "https://toolsift.ai/news/2026-12-17/"
         },
         {
-          "emoji": "🇮🇳",
-          "title": "Meta launches Muse AI agent in India",
+          "emoji": "🗣️",
+          "title": "OpenAI’s Skydive brings voice and text control to Macs",
           "bullets": [
-            "Reuters reported Meta’s Muse AI agent launched in India today.",
-            "India is one of Meta’s largest user markets.",
-            "The launch expands Meta’s AI-agent rollout internationally."
+            "TechRadar reported OpenAI unveiled Skydive for Apple Mac control.",
+            "The feature lets users control Macs using voice or text.",
+            "The demo was framed as a major accessibility-focused AI development."
           ],
-          "source": "Omni / Reuters",
-          "url": "https://omni.se/metas-ai-agent-slapps-pa-jattemarknaden-indien/a/ezP7Wl"
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/ai-platforms-assistants/openais-skydive-is-so-much-more-than-voice-control-for-your-mac-and-its-demo-nearly-brought-me-to-tears"
         },
         {
-          "emoji": "🖥️",
-          "title": "OpenAI launches Skydive Mac-control feature in ChatGPT",
+          "emoji": "🚫",
+          "title": "Nvidia suspends some China-bound AI chip shipments",
           "bullets": [
-            "The Hindu reported OpenAI launched Skydive for ChatGPT users.",
-            "The feature lets users control Apple Mac computers by voice or text.",
-            "The launch appeared in December 16 technology coverage."
+            "DailyHub cited Reuters reporting that Nvidia paused several China-bound AI chips.",
+            "The affected chips reportedly complied with existing US export rules.",
+            "The pause came amid heightened export-control and congressional scrutiny."
           ],
-          "source": "The Hindu",
-          "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.16_12_2026-2.pdf#page=7"
+          "source": "DailyHub / Reuters",
+          "url": "https://dailyhub.io/daily/2026-12-17"
         }
       ]
     }
