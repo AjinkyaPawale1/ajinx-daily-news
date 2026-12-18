@@ -1,376 +1,376 @@
 {
-  "date": "2026-12-17",
-  "displayDate": "Thursday, December 17, 2026",
+  "date": "2026-12-18",
+  "displayDate": "Friday, December 18, 2026",
   "categories": {
     "us": {
       "label": "US News",
       "icon": "🇺🇸",
-      "subtitle": "Top domestic stories from the last 1–2 days",
+      "subtitle": "Top domestic headlines from the last 1–2 days",
       "articles": [
         {
           "emoji": "📄",
-          "title": "Trump vetoes Epstein files bill, setting up possible override fight",
+          "title": "Congress overrides Trump veto on Epstein files disclosure bill",
           "bullets": [
-            "President Trump vetoed legislation requiring more Epstein-related files to be released.",
-            "AP reported the veto came ahead of a midnight deadline.",
-            "Congress could attempt an override if supporters have sufficient votes."
+            "Congress voted to override Trump’s veto of the Epstein files transparency legislation.",
+            "The House vote was reported as 419–4, with the Senate clearing it unanimously.",
+            "Attorney General Todd Blanche said the Justice Department plans legal challenges."
           ],
-          "source": "AP",
-          "url": "https://apnews.com/article/14fa6bd167f3d963478b39b570112299"
-        },
-        {
-          "emoji": "🤖",
-          "title": "Trump administration begins tracking AI’s impact on the US economy",
-          "bullets": [
-            "Federal officials began measuring how artificial intelligence is reshaping economic activity.",
-            "The effort comes amid rising concern over jobs, productivity, and national competitiveness.",
-            "The update was part of AP’s live coverage of US policy developments."
-          ],
-          "source": "AP",
-          "url": "https://apnews.com/article/3ebbfc0c52330da83ab6a9a2298fa724"
+          "source": "Plain News / Reuters / AP roundup",
+          "url": "https://plain.news/"
         },
         {
           "emoji": "⚖️",
-          "title": "Trump deposition scheduled in $10 billion BBC defamation lawsuit",
+          "title": "Tulsi Gabbard breaks with Trump over Epstein files veto",
           "bullets": [
-            "Trump is set to sit for a deposition starting January 19.",
-            "The lawsuit concerns BBC editing of remarks from January 6, 2021.",
-            "AP reported the date could overlap with the World Economic Forum in Davos."
+            "Gabbard criticized Trump’s veto in a Substack post.",
+            "She said Epstein symbolized unequal justice for powerful people.",
+            "The dispute followed congressional action on releasing more Epstein-related records."
           ],
-          "source": "AP",
-          "url": "https://apnews.com/article/aca07d5f22096f1483768085db600647"
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/8dd3e1cf96de94199d6a488930cc2796"
         },
         {
-          "emoji": "🏛️",
-          "title": "House Democrats maneuver around Jeffries leadership vote fallout",
+          "emoji": "💻",
+          "title": "Commerce Secretary Lutnick grilled over Nvidia AI chip sales",
           "bullets": [
-            "Axios reported several Democrats reversed earlier opposition to Hakeem Jeffries.",
-            "The moves followed internal pressure over committee assignments and party unity.",
-            "The episode reflects post-election Democratic leadership tensions."
+            "Lutnick faced bipartisan Senate criticism over AI chips reaching China.",
+            "Senators questioned Commerce Department handling of sales to Singapore-based Megaspeed.",
+            "Lutnick denied responsibility for blocking the disputed purchases."
           ],
-          "source": "Axios",
-          "url": "https://www.axios.com/newsletters/axios-hill-leaders-22f73900-f960-11f1-bf19-59b88520fbe4"
+          "source": "Associated Press",
+          "url": "https://northeast.newschannelnebraska.com/story/370537374/ap-news-summary-at-1208-am-est"
         },
         {
-          "emoji": "🕵️",
-          "title": "Alaska closes US Senate race investigation with no criminal findings",
+          "emoji": "🧑‍⚖️",
+          "title": "Jury deliberates in US soldier’s Polymarket secrets case",
           "bullets": [
-            "Alaska officials closed an investigation connected to a US Senate race.",
-            "AP’s news summary said officials found no criminal laws broken.",
-            "The case remained part of national political coverage on December 17."
+            "A jury resumed deliberations in the trial of a U.S. soldier.",
+            "Prosecutors say he used military secrets to win over $400,000 in bets.",
+            "The case centers on wagers tied to Nicolás Maduro’s ouster."
           ],
-          "source": "AP / WV News",
-          "url": "https://www.wvnews.com/newsfeed/us/ap-news-summary-at-12-04-a-m-est/article_ef2469e2-14a9-5faf-93ab-0b2e5f916d1a.html"
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/b011c5d2fcf1db503dc92dcbba8423bd"
+        },
+        {
+          "emoji": "🏠",
+          "title": "US mortgage rate eases to 7.15% amid housing slump",
+          "bullets": [
+            "The average 30-year mortgage rate fell to 7.15%.",
+            "AP reported it was the lowest level since mid-November.",
+            "Pending home sales still dropped sharply from a year earlier."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/e3638d11b654800a09fd1bf4aa4395a5"
         }
       ]
     },
     "global": {
       "label": "Global",
       "icon": "🌍",
-      "subtitle": "Top worldwide stories from the last 1–2 days",
+      "subtitle": "Major international developments",
       "articles": [
         {
-          "emoji": "🏘️",
-          "title": "Israel advances approval for more settler homes in West Bank",
+          "emoji": "🚢",
+          "title": "Germany hosts talks on maritime security amid Black Sea risks",
           "bullets": [
-            "Israel moved forward with approvals for additional settler housing.",
-            "AP included the development in its latest Middle East coverage.",
-            "The move drew attention amid continuing regional violence and diplomacy."
+            "Germany convened European and regional powers for maritime security discussions.",
+            "Officials cited Russian attacks on Black Sea grain carriers.",
+            "The talks focused on protecting shipping and food-supply routes."
           ],
-          "source": "AP",
-          "url": "https://apnews.com/article/fe52ff71767eec4d6bbf1ddc672993aa"
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/3b9c8cabeea340f2e2840462fc15b3e0"
         },
         {
-          "emoji": "🚨",
-          "title": "WHO says reported Yemen casualties surged in mid-December",
+          "emoji": "🦠",
+          "title": "WHO chief visits Congo as Ebola response faces rebel conflict",
           "bullets": [
-            "WHO said reported casualties in Yemen rose sharply from December 9 to 14.",
-            "AP reported the average increased to about 140 casualties per day.",
-            "The rise worsened humanitarian concerns across the conflict zone."
+            "The WHO chief arrived in Congo to support Ebola response efforts.",
+            "Conflict in eastern Congo has disrupted disease-control measures.",
+            "He pressed for a truce and an end to attacks."
           ],
-          "source": "AP",
-          "url": "https://apnews.com/article/fe52ff71767eec4d6bbf1ddc672993aa"
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/583b97c3750a5f22a83e89577734a4ba"
         },
         {
-          "emoji": "🤝",
-          "title": "US envoys oversee prisoner swap between Russia and Ukraine",
+          "emoji": "💥",
+          "title": "Houthis say Yemen airstrike killed two children",
           "bullets": [
-            "AP reported US envoys oversaw a swap involving more than 2,000 prisoners.",
-            "The exchange came amid continued diplomacy over the Russia-Ukraine war.",
-            "Trump’s comments at a G20 news conference highlighted allied disagreements."
+            "Iran-backed Houthi rebels reported an airstrike killed two children.",
+            "AP included the report in its latest Middle East coverage.",
+            "Regional violence has continued with thousands killed or injured since August."
           ],
-          "source": "AP",
-          "url": "https://apnews.com/article/3ebbfc0c52330da83ab6a9a2298fa724"
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/90b75080b7fb8cd669023347c276a185"
         },
         {
-          "emoji": "🛫",
-          "title": "Trump says Turkey will quickly receive F-35 jets",
+          "emoji": "🇬🇧",
+          "title": "UK leader denies rift with King Charles over Lords reform",
           "bullets": [
-            "Trump said Turkey would quickly receive F-35 aircraft it has long sought.",
-            "The statement followed Turkey’s removal of a Russian air-defense system.",
-            "AFP coverage appeared in Kuwait Times’ December 17 international edition."
+            "Andy Burnham denied upsetting the palace over House of Lords reform plans.",
+            "He told the BBC he did not think there was a rift.",
+            "The House of Lords has nearly 800 members."
           ],
-          "source": "AFP / Kuwait Times",
-          "url": "https://kuwaittimes.com/uploads/pdf/2026/12/17/kt_pdf-20261217-1.pdf?ts=221644#page=6"
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/8f332f260bb8c019554821ee3ad3a0bd"
         },
         {
-          "emoji": "⚖️",
-          "title": "Philippine Vice President Sara Duterte removed after impeachment conviction",
+          "emoji": "🇵🇪",
+          "title": "Mudslide kills at least 19 in Peruvian Andes",
           "bullets": [
-            "Wikipedia’s current-events entry reported Duterte was convicted in an impeachment trial.",
-            "The entry said she was removed from office and barred from public service.",
-            "The story was listed as a December 17 global political development."
+            "AFP reported a deadly mudslide in Peru’s Andes region.",
+            "At least 19 people were reported killed.",
+            "The story was listed among major world headlines Friday."
           ],
-          "source": "Wikipedia Current Events",
-          "url": "https://en.wikipedia.org/wiki/2026"
+          "source": "AFP / Arab News",
+          "url": "https://www.arabnews.com/world?page=785&quicktabs_stat2=1&service=rss"
         }
       ]
     },
     "india": {
       "label": "India News",
       "icon": "🇮🇳",
-      "subtitle": "Top India stories from the last 1–2 days",
+      "subtitle": "Top India headlines",
       "articles": [
         {
           "emoji": "⛏️",
-          "title": "Coal mine disaster in India leaves at least 33 dead",
+          "title": "Modi reviews rescue efforts after Asansol coal mine accident",
           "bullets": [
-            "El País reported at least 33 people died in a coal mine incident.",
-            "Reuters-linked reporting said around 30 others were missing.",
-            "The article said unions raised safety concerns after the disaster."
+            "PM Modi reviewed rescue efforts after the Asansol coal mine accident.",
+            "The update appeared in India news live coverage Friday morning.",
+            "The incident has prompted renewed scrutiny of mining safety."
           ],
-          "source": "El País / Reuters",
-          "url": "https://elpais.com/internacional/2026-12-17/decenas-de-muertos-y-desaparecidos-en-una-mina-de-carbon-en-la-india.html"
+          "source": "Indian Express via AllPress",
+          "url": "https://www.allpress.in/article/08127d049be1.html"
         },
         {
           "emoji": "🤝",
-          "title": "India-EU free trade agreement signed",
+          "title": "Modi meets Belgian King after strategic ties pact",
           "bullets": [
-            "Indian Opinion reported the India-European Union FTA was signed on December 17.",
-            "Italian Prime Minister Giorgia Meloni welcomed the agreement.",
-            "The deal was listed among India’s top stories of the day."
+            "PM Modi met Belgium’s King after a strategic ties pact.",
+            "The visit followed India-EU diplomatic activity in Brussels.",
+            "The meeting was listed among Indian Express India headlines."
           ],
-          "source": "Indian Opinion",
-          "url": "https://indianopinion.org/today/"
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/archive/2026/12/18/"
         },
         {
-          "emoji": "🎖️",
-          "title": "India marks Vijay Diwas with tributes to 1971 war heroes",
+          "emoji": "🏛️",
+          "title": "Supreme Court says NHRC can probe some private-person violations",
           "bullets": [
-            "Top leaders paid homage to soldiers from the 1971 India-Pakistan war.",
-            "The commemoration marked India’s victory and Bangladesh’s liberation.",
-            "Coverage appeared in The Hindu’s December 17 international edition PDF."
+            "India’s Supreme Court addressed NHRC powers in human-rights cases.",
+            "The court said NHRC can probe some violations by private persons.",
+            "The ruling was listed in Friday’s Indian Express legal coverage."
           ],
-          "source": "The Hindu",
-          "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.17_12_2026.pdf#page=5"
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/archive/2026/12/18/"
         },
         {
-          "emoji": "🌫️",
-          "title": "Fog disrupts travel across parts of India",
+          "emoji": "🕌",
+          "title": "Supreme Court set to rule on Sambhal Jama Masjid survey plea",
           "bullets": [
-            "Indian Opinion’s daily briefing flagged fog-related travel problems.",
-            "The disruption affected operational planning and passenger movement.",
-            "The story was included among India’s urgent issues on December 17."
+            "The Supreme Court was set to pronounce judgment Friday.",
+            "The case challenges an Allahabad High Court order on a mosque survey.",
+            "The plea was filed by the Sambhal Jama Masjid Committee."
           ],
-          "source": "Indian Opinion",
-          "url": "https://indianopinion.org/today/"
+          "source": "The New Indian Express",
+          "url": "https://pages.newindianexpress.com/18-12-2026/CUB_TNIE_CHENNAI_18-12-2026.pdf#page=10"
         },
         {
-          "emoji": "🚢",
-          "title": "Shipwreck search continues in India-related coverage",
+          "emoji": "🌾",
+          "title": "India-EU trade deal hailed as major breakthrough",
           "bullets": [
-            "Indian Opinion listed a shipwreck search among urgent daily developments.",
-            "The briefing grouped it with mine rescue and travel disruption updates.",
-            "The story remained active in December 17 India news coverage."
+            "EU and India completed a long-running free-trade agreement.",
+            "European officials described it as a major economic deal.",
+            "The pact followed roughly 20 years of negotiations."
           ],
-          "source": "Indian Opinion",
-          "url": "https://indianopinion.org/today/"
+          "source": "Le Monde",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/17/european-union-celebrates-the-mother-of-all-deals-with-india_6805967_4.html"
         }
       ]
     },
     "stocks": {
       "label": "US Stocks",
       "icon": "📈",
-      "subtitle": "Top market movers and market stories",
+      "subtitle": "Market movers and trading stories",
       "articles": [
         {
-          "emoji": "📊",
-          "title": "US futures rise after Wall Street’s best day in weeks",
+          "emoji": "🧠",
+          "title": "Nvidia leads AI-linked rally before futures pull back",
           "bullets": [
-            "AP reported US futures were positioned to extend Wednesday’s rally.",
-            "Chip stocks helped drive the prior session’s rebound.",
-            "Investors awaited Micron earnings after Thursday’s closing bell."
+            "AP said Wall Street rallied as Nvidia and AI-linked stocks climbed.",
+            "The Nasdaq jumped 4.1% on Thursday.",
+            "Friday futures slipped as AI-related stocks softened."
           ],
-          "source": "AP",
-          "url": "https://apnews.com/article/6594b5c3c6efd1493441d36fc1199bab"
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/b2472dc7c7411c261a8b7c7834f58d33"
         },
         {
           "emoji": "💾",
-          "title": "Micron jumps after expanded Apple partnership",
+          "title": "Micron falls premarket despite strong earnings",
           "bullets": [
-            "Micron surged 7.9% in the prior session, according to AP.",
-            "The move followed an expanded partnership with Apple.",
-            "Micron was scheduled to report earnings after Thursday’s close."
+            "Micron shares fell after its fiscal first-quarter report.",
+            "Yahoo Finance said investors focused on high expectations for guidance.",
+            "The stock weighed on Nasdaq-100 futures Friday morning."
           ],
-          "source": "AP",
-          "url": "https://apnews.com/article/6594b5c3c6efd1493441d36fc1199bab"
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
         },
         {
-          "emoji": "🧠",
-          "title": "Nvidia rebounds as chip shares rally",
+          "emoji": "🏗️",
+          "title": "Lennar slides as housing weakness deepens",
           "bullets": [
-            "Yahoo Finance reported Nvidia helped lead a chip-sector rebound.",
-            "Reuters-linked coverage said Nvidia’s CEO briefed lawmakers on foreign-national relationships.",
-            "The rebound followed recent pressure tied to China shipment scrutiny."
+            "Axios reported Lennar’s stock was down 36.6% this year.",
+            "The company’s results underscored worsening housing-market conditions.",
+            "High rates continued to pressure homebuilders and buyers."
           ],
-          "source": "Yahoo Finance / Reuters",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates"
         },
         {
-          "emoji": "🖥️",
-          "title": "Oracle gains as software and semiconductor names lift market",
+          "emoji": "🧩",
+          "title": "Chip stocks surge in broad semiconductor rebound",
           "bullets": [
-            "Finance AI reported Oracle rose 3.79% in Wednesday’s rally.",
-            "Nvidia and Broadcom also advanced in the session.",
-            "The gains helped technology lead the broader rebound."
+            "Reuters-linked market coverage said the SOX semiconductor index leaped 8% Thursday.",
+            "Investors bought back beaten-down technology shares.",
+            "The rally came despite ongoing chip-export concerns."
           ],
-          "source": "Finance AI / CNBC / Reuters",
-          "url": "https://financeai.info/briefs/130"
+          "source": "Reuters via StreetInsider",
+          "url": "https://www.streetinsider.com/Reuters/Dollar%2Bslips%2Bas%2Bmarkets%2Bwait%2Bon%2BWarsh%27s%2BFed%2Bdebut/images/news2/266/26649203/LYNXMPEM5F02Q.jpg"
         },
         {
-          "emoji": "🏭",
-          "title": "TSMC confirms $22.6 billion Texas chip plant plan",
+          "emoji": "🎢",
+          "title": "US futures ease after blistering rally",
           "bullets": [
-            "AP reported TSMC confirmed plans for a new Texas chip facility.",
-            "The investment is expected to total about $22.6 billion.",
-            "The announcement added momentum to US semiconductor manufacturing news."
+            "Dow futures slipped 0.1% early Friday.",
+            "S&P 500 futures fell 0.4%, while Nasdaq-100 futures dropped 0.6%.",
+            "Investors awaited University of Michigan consumer sentiment data."
           ],
-          "source": "AP",
-          "url": "https://apnews.com/article/6594b5c3c6efd1493441d36fc1199bab"
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
         }
       ]
     },
     "business": {
       "label": "Business",
       "icon": "💼",
-      "subtitle": "Top corporate and economic stories",
+      "subtitle": "Corporate and economic stories",
       "articles": [
         {
+          "emoji": "🚗",
+          "title": "Congress votes to ban Chinese vehicles for at least 15 years",
+          "bullets": [
+            "Congress voted to bar Chinese vehicles from the U.S. market.",
+            "AP described the measure as a boon for U.S. automakers.",
+            "Industry leaders said it protects American auto competitiveness."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/bb606b464ce9a42ec769bfee03b49dda"
+        },
+        {
+          "emoji": "📦",
+          "title": "Amazon warns on NYC delivery-driver law",
+          "bullets": [
+            "Reuters reported Amazon warned over a proposed New York City driver law.",
+            "The company threatened job cuts and higher prices if it passes.",
+            "The issue was featured in Reuters’ world-news roundup."
+          ],
+          "source": "Reuters",
+          "url": "https://www.youtube.com/watch?v=HBECpdUpOsU"
+        },
+        {
           "emoji": "🏦",
-          "title": "Some lenders resist OpenAI push for more borrowing capacity",
+          "title": "US housing market called recessionary despite broader economy",
           "bullets": [
-            "AI News cited Reuters reporting on OpenAI’s bank-borrowing discussions.",
-            "Some lenders reportedly pushed back before a planned IPO.",
-            "The story highlights financing pressure around large-scale AI expansion."
+            "Axios reported the housing market ended 2026 weaker than expected.",
+            "Homebuilders and buyers remain squeezed by elevated mortgage rates.",
+            "Lennar’s poor performance highlighted the sector’s downturn."
           ],
-          "source": "AI News / Reuters",
-          "url": "https://www.aienews.org/digest/2026-12-17/"
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates"
         },
         {
-          "emoji": "🍎",
-          "title": "Apple expands partnership with Micron",
+          "emoji": "🛢️",
+          "title": "Asian refiners seek looser Gulf oil contract terms",
           "bullets": [
-            "AP reported Micron rallied after announcing an expanded Apple partnership.",
-            "The agreement supported development of memory chips in the US.",
-            "The deal became a major corporate catalyst for chip stocks."
+            "Reuters reported Chinese and Indian refiners want more flexible Gulf crude contracts.",
+            "Requested terms include force-majeure and penalty-free cancellation clauses.",
+            "The push comes amid heightened Middle East shipping risks."
           ],
-          "source": "AP",
-          "url": "https://apnews.com/article/6594b5c3c6efd1493441d36fc1199bab"
+          "source": "Reuters via Oxford Intelligence",
+          "url": "https://read.oxford-intelligence.com/the-morning-brief-friday-18-december-2026/"
         },
         {
-          "emoji": "🏭",
-          "title": "TSMC announces second major US manufacturing base",
+          "emoji": "🍽️",
+          "title": "Carnival and Darden earnings set to test consumer spending",
           "bullets": [
-            "TSMC confirmed a Texas chip plant in a state-government statement.",
-            "The project follows the company’s Arizona manufacturing footprint.",
-            "DailyHub described it as a major US semiconductor expansion."
+            "Carnival and Darden were scheduled to report earnings Friday.",
+            "Investors looked to the reports for experience-economy signals.",
+            "Consumer sentiment data was also due Friday."
           ],
-          "source": "DailyHub / Reuters",
-          "url": "https://dailyhub.io/daily/2026-12-17"
-        },
-        {
-          "emoji": "📉",
-          "title": "Commerce Secretary Howard Lutnick faces scrutiny over Nvidia controversy",
-          "bullets": [
-            "Le Monde reported Lutnick was set to testify before Senate Banking.",
-            "The scrutiny centers on Nvidia chips allegedly diverted to China.",
-            "The controversy has become a major corporate-policy issue for Washington."
-          ],
-          "source": "Le Monde",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/17/us-commerce-secretary-howard-lutnick-caught-up-in-the-nvidia-storm_6805966_4.html"
-        },
-        {
-          "emoji": "🛍️",
-          "title": "Nike earnings due alongside Micron in heavy reporting day",
-          "bullets": [
-            "Investing.com listed Thursday, December 17, as a heavy earnings day.",
-            "Micron and Nike were among closely watched reports.",
-            "Investors monitored results for signals on consumers and AI demand."
-          ],
-          "source": "Investing.com",
-          "url": "https://in.investing.com/news/stock-market-news/key-earnings-reports-for-the-week-of-dec-1418-2026-93CH-5757020"
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
         }
       ]
     },
     "tech": {
       "label": "Tech",
       "icon": "💻",
-      "subtitle": "Top technology stories from the last 1–2 days",
+      "subtitle": "Technology and AI developments",
       "articles": [
         {
-          "emoji": "⚖️",
-          "title": "Four states sue major AI firms over high-risk model releases",
+          "emoji": "🤖",
+          "title": "Trump administration launches AI economy tracker",
           "bullets": [
-            "Attorneys general from four states sued nine AI companies.",
-            "Defendants include OpenAI, Google, Meta, Anthropic, SpaceX, and Chinese firms.",
-            "The suit seeks court action before high-risk AI training and releases."
+            "The administration launched a tracker on AI’s economic impact.",
+            "Officials said AI is changing jobs more than eliminating them so far.",
+            "Public skepticism about AI remains high, AP reported."
           ],
-          "source": "AI;DR",
-          "url": "https://aidr.today/date/2026-12-17?lang=en"
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/278819ecc55d96fa621cc0d75a5e80cc"
         },
         {
-          "emoji": "🔐",
-          "title": "Tech companies call for faster post-quantum cryptography transition",
+          "emoji": "🧠",
+          "title": "AP reviews year of Big Tech and AI backlash",
           "bullets": [
-            "Eight major technology companies issued a joint statement on cryptography.",
-            "The statement urged faster movement toward post-quantum protections.",
-            "The issue gained urgency amid AI and encryption-security concerns."
+            "AP said 2026 brought growing pushback against AI proliferation.",
+            "Concerns included schools, safety, labor and environmental impact.",
+            "Microsoft’s Brad Smith warned about autonomous AI-agent coordination."
           ],
-          "source": "Wikipedia / Reuters",
-          "url": "https://en.wikipedia.org/wiki/2026_in_the_United_States"
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/afeaa0aba31d88940219a94a9e8cd707"
         },
         {
-          "emoji": "🧒",
-          "title": "Google reportedly agrees to record FTC child-privacy settlement",
+          "emoji": "🔒",
+          "title": "Dutch regulator warns AI-fueled cyberattacks are driving data leaks",
           "bullets": [
-            "ToolSift reported Google agreed to pay $1 billion over FTC claims.",
-            "The claims involved Gemini features for users under 13.",
-            "The settlement also affected Google’s AI rollout in schools."
+            "The Dutch Data Protection Authority warned data leaks are rising quickly.",
+            "More than 500 AI-fueled cyberattack leaks are detected weekly, AFP reported.",
+            "Ahold Delhaize disruptions illustrated real-world cyberattack impacts."
           ],
-          "source": "ToolSift.ai / Reuters / TechCrunch",
-          "url": "https://toolsift.ai/news/2026-12-17/"
+          "source": "AFP via Global New Light of Myanmar",
+          "url": "https://cdn.digitalagencybangkok.com/file/client-cdn/gnlm/wp-content/uploads/2026/12/18_Dec_26_gnlm.pdf#page=13"
         },
         {
-          "emoji": "🗣️",
-          "title": "OpenAI’s Skydive brings voice and text control to Macs",
+          "emoji": "🚙",
+          "title": "Toyota China JV to fix software in 50,000 electric SUVs",
           "bullets": [
-            "TechRadar reported OpenAI unveiled Skydive for Apple Mac control.",
-            "The feature lets users control Macs using voice or text.",
-            "The demo was framed as a major accessibility-focused AI development."
+            "GAC Toyota will fix software in over 50,000 bZ3X electric SUVs.",
+            "China’s regulator cited a defect affecting the parking brake.",
+            "Reuters said the fix will be delivered through over-the-air software."
           ],
-          "source": "TechRadar",
-          "url": "https://www.techradar.com/ai-platforms-assistants/openais-skydive-is-so-much-more-than-voice-control-for-your-mac-and-its-demo-nearly-brought-me-to-tears"
+          "source": "Reuters via StreetInsider",
+          "url": "https://www.streetinsider.com/Reuters/Dollar%2Bslips%2Bas%2Bmarkets%2Bwait%2Bon%2BWarsh%27s%2BFed%2Bdebut/images/news2/266/26649203/LYNXMPEM5F02Q.jpg"
         },
         {
-          "emoji": "🚫",
-          "title": "Nvidia suspends some China-bound AI chip shipments",
+          "emoji": "🔌",
+          "title": "Micron flags export curbs and China demand risks",
           "bullets": [
-            "DailyHub cited Reuters reporting that Nvidia paused several China-bound AI chips.",
-            "The affected chips reportedly complied with existing US export rules.",
-            "The pause came amid heightened export-control and congressional scrutiny."
+            "Micron warned of headwinds from U.S. export controls.",
+            "The company also cited softer consumer demand in China.",
+            "Its shares fell nearly 5% in premarket trading, Reuters reported."
           ],
-          "source": "DailyHub / Reuters",
-          "url": "https://dailyhub.io/daily/2026-12-17"
+          "source": "Reuters via StreetInsider",
+          "url": "https://www.streetinsider.com/Reuters/Dollar%2Bslips%2Bas%2Bmarkets%2Bwait%2Bon%2BWarsh%27s%2BFed%2Bdebut/images/news2/266/26649203/LYNXMPEM5F02Q.jpg"
         }
       ]
     }
