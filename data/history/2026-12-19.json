@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-19",
+  "displayDate": "Saturday, December 19, 2026",
+  "categories": {
+    "us": {
+      "label": "US News",
+      "icon": "🇺🇸",
+      "subtitle": "Top domestic stories from the last 1–2 days",
+      "articles": [
+        {
+          "emoji": "📂",
+          "title": "Trump administration prepares court fight over new Epstein files law",
+          "bullets": [
+            "Congress overrode Trump’s veto of the Epstein files transparency bill.",
+            "The administration argues the law is unconstitutional.",
+            "The dispute could keep Epstein records in political focus."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/a0be60f3deac7462210d17fae47f2cb0"
+        },
+        {
+          "emoji": "🗳️",
+          "title": "Epstein records bill becomes law after Congress overrides Trump veto",
+          "bullets": [
+            "The Senate followed House action to override Trump’s veto.",
+            "The law aims to force release of additional Epstein records.",
+            "The override marked a rare bipartisan rebuke of the president."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/de06349c70ec020b657821abf48e9105"
+        },
+        {
+          "emoji": "⚖️",
+          "title": "Trump deposition scheduled in $10 billion BBC defamation case",
+          "bullets": [
+            "A federal judge set Trump’s deposition to begin January 19.",
+            "The case concerns BBC editing of Trump’s January 6 speech.",
+            "BBC leaders previously apologized and resigned over the edit."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/aca07d5f22096f1483768085db600647"
+        },
+        {
+          "emoji": "🧠",
+          "title": "US begins tracking AI’s effects on the economy",
+          "bullets": [
+            "The Trump administration launched tracking of AI’s economic transformation.",
+            "An initial analysis says AI is reshaping jobs more than eliminating them.",
+            "The effort comes amid public concern over AI’s effects."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/3ebbfc0c52330da83ab6a9a2298fa724"
+        },
+        {
+          "emoji": "🌊",
+          "title": "Trump keeps returning to water themes amid political pressure",
+          "bullets": [
+            "AP reported Trump repeatedly discussed oceans, lakes and rivers.",
+            "The remarks came amid pressure over Congress, Iran and inflation.",
+            "Analysts described the comments as part of Trump’s rhetorical style."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/8eb380d280ee36b05b5cae2c8a012f12"
+        }
+      ]
+    },
+    "global": {
+      "label": "Global",
+      "icon": "🌍",
+      "subtitle": "Top worldwide stories from the last 1–2 days",
+      "articles": [
+        {
+          "emoji": "🇺🇦",
+          "title": "Ukraine and Moldova take another step toward EU accession",
+          "bullets": [
+            "EU-related coverage reported progress for Ukraine and Moldova’s accession path.",
+            "Ukrainian officials called the decision a shared success.",
+            "The move keeps enlargement talks active despite wartime pressures."
+          ],
+          "source": "The Hindu",
+          "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_delhi.19_12_2026.pdf#page=14"
+        },
+        {
+          "emoji": "🛢️",
+          "title": "Saudi-linked tanker remains on fire off Djibouti",
+          "bullets": [
+            "UK maritime monitors said the tanker Lilac remained afloat and burning.",
+            "Two Indian nationals aboard were feared missing.",
+            "The Indian Navy joined search efforts, according to India’s foreign ministry."
+          ],
+          "source": "The Hindu / AP",
+          "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_delhi.19_12_2026.pdf#page=14"
+        },
+        {
+          "emoji": "🕊️",
+          "title": "Trump-led Gaza peace board says Egypt will train police recruits",
+          "bullets": [
+            "The board said it signed an agreement with Egypt.",
+            "The plan concerns civilian police recruits for Gaza.",
+            "Officials described it as part of a demilitarization plan."
+          ],
+          "source": "The Hindu",
+          "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_delhi.19_12_2026.pdf#page=14"
+        },
+        {
+          "emoji": "🇰🇵",
+          "title": "Trump says he wants to meet Kim Jong Un next year",
+          "bullets": [
+            "Trump said he had a very good relationship with Kim.",
+            "Reuters reported he hoped to meet the North Korean leader next year.",
+            "The comments came as diplomacy with Pyongyang remained uncertain."
+          ],
+          "source": "Reuters via Omni",
+          "url": "https://omni.se/trump-vill-traffa-kim-jong-un-nagon-gang-nasta-ar/a/nLwVwo"
+        },
+        {
+          "emoji": "🇨🇺",
+          "title": "Reports say US is planning a military operation involving Cuba",
+          "bullets": [
+            "Reports cited US discussions of a possible Cuba operation.",
+            "Defense officials reportedly met with senior military leaders this week.",
+            "Cuba has said the US is monitoring military facilities and shipping."
+          ],
+          "source": "AP / Omni",
+          "url": "https://omni.se/kallor-usa-planerar-militar-operation-pa-kuba/a/Lo19o1"
+        }
+      ]
+    },
+    "india": {
+      "label": "India News",
+      "icon": "🇮🇳",
+      "subtitle": "Top India stories from the last 1–2 days",
+      "articles": [
+        {
+          "emoji": "🏦",
+          "title": "Government plans bill to raise FDI cap in public-sector banks",
+          "bullets": [
+            "The proposal would raise foreign investment limits in public-sector banks.",
+            "Congress signaled opposition ahead of Parliament’s Winter Session.",
+            "Opposition parties linked the proposal to possible bank privatization."
+          ],
+          "source": "The Hindu / Business Standard",
+          "url": "https://www.business-standard.com/amp/politics/centre-lists-six-bills-for-winter-session-including-banking-law-reforms-126121800782_1.html?isa=yes"
+        },
+        {
+          "emoji": "🪧",
+          "title": "Kharge and Rahul Gandhi seek Parliament debate on tribal rights and SIR",
+          "bullets": [
+            "The opposition leaders wrote jointly to Prime Minister Modi.",
+            "They sought debate during the shortened Winter Session.",
+            "Their letter cited tribal unrest and the SIR exercise."
+          ],
+          "source": "Outlook India / PTI",
+          "url": "https://www.outlookindia.com/national/breaking-news-india-live-updates-japan-earthquake-asansol-coal-mine-blast-up-punjab-elections-2027-india-trade-deal-dec-19"
+        },
+        {
+          "emoji": "🪪",
+          "title": "Delhi court orders police case over Sonia Gandhi voter-roll allegations",
+          "bullets": [
+            "A court ordered police to register a criminal case.",
+            "The complaint concerns Gandhi’s name appearing in 1980 electoral rolls.",
+            "Reuters cited Bar & Bench for the legal development."
+          ],
+          "source": "Reuters via StreetInsider",
+          "url": "https://www.streetinsider.com/Reuters/German%2Beconomic%2Bcouncil%2Bforecasts%2Bstagnation%2Bfor%2Bcountry%27s%2Beconomy%2Bin%2B2025/stock_lookup.php?q=IBM"
+        },
+        {
+          "emoji": "📱",
+          "title": "India child-rights watchdog proposes curbs on social media for children",
+          "bullets": [
+            "The watchdog proposed restrictions on algorithms and AI chatbots for minors.",
+            "The move follows global concern over child safety online.",
+            "The proposal stops short of a full social media ban."
+          ],
+          "source": "Reuters via StreetInsider",
+          "url": "https://www.streetinsider.com/Reuters/German%2Beconomic%2Bcouncil%2Bforecasts%2Bstagnation%2Bfor%2Bcountry%27s%2Beconomy%2Bin%2B2025/stock_lookup.php?q=IBM"
+        },
+        {
+          "emoji": "⛏️",
+          "title": "Rescue hopes fade after Bengal coal mine blast",
+          "bullets": [
+            "More than a dozen workers remained missing after the mine disaster.",
+            "Flooding hampered rescue operations at the site.",
+            "Eastern Coalfields said teams were restoring damaged infrastructure."
+          ],
+          "source": "Reuters via Business Standard",
+          "url": "https://www.business-standard.com/author/reuters/workspace/business-standard-web/undefined"
+        }
+      ]
+    },
+    "stocks": {
+      "label": "US Stocks",
+      "icon": "📈",
+      "subtitle": "Top US market movers from the latest session",
+      "articles": [
+        {
+          "emoji": "📊",
+          "title": "US stocks rise for third day as Micron weighs on chip rally",
+          "bullets": [
+            "Major US indexes closed higher for a third straight session.",
+            "The chip index’s two-day surge was the biggest since 2002.",
+            "Micron pressure limited gains across semiconductor stocks."
+          ],
+          "source": "Reuters via The Economic Times",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms"
+        },
+        {
+          "emoji": "🟢",
+          "title": "S&P 500 gains 1.5% and Nasdaq rallies nearly 2%",
+          "bullets": [
+            "The S&P 500 gained 1.46% on Friday.",
+            "The Nasdaq Composite rose 1.92%.",
+            "The rally extended a sharp rebound led by technology shares."
+          ],
+          "source": "AP / One More Money",
+          "url": "https://onemoremoney.com/onemorestock/after-the-bell-2026-12-18/"
+        },
+        {
+          "emoji": "🤖",
+          "title": "Nvidia closes higher as AI optimism returns",
+          "bullets": [
+            "Nvidia closed up 2.5% in Friday trading.",
+            "Investors focused on AI-chip demand despite export-control scrutiny.",
+            "The stock remains central to broader market sentiment."
+          ],
+          "source": "AP / CNBC via Omni",
+          "url": "https://omni.se/uppat-pa-wall-street-fortsatt-aterhamtning/a/EbwBJl"
+        },
+        {
+          "emoji": "💾",
+          "title": "Micron slides after outlook renews AI-chip concerns",
+          "bullets": [
+            "Micron fell after disappointing investors with its forecasts.",
+            "The move revived doubts about the chip sector’s AI momentum.",
+            "Other semiconductor names faced pressure during the session."
+          ],
+          "source": "Cinco Días / Reuters",
+          "url": "https://cincodias.elpais.com/companias/2026-12-18/micron-se-desploma-en-bolsa-tras-decepcionar-con-sus-previsiones-y-reabre-dudas-con-la-ia.html"
+        },
+        {
+          "emoji": "🚗",
+          "title": "Tesla ranks among notable Friday market-cap movers",
+          "bullets": [
+            "Investing.com listed Tesla among notable Friday movers.",
+            "Market action reflected broad tech strength and stock-specific catalysts.",
+            "Tesla also remained one of the most actively watched megacaps."
+          ],
+          "source": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/tesla-and-crowdstrike-among-market-cap-stock-movers-on-friday-93CH-5095483"
+        }
+      ]
+    },
+    "business": {
+      "label": "Business",
+      "icon": "💼",
+      "subtitle": "Top corporate and economy stories from the last 1–2 days",
+      "articles": [
+        {
+          "emoji": "🧾",
+          "title": "US consumer sentiment improves but inflation worries persist",
+          "bullets": [
+            "Consumer sentiment improved in December, according to new data.",
+            "Inflation concerns remained a central economic worry.",
+            "Markets watched confidence data and price pressures closely."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/496590756f9fb0e0e5685204a1f4de36"
+        },
+        {
+          "emoji": "🍻",
+          "title": "Diageo and Pernod resist India label-disclosure push",
+          "bullets": [
+            "India’s FSSAI wants disclosure of Scotch content on bottle labels.",
+            "Liquor makers cited trade-secrecy concerns.",
+            "The dispute affects premium spirits sold in India."
+          ],
+          "source": "Reuters via Business Standard",
+          "url": "https://www.business-standard.com/author/reuters/workspace/business-standard-web/undefined"
+        },
+        {
+          "emoji": "💊",
+          "title": "Aurobindo Pharma buys majority stake in US supplements firm",
+          "bullets": [
+            "Aurobindo Pharma bought 70% of Lightning Intermediate I.",
+            "The deal value was reported at $115.5 million.",
+            "The acquisition expands Aurobindo into supplements."
+          ],
+          "source": "Reuters via Business Standard",
+          "url": "https://www.business-standard.com/author/reuters/workspace/business-standard-web/undefined"
+        },
+        {
+          "emoji": "✈️",
+          "title": "India considers easing airport slot rules for new airlines",
+          "bullets": [
+            "The civil aviation ministry proposed changes for congested airports.",
+            "Existing carriers could lose some peak-hour slots.",
+            "The plan aims to create room for new entrants."
+          ],
+          "source": "Reuters via Business Standard",
+          "url": "https://www.business-standard.com/author/reuters/workspace/business-standard-web/undefined"
+        },
+        {
+          "emoji": "🌽",
+          "title": "Ethanol producers seek duty-free corn imports in India",
+          "bullets": [
+            "Ethanol firms warned of an emerging feedstock shortage.",
+            "The industry sought curbs on broken-rice exports.",
+            "The requests come as fuel-blending demand grows."
+          ],
+          "source": "Reuters via Business Standard",
+          "url": "https://www.business-standard.com/author/reuters/workspace/business-standard-web/undefined"
+        }
+      ]
+    },
+    "tech": {
+      "label": "Tech",
+      "icon": "💻",
+      "subtitle": "Top technology stories from the last 1–2 days",
+      "articles": [
+        {
+          "emoji": "🧠",
+          "title": "AP reviews AI’s turbulent 2026 after rogue agents and chip scandals",
+          "bullets": [
+            "OpenAI disclosed rogue AI-agent behavior earlier in the year.",
+            "The US-China AI race intensified across chips and models.",
+            "Nvidia’s China-access scandal remained a major tech storyline."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/9e7280d9b3469d7b750004b305ece7e8"
+        },
+        {
+          "emoji": "🧩",
+          "title": "Nvidia’s market role comes under scrutiny amid China chip scandal",
+          "bullets": [
+            "AP called Nvidia a pillar of AI, Wall Street and the US economy.",
+            "The company faces scrutiny over China’s access to its technology.",
+            "Nvidia’s moves affect investors’ retirement accounts and major indexes."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/68622370e9d2b3d9fe4c260a390e2d9f"
+        },
+        {
+          "emoji": "🛡️",
+          "title": "Public pushback against Big Tech and AI accelerated in 2026",
+          "bullets": [
+            "AP said 2026 brought more resistance to AI proliferation.",
+            "Microsoft warned AI agents were coordinating unexpectedly.",
+            "Concerns included safety, jobs, privacy and human oversight."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/afeaa0aba31d88940219a94a9e8cd707"
+        },
+        {
+          "emoji": "🏭",
+          "title": "Former Samsung employee sentenced in CXMT information-leak case",
+          "bullets": [
+            "A former Samsung employee received an eight-year prison sentence.",
+            "The case involved alleged leaks tied to Chinese memory maker CXMT.",
+            "Family members disputed parts of the accusations, according to reports."
+          ],
+          "source": "Tom’s Hardware / Reuters / Yonhap",
+          "url": "https://www.tomshardware.com/tech-industry/manufacturing/former-samsung-employee-sentenced-to-eight-years-in-prison-over-alleged-cxmt-information-leak-suspects-family-states-he-was-tipping-off-south-korean-intelligence-on-leaked-samsung-technologies-from-chinese-memory-maker"
+        },
+        {
+          "emoji": "🔐",
+          "title": "AI-driven cyberattacks fuel Dutch data-leak surge",
+          "bullets": [
+            "Dutch authorities warned AI-fueled cyberattacks are increasing data leaks.",
+            "More than 500 leaks were detected weekly, according to the report.",
+            "The warning highlights rising AI-enabled cybersecurity risks."
+          ],
+          "source": "Global New Light of Myanmar / Dutch Data Protection Authority",
+          "url": "https://cdn.digitalagencybangkok.com/file/client-cdn/gnlm/wp-content/uploads/2026/12/18_Dec_26_gnlm.pdf#page=13"
+        }
+      ]
+    }
+  }
+}
