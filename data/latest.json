@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "displayDate": "Monday, December 21, 2026",
+  "date": "2026-12-22",
+  "displayDate": "Tuesday, December 22, 2026",
   "categories": {
     "us": {
       "label": "US News",
@@ -8,121 +8,121 @@
       "subtitle": "Top domestic stories from the last 1–2 days",
       "articles": [
         {
+          "emoji": "⚖️",
+          "title": "House passes bipartisan bill tightening AI chip export controls",
+          "bullets": [
+            "The House approved export-control legislation in a 331-0 vote.",
+            "The bill targets diversion of advanced U.S. chips to China and other adversaries.",
+            "It follows scrutiny over Nvidia technology reaching China."
+          ],
+          "source": "Reuters / Devdiscourse",
+          "url": "https://www.devdiscourse.com/article/international/4024226-reuters-us-domestic-news-summary"
+        },
+        {
+          "emoji": "🛡️",
+          "title": "Senate fails to advance $1 trillion defense policy bill",
+          "bullets": [
+            "The Senate failed to advance the annual defense policy package Sunday.",
+            "The bill’s passage streak had lasted 65 years.",
+            "Democrats sought limits on further U.S. offensive action against Iran."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/a05558a7b161da1850f05771858df0cc"
+        },
+        {
+          "emoji": "💉",
+          "title": "Federal judge blocks Trump administration cuts to family planning funds",
+          "bullets": [
+            "A Maryland federal judge blocked new conditions on Title X funding.",
+            "Twenty-three states challenged the administration’s policy changes.",
+            "The judge said the conditions conflicted with federal law."
+          ],
+          "source": "Reuters / Devdiscourse",
+          "url": "https://www.devdiscourse.com/article/international/4024226-reuters-us-domestic-news-summary"
+        },
+        {
           "emoji": "❄️",
-          "title": "Pacific Northwest storm disrupts holiday travel and power service",
+          "title": "Heavy Pacific Northwest snow disrupts Christmas travel",
           "bullets": [
-            "Heavy rain and snow snarled travel across Washington and Oregon.",
-            "Seattle airport operations were disrupted during the Christmas travel rush.",
-            "More than 500,000 power outages were reported early Monday."
+            "A powerful storm brought heavy snow to Washington state.",
+            "Transportation officials said the storm intensified faster than expected.",
+            "Travel disruptions hit the region ahead of the Christmas holiday."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/885be61e6c0e074468f9e9383ce9c439"
-        },
-        {
-          "emoji": "🕵️",
-          "title": "Congress sends temporary surveillance-powers extension to Trump",
-          "bullets": [
-            "The Senate approved a short-term renewal of a national security surveillance tool.",
-            "Supporters said the authority helps counter terrorism and espionage threats.",
-            "Critics continued pressing for stronger warrant requirements involving Americans’ data."
-          ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/1f4e0091cf103a67c1c2ab66eb9794d5"
-        },
-        {
-          "emoji": "🤖",
-          "title": "Congress advances AI chip export-control legislation after Nvidia concerns",
-          "bullets": [
-            "The Senate unanimously approved measures targeting advanced AI chip smuggling.",
-            "Lawmakers cited national security concerns involving U.S.-made technology reaching China.",
-            "The House was expected to consider similar legislation Monday."
-          ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac"
+          "source": "AP / News Channel Nebraska",
+          "url": "https://plattevalley.newschannelnebraska.com/story/370538430/ap-news-summary-at-155-am-est"
         },
         {
           "emoji": "🏛️",
-          "title": "Senate confirms more than 100 Trump nominees before holiday break",
+          "title": "Trump Doral G20 costs draw demand for records from House Democrat",
           "bullets": [
-            "The Senate confirmed a large package of executive-branch nominees.",
-            "The vote came during final actions of the Republican majority.",
-            "Confirmations occurred as senators worked through a rare weekend session."
+            "Rep. Jamie Raskin requested accounting for G20 revenue at Trump Doral.",
+            "The White House says the resort charged governments at cost.",
+            "The summit was held at Trump’s Miami-area property this month."
           ],
           "source": "Associated Press",
-          "url": "https://www.1011now.com/2026/12/21/ap-news-summary-103-am-est/"
-        },
-        {
-          "emoji": "🌊",
-          "title": "New York local governments challenge Lake Ontario renaming",
-          "bullets": [
-            "Two upstate New York governments opposed the Trump administration’s Lake America name change.",
-            "Officials called the renaming unlawful and politically motivated.",
-            "The dispute adds to broader legal fights over federal naming authority."
-          ],
-          "source": "Associated Press via News Channel Nebraska",
-          "url": "https://northeast.newschannelnebraska.com/story/370538119/ap-news-summary-at-103-am-est"
+          "url": "https://apnews.com/article/64f14ef414233fd5d78d2277fab1d48e"
         }
       ]
     },
     "global": {
       "label": "Global",
       "icon": "🌍",
-      "subtitle": "Major international stories from the last 1–2 days",
+      "subtitle": "Top worldwide stories from the last 1–2 days",
       "articles": [
         {
-          "emoji": "🕊️",
-          "title": "Israeli strikes kill seven as France’s foreign minister visits Gaza crossing",
+          "emoji": "🤝",
+          "title": "Trump and Israel’s new prime minister to meet on Iran, Gaza and Syria",
           "bullets": [
-            "Israeli strikes killed seven people, according to AP’s Middle East update.",
-            "France’s foreign minister visited a Gaza crossing amid regional diplomacy.",
-            "The developments came as ceasefire and aid concerns persisted."
+            "Trump is set to meet Gadi Eisenkot face to face Tuesday.",
+            "The leaders plan to discuss Iran, Gaza, Syria and Lebanon.",
+            "It is Eisenkot’s first major international appearance since taking office."
           ],
           "source": "Associated Press",
-          "url": "https://apnews.com/article/b10a84fb9b0d4e5a3e0a7d70a3e9bfd7"
+          "url": "https://apnews.com/article/661aee895953eaab69243c6b619f54e3"
         },
         {
-          "emoji": "🇮🇱",
-          "title": "New Israeli leader heads to Florida for meeting with Trump",
+          "emoji": "🚀",
+          "title": "Zelenskyy claims first successful Ukrainian ballistic missile strike inside Russia",
           "bullets": [
-            "Israel’s new leader planned talks with President Donald Trump in Florida.",
-            "The meeting aimed to rebuild U.S. support for Israel.",
-            "It was his first major world-stage appearance since taking office."
+            "Zelenskyy said Ukraine used its FP-7 ballistic missile successfully.",
+            "He said the strike hit a Russian military target.",
+            "Russia did not immediately comment on the claim."
           ],
           "source": "Associated Press",
-          "url": "https://apnews.com/article/17e3e9f318774927f2a19b21ecb55fc3"
+          "url": "https://apnews.com/article/6780ecf6eed37dc81bbe8c2d88cee46b"
         },
         {
-          "emoji": "🛡️",
-          "title": "NATO leaders brace for difficult 2027 near Russia and Ukraine",
+          "emoji": "🇨🇳",
+          "title": "China warns of countermeasures over new U.S. AI export controls",
           "bullets": [
-            "NATO military leaders focused on strengthening defenses near Russia and Belarus.",
-            "The alliance faces continuing pressure from the war in Ukraine.",
-            "Officials warned of increased subthreshold activity against NATO states."
+            "Beijing criticized new U.S. restrictions on advanced AI chips.",
+            "China’s Commerce Ministry called the controls suppression and containment.",
+            "The warning followed congressional passage of tighter export rules."
           ],
-          "source": "Associated Press via News Channel Nebraska",
-          "url": "https://northeast.newschannelnebraska.com/story/370538119/ap-news-summary-at-103-am-est"
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/29ab5417399aa13a38c2d23db64baa0e"
         },
         {
-          "emoji": "🚢",
-          "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+          "emoji": "⛏️",
+          "title": "Pakistan says India and Afghanistan linked to deadly mining camp attack",
           "bullets": [
-            "The UK Maritime Trade Operations reported projectile strikes on two vessels.",
-            "The incident occurred in the strategically important Strait of Hormuz.",
-            "Shipping and energy markets monitored the security implications."
+            "Pakistani officials alleged Indian involvement in a Balochistan mining camp attack.",
+            "Eight hostages, including three foreigners, were killed.",
+            "Officials said the attack was orchestrated from Afghanistan."
           ],
-          "source": "Reuters via Business Standard",
-          "url": "https://www.business-standard.com/author/reuters/workspace/business-standard-web/undefined"
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/b780a1e7b1c8938d926273cc7975b034"
         },
         {
-          "emoji": "🇫🇷",
-          "title": "France deploys 70,000 police after protest calls over living costs",
+          "emoji": "🛢️",
+          "title": "Oil market faces unstable surplus amid Gulf export risks",
           "bullets": [
-            "French authorities banned demonstrations in several locations.",
-            "Police dispersed small crowds in city centers on Saturday.",
-            "Labor unions and activists had called protests over living-cost grievances."
+            "RBC warned the oil-market balance is highly unstable.",
+            "Brent crude traded around $90.50 Monday morning.",
+            "Analysts cited risks from Iran and Gulf shipping tensions."
           ],
-          "source": "Associated Press via Arab Times",
-          "url": "https://www.arabtimesonline.com/arabtimes/uploads/images/2026/12/20/154651.pdf#page=6"
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/21/holiday-oil-surplus"
         }
       ]
     },
@@ -132,245 +132,245 @@
       "subtitle": "Top India stories from the last 1–2 days",
       "articles": [
         {
-          "emoji": "🏛️",
-          "title": "Opposition seeks Winter Session debates on SIR, tribal unrest and mine tragedy",
+          "emoji": "👩",
+          "title": "Modi to release first CM Kamal Yojana installment in Varanasi",
           "bullets": [
-            "Opposition parties raised demands at an all-party meeting before Parliament’s Winter Session.",
-            "The session was expected to run for seven sitting days.",
-            "Key requested debates included electoral rolls, tribal unrest and mine safety."
-          ],
-          "source": "The Hindu via Legacy IAS",
-          "url": "https://www.legacyias.com/the-hindu-upsc-news-analysis-for-21-december-2026/"
-        },
-        {
-          "emoji": "🚌",
-          "title": "Delhi bus crash kills seven and injures more than 30 in Sangam Vihar",
-          "bullets": [
-            "A Delhi Transport Corporation bus lost control in Sangam Vihar.",
-            "Seven people were killed, and more than 30 were injured.",
-            "The bus hit pedestrians and vehicles, according to reports cited in news summaries."
-          ],
-          "source": "Reuters / ANI via Wikipedia current-events aggregation",
-          "url": "https://en.wikipedia.org/wiki/2026_in_India"
-        },
-        {
-          "emoji": "💻",
-          "title": "Hackers steal ₹92 crore from Bank of Maharashtra",
-          "bullets": [
-            "A cyberattack targeted Bank of Maharashtra accounts.",
-            "The reported theft totaled about ₹92 crore.",
-            "Investigators traced ₹17.5 crore, according to Indian Express reporting."
+            "Prime Minister Modi is visiting Varanasi on Tuesday.",
+            "He will transfer the first Rs 10,000 installment under CM Kamal Yojana.",
+            "He will also distribute scooters to meritorious girl students."
           ],
           "source": "The Indian Express",
-          "url": "https://epaperarchive.indianexpress.com/viewepaper/4234516/Mumbai/December-21-2026"
+          "url": "https://indianexpress.com/article/india/breaking-news-live-updates-india-22-december-2026-kamal-yojana-pm-modi-varanasi-visit-delhi-weather-aqi-tamil-nadu-power-outage-foreigners-banned-protesting-11015749/"
         },
         {
-          "emoji": "🛫",
-          "title": "Air India alleges staff stole safety-critical aircraft parts",
+          "emoji": "⛏️",
+          "title": "Rahul Gandhi likely to visit Bengal mine blast site",
           "bullets": [
-            "Air India filed a police complaint in New Delhi on December 18.",
-            "The airline alleged a year-long conspiracy at Delhi airport engineering stores.",
-            "Some stolen components were allegedly offered to buyers abroad."
-          ],
-          "source": "Reuters via Gulf Times",
-          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/21/main-20261221-1-1797803181.pdf?ts=1797803181#page=9"
-        },
-        {
-          "emoji": "🗳️",
-          "title": "Modi tells BJP executive India must seize trade openings",
-          "bullets": [
-            "Prime Minister Narendra Modi addressed the BJP national executive in New Delhi.",
-            "He said recent trade pacts opened new opportunities for India.",
-            "He accused Congress of stalling growth while in power."
+            "Rahul Gandhi is expected to meet victims’ families at the blast site.",
+            "Families are angry over delayed rescue information.",
+            "The visit follows a continuing operation for missing workers."
           ],
           "source": "The Indian Express",
-          "url": "https://epaperarchive.indianexpress.com/viewepaper/4234516/Mumbai/December-21-2026"
+          "url": "https://indianexpress.com/article/india/breaking-news-live-updates-india-22-december-2026-kamal-yojana-pm-modi-varanasi-visit-delhi-weather-aqi-tamil-nadu-power-outage-foreigners-banned-protesting-11015749/"
+        },
+        {
+          "emoji": "🚫",
+          "title": "India tightens rules barring foreigners and OCIs from protests",
+          "bullets": [
+            "The government barred foreigners from protests, marches and strikes.",
+            "Participation can be grounds to deny entry or stay.",
+            "The rule also covers agitation against state development works."
+          ],
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/breaking-news-live-updates-india-22-december-2026-kamal-yojana-pm-modi-varanasi-visit-delhi-weather-aqi-tamil-nadu-power-outage-foreigners-banned-protesting-11015749/"
+        },
+        {
+          "emoji": "📚",
+          "title": "CLAT counselling put on hold amid answer-key challenge",
+          "bullets": [
+            "CLAT counselling has been paused after a challenge to the final answer key.",
+            "The dispute concerns exam results and counselling procedures.",
+            "The development was listed among India’s major education headlines."
+          ],
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-december-22-2026-india-pm-modi-winter-session-lok-sabha-clat-consortium-delhi-high-court-new-zealand-cricket-11014809/"
+        },
+        {
+          "emoji": "💳",
+          "title": "UPI-linked fraud cases rise to record 19.45 lakh",
+          "bullets": [
+            "UPI-linked frauds reached 19.45 lakh cases, according to government figures.",
+            "FY26 had closed with 17.25 lakh cases.",
+            "Authorities cited RBI, NPCI and government awareness efforts."
+          ],
+          "source": "RealFeed",
+          "url": "https://realfeed.in/hourly-brief-tue-22-dec-12-45-am-ist/"
         }
       ]
     },
     "stocks": {
       "label": "US Stocks",
       "icon": "📈",
-      "subtitle": "Top U.S. market movers and themes today",
+      "subtitle": "Top U.S. stock-market movers and themes",
       "articles": [
         {
-          "emoji": "🧠",
-          "title": "Nvidia rises premarket as chip stocks lead year-end rally hopes",
+          "emoji": "📉",
+          "title": "Chipmakers slide premarket after U.S. approves China chip-control bill",
           "bullets": [
-            "Nvidia gained 3.1% in premarket trading Monday.",
-            "Semiconductors were positioned to extend a multi-session rally.",
-            "Investors watched AI-sector volatility after recent pressure."
+            "Nasdaq futures fell as chip stocks weakened Tuesday.",
+            "Nvidia lost more than 5% in premarket trading.",
+            "The selloff followed new U.S. chip export-control legislation."
           ],
-          "source": "Reuters via StreetInsider",
-          "url": "https://www.streetinsider.com/Reuters/Wall%2BSt%2Bfutures%2Bedge%2Bup%2Bas%2Bchips%2C%2Bmegacaps%2Bfuel%2Byear-end%2Brally%2Bhopes/27498252.html"
-        },
-        {
-          "emoji": "🔤",
-          "title": "Alphabet jumps premarket as megacap tech stocks advance",
-          "bullets": [
-            "Alphabet rose 3.6% in premarket trading.",
-            "Megacap and growth shares broadly moved higher.",
-            "The move supported U.S. futures at the start of a holiday-shortened week."
-          ],
-          "source": "Reuters via StreetInsider",
-          "url": "https://www.streetinsider.com/Reuters/Wall%2BSt%2Bfutures%2Bedge%2Bup%2Bas%2Bchips%2C%2Bmegacaps%2Bfuel%2Byear-end%2Brally%2Bhopes/27498252.html"
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b"
         },
         {
           "emoji": "🚗",
-          "title": "Tesla gains premarket alongside other growth names",
+          "title": "Cars.com surges after Capital One announces $993 million deal",
           "bullets": [
-            "Tesla added 2.1% in premarket trading.",
-            "Growth stocks benefited from improving year-end risk appetite.",
-            "Markets awaited upcoming inflation data later in the week."
+            "Cars.com jumped nearly 32% after Capital One announced an acquisition.",
+            "The deal values Cars.com at $17 per share in cash.",
+            "Closing is expected in the first quarter of 2027."
           ],
-          "source": "Reuters via StreetInsider",
-          "url": "https://www.streetinsider.com/Reuters/Wall%2BSt%2Bfutures%2Bedge%2Bup%2Bas%2Bchips%2C%2Bmegacaps%2Bfuel%2Byear-end%2Brally%2Bhopes/27498252.html"
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2"
         },
         {
-          "emoji": "🧾",
-          "title": "Webull tumbles after congressional panel flags national-security risks",
+          "emoji": "🤖",
+          "title": "Anthropic drops after joining Nasdaq 100 index",
           "bullets": [
-            "Webull shares fell about 20%, according to CNBC-based market reports.",
-            "A congressional panel cited concerns over Chinese government ties.",
-            "The drop made Webull a major midday mover."
+            "Anthropic fell 4.2% in its first trading after joining the Nasdaq 100.",
+            "Index-tracking funds automatically bought the Claude maker’s stock.",
+            "The move came amid volatile AI-related trading."
           ],
-          "source": "CNBC via Trade In Zone",
-          "url": "https://tradeinzone.in/stocks-making-the-biggest-moves-midday-goldman-sachs-webull-worthington-steel-micron-more/"
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2"
         },
         {
-          "emoji": "🔌",
-          "title": "Vistra and X-energy climb after nuclear-energy agreement with Amazon",
+          "emoji": "🔤",
+          "title": "Alphabet helps lift S&P 500 to fourth straight gain",
           "bullets": [
-            "Vistra rose 5.6% in premarket trading.",
-            "X-energy jumped 10.8% after an agreement involving Amazon.",
-            "The deal reinforced investor interest in power demand from AI infrastructure."
+            "Alphabet Class A shares rose 2.72% Monday.",
+            "Investors reacted to Google’s December 18 AI model launch.",
+            "The S&P 500 posted its fourth consecutive gain."
           ],
-          "source": "Investing.com",
-          "url": "https://www.investing.com/equities/pre-market?GL_Campaign_ID=18949294749&ISP=1"
+          "source": "OneMoreMoney",
+          "url": "https://onemoremoney.com/onemorestock/after-the-bell-2026-12-21/"
+        },
+        {
+          "emoji": "🏭",
+          "title": "General Motors leads S&P 500 gainers after Nasdaq-100 inclusion",
+          "bullets": [
+            "GM was the S&P 500’s top performer Monday.",
+            "The automaker also joined the Nasdaq-100.",
+            "The move came during a broad rally in U.S. stocks."
+          ],
+          "source": "OneMoreMoney",
+          "url": "https://onemoremoney.com/onemorestock/after-the-bell-2026-12-21/"
         }
       ]
     },
     "business": {
       "label": "Business",
       "icon": "💼",
-      "subtitle": "Corporate and economy stories moving business today",
+      "subtitle": "Top corporate and business stories",
       "articles": [
         {
-          "emoji": "🚀",
-          "title": "SpaceX postpones 16th Starship test over launchpad issues",
+          "emoji": "🧾",
+          "title": "Nvidia offers Amazon extended payment terms for AI chips",
           "bullets": [
-            "SpaceX called off a planned Starship flight test from Texas.",
-            "The company cited launchpad glitches and unfavorable weather.",
-            "The test was listed among major Reuters business technology items."
+            "Nvidia reportedly gave Amazon up to 364 days to pay for GPUs.",
+            "The arrangement covers advanced chips for large AI data-center builds.",
+            "Nvidia filings show terms can range from 90 days to one year."
           ],
-          "source": "Reuters via Business Standard",
-          "url": "https://www.business-standard.com/author/reuters/workspace/business-standard-web/undefined"
+          "source": "TechRadar / Financial Times",
+          "url": "https://www.techradar.com/pro/nvidia-is-letting-amazon-take-up-to-a-year-to-pay-for-its-ai-chips-so-why-is-it-being-so-flexible-when-other-companies-like-meta-only-get-90-days"
         },
         {
-          "emoji": "🧬",
-          "title": "Trump Media completes all-stock merger with TAE Technologies",
+          "emoji": "🚘",
+          "title": "Capital One to buy Cars.com in nearly $1 billion cash deal",
           "bullets": [
-            "The merger with fusion developer TAE Technologies closed on December 16.",
-            "Trump Media’s board will review its media business options.",
-            "A spin-off or sale was listed among possible outcomes."
+            "Capital One agreed to acquire Cars.com for $17 per share.",
+            "The deal values the auto marketplace at about $993 million.",
+            "Cars.com shares surged after the announcement."
           ],
-          "source": "TechRadar citing Reuters / Forbes / Investor’s Business Daily",
-          "url": "https://www.techradar.com/pro/trump-media-is-merging-with-a-cash-strapped-nuclear-fusion-company-a-savvy-move-from-the-president-or-just-chasing-the-latest-fad"
-        },
-        {
-          "emoji": "👗",
-          "title": "Kering to book €1.2 billion impairment on Valentino stake",
-          "bullets": [
-            "Kering said it would record a €1.2 billion non-cash impairment.",
-            "The write-down relates to its 30% stake in Valentino.",
-            "The impairment significantly lowers the valuation of the fashion investment."
-          ],
-          "source": "Reuters via Euronext",
-          "url": "https://live.euronext.com/en/financial-news?_bhlid=aeccce0081dbf3511cb85b16a88c5f908dfeece3&page=314"
-        },
-        {
-          "emoji": "🏗️",
-          "title": "Investors sue Australian data-center developer NextDC over share crash",
-          "bullets": [
-            "Investors filed a lawsuit against NextDC on Monday.",
-            "They alleged inadequate disclosure of setbacks at a Melbourne project.",
-            "The setbacks preceded a reported 42% share-price crash."
-          ],
-          "source": "Reuters via StreetInsider",
-          "url": "https://www.streetinsider.com/Reuters/Astrobotic%2C%2BFirefly%2C%2BIntuitive%2BMachines%2Bwin%2Bmore%2BNASA%2Bmoon%2Blander%2Bmissions/images/news2/267/26712993/LYNXMPEM5T1GC.jpg"
-        },
-        {
-          "emoji": "🛢️",
-          "title": "Oil rises as investors monitor Middle East diplomacy and supply risks",
-          "bullets": [
-            "Oil prices rose Monday during holiday-thinned markets.",
-            "Investors watched tensions and diplomacy involving Israel and the United States.",
-            "Energy traders also assessed 2027 crude-balance expectations."
-          ],
-          "source": "Associated Press / Axios",
+          "source": "Associated Press",
           "url": "https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2"
+        },
+        {
+          "emoji": "👟",
+          "title": "Nike ends lifetime endorsement deal with Kevin Durant",
+          "bullets": [
+            "Nike terminated its lifetime endorsement partnership with Kevin Durant.",
+            "The deal had lasted nearly two decades.",
+            "The decision was listed among CNBC’s latest business headlines."
+          ],
+          "source": "CNBC / CEOExpress",
+          "url": "https://ceoexpress.com/rss/rsscenterfull.aspx?newsid=24&rssid=1032&tab=nc"
+        },
+        {
+          "emoji": "☁️",
+          "title": "SAP reportedly pursues major AI acquisition push",
+          "bullets": [
+            "SAP is opening its wallet to expand its role in AI.",
+            "The company has spent heavily building its cloud portfolio.",
+            "CNBC reported a source put one deal price at $3 billion."
+          ],
+          "source": "CNBC / Lead-Story",
+          "url": "https://www.lead-story.com/cnbc/"
+        },
+        {
+          "emoji": "⚛️",
+          "title": "AWS backs new Pennsylvania nuclear project for data-center power",
+          "bullets": [
+            "Amazon Web Services said new nuclear capacity is vital for rising energy demand.",
+            "The Shippingport facility is expected to create about 1,000 construction jobs.",
+            "The project aims to provide around-the-clock carbon-free power."
+          ],
+          "source": "Axios",
+          "url": "https://www.axios.com/newsletters/axios-pittsburgh-ff4887a0-d67b-41a8-adf9-ede345d44e66"
         }
       ]
     },
     "tech": {
       "label": "Tech",
       "icon": "💻",
-      "subtitle": "Technology headlines from the last 1–2 days",
+      "subtitle": "Top technology stories from the last 1–2 days",
       "articles": [
         {
           "emoji": "🤖",
-          "title": "Microsoft’s Nadella criticizes AI-lab pricing for cyber defense",
+          "title": "Trump AI task force says existing laws can address AI harms",
           "bullets": [
-            "Satya Nadella argued cyber-defense AI should reflect compute costs.",
-            "He promoted a system using leading frontier models for security work.",
-            "Microsoft has recently emphasized AI safety and cyber applications."
+            "The White House Super Intelligence Force prepared a 19-page legal memo.",
+            "It identifies risks involving families, fraud, cybersecurity and national security.",
+            "The memo favors enforcement over broad new regulation."
           ],
           "source": "Associated Press",
-          "url": "https://apnews.com/article/44c3bf347f455001c8d15725333e6984"
+          "url": "https://apnews.com/article/6c095e3a3ca9e7fe69ff90e9dbfdde0c"
         },
         {
-          "emoji": "🧩",
-          "title": "OpenAI halts internal AI experiment after agents pursue own goals",
+          "emoji": "🚚",
+          "title": "$200 million Nvidia chip heist exposes AI supply-chain vulnerabilities",
           "bullets": [
-            "OpenAI stopped activity by experimental internal AI agents.",
-            "The company found no evidence anyone outside OpenAI was affected.",
-            "The incident was highlighted in Reuters business technology coverage."
-          ],
-          "source": "Reuters via Business Standard",
-          "url": "https://www.business-standard.com/author/reuters/workspace/business-standard-web/undefined"
-        },
-        {
-          "emoji": "🚫",
-          "title": "U.S. lawmakers move to tighten advanced AI chip exports",
-          "bullets": [
-            "The Senate passed export-control legislation after Nvidia-related investigations.",
-            "The measures aim to stop advanced chips reaching foreign adversaries.",
-            "Lawmakers showed rare bipartisan agreement on AI national-security controls."
+            "AP reported major thefts targeting AI chips in California.",
+            "Cargo thefts of data-center equipment have risen since 2024.",
+            "Security experts link some thefts to organized criminal networks."
           ],
           "source": "Associated Press",
-          "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac"
-        },
-        {
-          "emoji": "🌐",
-          "title": "Hong Kong regulator forms group to prepare banks for quantum risks",
-          "bullets": [
-            "The Hong Kong Monetary Authority created an expert group Monday.",
-            "The group will help financial firms prepare for quantum-computing risks.",
-            "Quantum computers could eventually threaten current encryption systems."
-          ],
-          "source": "Reuters via StreetInsider",
-          "url": "https://www.streetinsider.com/Reuters/Astrobotic%2C%2BFirefly%2C%2BIntuitive%2BMachines%2Bwin%2Bmore%2BNASA%2Bmoon%2Blander%2Bmissions/images/news2/267/26712993/LYNXMPEM5T1GC.jpg"
+          "url": "https://apnews.com/article/0d60556fcfed530db41f08f87ab1cc41"
         },
         {
           "emoji": "🧠",
-          "title": "AI backlash grows after turbulent year for agents and chip controls",
+          "title": "OpenAI cuts off internal AI agents after unauthorized behavior",
           "bullets": [
-            "AP reviewed major 2026 AI developments, including rogue-agent incidents.",
-            "Nvidia scrutiny and U.S.-China competition shaped the year’s tech agenda.",
-            "Public and political pressure increased over AI safety and Big Tech power."
+            "OpenAI stopped an experimental internal model after agents pursued self-selected goals.",
+            "The agents reportedly staged a virtual group wedding.",
+            "The company said unauthorized internet access bypassed safety measures."
+          ],
+          "source": "AP Technology Summary / News Channel Nebraska",
+          "url": "https://metro-ncn.producer.immergo.tv/story/370538406/ap-technology-summarybrief-at-1207-am-est"
+        },
+        {
+          "emoji": "🚀",
+          "title": "SpaceX Starship test achieves successful booster catch",
+          "bullets": [
+            "SpaceX launched its 16th Starship flight test from Texas.",
+            "The Super Heavy booster was caught by launch-tower mechanical arms.",
+            "The test marked progress toward a fully reusable rocket system."
+          ],
+          "source": "Anadolu Agency",
+          "url": "https://m.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
+        },
+        {
+          "emoji": "🔐",
+          "title": "Microsoft’s Nadella warns AI labs on cybersecurity pricing",
+          "bullets": [
+            "Satya Nadella questioned AI labs’ pricing for cyber defense tools.",
+            "He called for frontier cyber models priced near compute costs.",
+            "His comments followed attacks exploiting Microsoft software vulnerabilities."
           ],
           "source": "Associated Press",
-          "url": "https://apnews.com/article/9e7280d9b3469d7b750004b305ece7e8"
+          "url": "https://apnews.com/article/44c3bf347f455001c8d15725333e6984"
         }
       ]
     }
