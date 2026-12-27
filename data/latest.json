@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "displayDate": "Saturday, December 26, 2026",
+  "date": "2026-12-27",
+  "displayDate": "Sunday, December 27, 2026",
   "categories": {
     "us": {
       "label": "US News",
@@ -8,369 +8,369 @@
       "subtitle": "Top domestic stories from the last 1–2 days",
       "articles": [
         {
-          "emoji": "🌨️",
-          "title": "Winter storms disrupt holiday travel across the US",
+          "emoji": "🔪",
+          "title": "Florida man accused of killing three children and another person in apartment stabbing",
           "bullets": [
-            "Hundreds of flights were delayed or canceled during the Christmas travel period.",
-            "A cold front brought snow and gusty winds to parts of the Northeast.",
-            "Long Island officials declared an emergency after storm damage in the Hamptons."
+            "Police said four people, including three children, were stabbed to death in St. Petersburg.",
+            "Authorities said the man called 911 and said he had killed his family.",
+            "Local police described the incident as an attempted murder-suicide involving family members."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/0eebcec812ed50b7eaac1e8b51618dbe"
+          "source": "AP",
+          "url": "https://rivercountry.newschannelnebraska.com/story/370539226/ap-news-summary-at-1248-am-est"
         },
         {
-          "emoji": "✈️",
-          "title": "US military to support immigration enforcement flights",
+          "emoji": "🌧️",
+          "title": "Christmas storm leaves thousands without power in Maine",
           "bullets": [
-            "The Defense Department authorized military aircraft for deportation support flights.",
-            "A memorandum allows nine flights weekly to transport immigrants unlawfully in the US.",
-            "Democratic lawmakers criticized the use of military resources for immigration enforcement."
+            "PowerOutage.us reported more than 150,000 homes and businesses without power on Christmas Day.",
+            "Maine accounted for most outages after severe holiday weather.",
+            "Crews worked through the weekend to restore electricity."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/c482e9accbfaf6ea2a5d8adc23f3ce18"
+          "source": "AP",
+          "url": "https://rivercountry.newschannelnebraska.com/story/370539226/ap-news-summary-at-1248-am-est"
         },
         {
-          "emoji": "💵",
-          "title": "Fed minutes to headline a quiet final economic week of 2026",
+          "emoji": "🛂",
+          "title": "AP analysis finds more women and children crossing into US cities during migration rise",
           "bullets": [
-            "The Federal Reserve will release minutes from its December policy meeting Wednesday.",
-            "The meeting included a unanimous vote to raise the benchmark interest rate.",
-            "Weekly jobless claims are also due during the holiday-shortened market week."
+            "Federal data analyzed by AP showed a recent increase in women and children crossing.",
+            "The crossings affected multiple U.S. cities receiving migrants.",
+            "The trend added pressure to local services and immigration systems."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/7e08ac5fc9aae1319b448aaea741e803"
+          "source": "AP",
+          "url": "https://rivercountry.newschannelnebraska.com/story/370539226/ap-news-summary-at-1248-am-est"
         },
         {
-          "emoji": "🧠",
-          "title": "Trump says he will sign bill tightening China AI-chip curbs",
+          "emoji": "🤝",
+          "title": "US and China extend trade truce for six months",
           "bullets": [
-            "Trump said he would sign legislation restricting China's access to advanced US chips.",
-            "Congress passed the measure unanimously amid concern over AI-chip diversion.",
-            "China warned the bill could harm semiconductor supply chains and bilateral ties."
+            "Washington and Beijing announced a six-month extension after Trump met Xi last week.",
+            "The extension pushes major trade tensions further into 2027.",
+            "Analysts warned chip controls could still strain relations."
           ],
-          "source": "Associated Press",
+          "source": "AP",
+          "url": "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061"
+        },
+        {
+          "emoji": "💻",
+          "title": "Trump says he will sign bill tightening China access to advanced US chips",
+          "bullets": [
+            "Trump said he plans to sign legislation restricting advanced computing-chip exports to China.",
+            "The bill gained support after reports of Nvidia AI chips reaching China.",
+            "Beijing said the legislation would harm semiconductor supply chains."
+          ],
+          "source": "AP",
           "url": "https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1"
-        },
-        {
-          "emoji": "⚡",
-          "title": "US proposes power-grid rule targeting foreign equipment risks",
-          "bullets": [
-            "The Energy Department proposed authority to block risky foreign grid equipment purchases.",
-            "The rule implements an executive order signed by President Trump in August.",
-            "Officials cited national security concerns around critical electricity infrastructure."
-          ],
-          "source": "Reuters via Devdiscourse",
-          "url": "https://www.devdiscourse.com/article/international/4025930-reuters-us-domestic-news-summary"
         }
       ]
     },
     "global": {
       "label": "Global",
       "icon": "🌍",
-      "subtitle": "Top worldwide stories from the last 1–2 days",
+      "subtitle": "Major worldwide developments",
       "articles": [
         {
-          "emoji": "🚀",
-          "title": "Russia hits Kyiv after Christmas truce ends",
+          "emoji": "🇺🇦",
+          "title": "Russian attacks kill 10 in Ukraine as neighbors report drone incidents",
           "bullets": [
-            "Russian strikes hit Kyiv after a US-brokered Christmas ceasefire expired.",
-            "AP reported at least one death and additional injuries in Ukraine.",
-            "Finland separately investigated a suspected Russian military airspace violation."
+            "Ukrainian officials said Russian attacks killed 10 people on Sunday.",
+            "Zelenskyy said Russia launched over 1,750 drones in the past week.",
+            "Finland reported a possible Russian military aircraft airspace violation."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
+          "source": "AP",
+          "url": "https://apnews.com/article/9fd306598d2b106ded121d8a7ce0b11c"
         },
         {
-          "emoji": "🕊️",
-          "title": "Israeli fire kills at least four people in Gaza",
+          "emoji": "🇮🇱",
+          "title": "Israeli protests turn violent as new prime minister warns against unrest",
           "bullets": [
-            "AP reported Israeli fire killed at least four people in Gaza Saturday.",
-            "Hospital officials said two young men were killed in Beit Lahiya.",
-            "A 12-year-old girl was also wounded in the northern Gaza shooting."
+            "Thousands protested in Tel Aviv against Israel’s new government.",
+            "Rescue services said more than 70 people were taken for medical treatment.",
+            "Prime Minister Gadi Eisenkot said violence would not be tolerated."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/d7a6af6987eec5bfa5d93818ef3c0b5a"
+          "source": "AP",
+          "url": "https://apnews.com/article/06b9ffa293c44917b64384025629e09f"
+        },
+        {
+          "emoji": "🌪️",
+          "title": "Cyclone expected to form off Australia’s Queensland coast",
+          "bullets": [
+            "Forecasters expected a tropical cyclone off northeastern Australia on Sunday.",
+            "Queensland faced risks of destructive winds, heavy rain and flooding.",
+            "Authorities monitored coastal communities as the system developed."
+          ],
+          "source": "Reuters / The Star",
+          "url": "https://d3ahdtrm1vsak0.cloudfront.net/news/world"
+        },
+        {
+          "emoji": "🗳️",
+          "title": "Serbians vote for president after campaign overshadowed by deadly blast",
+          "bullets": [
+            "Serbians voted Sunday for a largely ceremonial president.",
+            "The campaign followed a munitions-plant explosion near Belgrade.",
+            "The blast killed 20 people and injured hundreds, according to Reuters."
+          ],
+          "source": "Reuters / The Star",
+          "url": "https://d3ahdtrm1vsak0.cloudfront.net/news/world"
         },
         {
           "emoji": "🇧🇩",
-          "title": "Sheikh Hasina plans attempted return to Bangladesh",
+          "title": "Sheikh Hasina supporters rally before planned Bangladesh return",
           "bullets": [
-            "Bangladesh's ousted former prime minister plans to return Monday, her party said.",
-            "The attempted return would come after more than two years in exile in India.",
-            "The move comes amid heightened political tension in Bangladesh."
+            "Hasina said she intends to return to Bangladesh on December 28.",
+            "Bangladesh authorities said she faces arrest warrants and legal proceedings.",
+            "Supporters held street demonstrations ahead of her announced return."
           ],
-          "source": "Associated Press via WPLG Local 10",
-          "url": "https://www.local10.com/news/world/2026/12/26/russia-hits-kyiv-after-christmas-truce-ends-as-finland-probes-suspected-russian-airspace-breach/"
-        },
-        {
-          "emoji": "👑",
-          "title": "King Charles urges compassion in Christmas message",
-          "bullets": [
-            "King Charles III delivered his annual Christmas Day speech Friday.",
-            "He said compassion distinguishes humans in an age of rapid technology.",
-            "The address was his fifth holiday message since becoming monarch."
-          ],
-          "source": "Associated Press via WPLG Local 10",
-          "url": "https://www.local10.com/news/world/2026/12/26/russia-hits-kyiv-after-christmas-truce-ends-as-finland-probes-suspected-russian-airspace-breach/"
-        },
-        {
-          "emoji": "🇷🇸",
-          "title": "Trump says answers expected soon on deadly Serbia blast",
-          "bullets": [
-            "Trump said the cause of a deadly Serbia explosion could be known within 24 hours.",
-            "The blast at an explosives factory killed at least 20 people.",
-            "The incident injured about 1,800 people, according to reported figures."
-          ],
-          "source": "Gulf Times / New York Times cited",
-          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/26/main-20261226-1-1798233558.pdf?ts=1798233558#page=5"
+          "source": "The Hindu / Gulf Times",
+          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/27/main-20261227-1-1798319416.pdf?ts=1798319416#page=9"
         }
       ]
     },
     "india": {
       "label": "India News",
       "icon": "🇮🇳",
-      "subtitle": "Top India stories from the last 1–2 days",
+      "subtitle": "Top India-focused stories",
       "articles": [
         {
-          "emoji": "⚓",
-          "title": "DRDO tests new autonomous underwater vehicle",
+          "emoji": "🎙️",
+          "title": "Modi says India is free from Naxalism and Maoist violence in Mann Ki Baat",
           "bullets": [
-            "India's DRDO conducted tests of a new autonomous underwater vehicle.",
-            "The development appeared in December 26 current-affairs headlines from Indian sources.",
-            "The item was linked to science and defence technology coverage."
-          ],
-          "source": "The Hindu / PIB via NEXT IAS",
-          "url": "https://www.nextias.com/ca/headlines-of-the-day/26-12-2026/91680/"
-        },
-        {
-          "emoji": "🛕",
-          "title": "Leaders pay tribute to Vajpayee on birth anniversary",
-          "bullets": [
-            "India's President, Prime Minister and BJP leaders paid tributes to Atal Bihari Vajpayee.",
-            "The remembrance appeared in December 26 national headlines.",
-            "Coverage cited The Hindu, Indian Express and PIB references."
-          ],
-          "source": "The Hindu / Indian Express / PIB via NEXT IAS",
-          "url": "https://www.nextias.com/ca/headlines-of-the-day/26-12-2026/91680/"
-        },
-        {
-          "emoji": "👵",
-          "title": "Parent Care Leave Bill introduced in Parliament",
-          "bullets": [
-            "BJP MP Sumitra Balmik introduced the Sacred Bond Parent Care Leave Bill, 2026.",
-            "She cited India's rapidly ageing population while introducing the bill.",
-            "The proposal concerns leave support for caring for parents."
+            "Prime Minister Narendra Modi made the statement during Mann Ki Baat on Sunday.",
+            "The remark led Indian Express live news coverage for December 27.",
+            "The address focused on internal security and public issues."
           ],
           "source": "The Indian Express",
-          "url": "https://indianexpress.com/section/world/india/page/2/"
+          "url": "https://kiosknews.app/article/6aeb7d785353fe70"
         },
         {
-          "emoji": "🇳🇵",
-          "title": "India and Nepal PMs discuss implementation of recent agreements",
+          "emoji": "⛏️",
+          "title": "Rescue work continues after suspected blast at Meghalaya rat-hole coal mine",
           "bullets": [
-            "The Indian and Nepalese prime ministers spoke after Nepal's recent state visit to India.",
-            "A Nepal PMO readout cited implementation of decisions and agreements.",
-            "The discussion focused on bilateral follow-up measures."
+            "NDRF and SDRF teams searched tunnels in East Jaintia Hills.",
+            "Authorities reported a suspected blast at the mine on December 24.",
+            "Assam Police said bodies of 10 workers reached three districts."
           ],
-          "source": "The Indian Express",
-          "url": "https://indianexpress.com/section/world/india/page/2/"
+          "source": "News9Live / PTI",
+          "url": "https://www.news9live.com/india/breaking-news-live-updates-todays-news-headlines-december-27-2026-3037028"
         },
         {
-          "emoji": "⚖️",
-          "title": "Punjab and Haryana Bar Council issues social-media advertising warning",
+          "emoji": "🏔️",
+          "title": "Avalanches and rock slip kill eight in Jammu and Kashmir",
           "bullets": [
-            "A Bar Council circular cited professional conduct rules for advocates.",
-            "It said lawyers may share legal knowledge and judgments online.",
-            "It warned against using social media to advertise or solicit legal services."
+            "Officials reported deaths from avalanches and a rock slip in J&K.",
+            "Lieutenant-Governor Manoj Sinha expressed grief over the fatalities.",
+            "Chief Minister Omar Abdullah also issued condolences."
           ],
-          "source": "The Indian Express",
-          "url": "https://indianexpress.com/latest-news/?deployment=overlay&segments="
+          "source": "The Hindu",
+          "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.27_12_2026.pdf#page=1"
+        },
+        {
+          "emoji": "💊",
+          "title": "Indian pharma group opposes clinical trial data exclusivity proposal",
+          "bullets": [
+            "The Indian Pharmaceutical Alliance warned data exclusivity could delay generic medicines.",
+            "The group said regulators should rely on established scientific evidence.",
+            "The debate affects affordability and access to generic drugs."
+          ],
+          "source": "The Hindu",
+          "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.27_12_2026.pdf#page=5"
+        },
+        {
+          "emoji": "🖥️",
+          "title": "Several Rajasthan government websites remain down amid ransomware threat",
+          "bullets": [
+            "Multiple Rajasthan government websites remained inoperative for a third day.",
+            "Reports linked the outage to a ransomware threat.",
+            "The disruption affected public digital services across state portals."
+          ],
+          "source": "The Hindu / Abhyaasi Current Affairs",
+          "url": "https://abhyaasi.com/current-affairs/2026-12/"
         }
       ]
     },
     "stocks": {
       "label": "US Stocks",
       "icon": "📈",
-      "subtitle": "Market movers and stock-market stories",
+      "subtitle": "US market movers and trading themes",
       "articles": [
         {
-          "emoji": "🎅",
-          "title": "S&P 500 rises on Christmas Eve in shortened session",
+          "emoji": "📊",
+          "title": "S&P 500 rises on Christmas Eve and ends second straight winning week",
           "bullets": [
-            "The S&P 500 climbed 0.7% in abbreviated Thursday trading.",
+            "The S&P 500 climbed 0.7% in Thursday’s abbreviated session.",
             "The index moved back within 5% of its all-time high.",
-            "US markets remained closed Friday for Christmas."
+            "U.S. markets were closed Friday for Christmas."
           ],
-          "source": "Associated Press",
+          "source": "AP",
           "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
         },
         {
-          "emoji": "🧩",
-          "title": "Nvidia gains despite AI-chip scrutiny",
+          "emoji": "🏦",
+          "title": "Dow gains 0.9% as all major US indexes close higher",
           "bullets": [
-            "Nvidia rose 0.7% during Thursday's abbreviated session, according to Kiplinger.",
-            "The stock advanced despite export-control concerns and investigations.",
-            "Kiplinger said Nvidia led the Dow for much of the session."
+            "The Dow Jones Industrial Average added 0.9% on Thursday.",
+            "The Nasdaq Composite rose 0.6% in the shortened session.",
+            "Treasury yields held relatively steady as oil prices dipped."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
+        },
+        {
+          "emoji": "🎅",
+          "title": "Santa Claus rally window opens after broad market gains",
+          "bullets": [
+            "All 30 Dow stocks were higher on Thursday, Kiplinger reported.",
+            "All 11 equity-market sectors also finished in the green.",
+            "The traditional seven-session Santa Claus rally period began after Christmas Eve."
           ],
           "source": "Kiplinger",
           "url": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today"
         },
         {
           "emoji": "🤖",
-          "title": "Anthropic extends two-session rebound",
+          "title": "Nvidia posts gain despite chip-export and investigation concerns",
           "bullets": [
-            "Anthropic rose 2.7% Thursday after gaining 10.9% Wednesday.",
-            "Kiplinger said its market value returned above $2 trillion.",
-            "The rebound followed volatility after its Nasdaq 100 addition."
+            "Nvidia rose 0.7% in Thursday’s shortened trading session.",
+            "Tigress cut its 12-month price target from $425 to $360.",
+            "Concerns included investigations, litigation and export-control legislation."
           ],
           "source": "Kiplinger",
           "url": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today"
         },
         {
-          "emoji": "🔋",
-          "title": "Generac leads S&P 500 gainers on AI power demand theme",
+          "emoji": "🧠",
+          "title": "Anthropic rebounds with two-day rally after Nasdaq 100 addition slump",
           "bullets": [
-            "Generac climbed 6.4%, topping S&P 500 performers Thursday, Kiplinger reported.",
-            "Its year-to-date gain moved above 76%.",
-            "Investors focused on AI-driven commercial backup-power demand."
+            "Anthropic rose 2.7% Thursday after jumping 10.9% Wednesday.",
+            "Its market value returned above $2 trillion, Kiplinger reported.",
+            "The rebound followed a steep slide earlier in the week."
           ],
           "source": "Kiplinger",
           "url": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today"
-        },
-        {
-          "emoji": "₿",
-          "title": "Coinbase lifted by bitcoin rebound and AI-agent product expansion",
-          "bullets": [
-            "TheStreet listed Coinbase among notable premarket movers.",
-            "Bitcoin's move toward $50,000 supported crypto-related trading volumes.",
-            "Coinbase expanded an AI-agent prediction-market platform for eligible US users."
-          ],
-          "source": "TheStreet Pro",
-          "url": "https://pro.thestreet.com/markets/stocks/premarket"
         }
       ]
     },
     "business": {
       "label": "Business",
       "icon": "💼",
-      "subtitle": "Top corporate and economic stories",
+      "subtitle": "Corporate and economic stories",
       "articles": [
         {
-          "emoji": "🏭",
-          "title": "Congress-backed AI-chip export bill raises corporate concerns",
+          "emoji": "🧾",
+          "title": "Fed minutes headline final holiday-shortened economic week of 2026",
           "bullets": [
-            "Trump said he would sign a bill tightening restrictions on advanced chip exports to China.",
-            "The bill followed concerns that Nvidia AI chips reached China.",
-            "Trump also warned the measure could hurt US chip companies."
+            "Investors awaited minutes from the latest Federal Reserve meeting.",
+            "AP said inflation stayed above 3% across every measure.",
+            "The job market remained resilient despite slowing signs."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1"
+          "source": "AP",
+          "url": "https://apnews.com/article/7e08ac5fc9aae1319b448aaea741e803"
         },
         {
-          "emoji": "🚗",
-          "title": "Nissan resumes talks to combine with Honda, report says",
+          "emoji": "🥤",
+          "title": "Elliott presses PepsiCo for board-level changes",
           "bullets": [
-            "Bloomberg headlines cited a Financial Times report on renewed Nissan-Honda talks.",
-            "The talks concern a potential combination between the Japanese automakers.",
-            "The report appeared during a quiet holiday news period."
+            "Elliott Investment Management is pushing PepsiCo for board changes.",
+            "The activist investor has begun sounding out potential director candidates.",
+            "The campaign adds pressure on PepsiCo’s governance and strategy."
           ],
-          "source": "Bloomberg / Financial Times via Two Penguins",
-          "url": "https://twopenguins.com.au/news"
+          "source": "Yahoo Finance / Ducky Stocks",
+          "url": "https://duckystocks.ai/en/news/today/"
         },
         {
-          "emoji": "⛏️",
-          "title": "Anglo’s Chile copper mine faces extended halt",
+          "emoji": "🕶️",
+          "title": "Dutch court orders Meta to halt smart-glasses sales over privacy concerns",
           "bullets": [
-            "Bloomberg headlines said Anglo's Chile mine faces an open-ended safety halt.",
-            "Another headline said Anglo expected a 15-day additional suspension.",
-            "The halt concerns copper operations in Chile."
+            "A Dutch court ordered Meta to immediately halt smart-glasses sales in the Netherlands.",
+            "The ruling cited risks of widespread covert filming.",
+            "The decision could influence European privacy enforcement."
           ],
-          "source": "Bloomberg via Two Penguins",
-          "url": "https://twopenguins.com.au/news"
-        },
-        {
-          "emoji": "💎",
-          "title": "China lab-grown diamonds pressure global industry",
-          "bullets": [
-            "Reuters reported China's lab-grown diamond boom is squeezing the global industry.",
-            "The trend coincides with fading demand in parts of the diamond market.",
-            "The story was listed among major Reuters headlines."
-          ],
-          "source": "Reuters via Pass the News",
-          "url": "https://www.passthenews.com/newspapers-west"
+          "source": "Reuters / Gulf Times",
+          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/25/business-20261225-1-1798147500.pdf?ts=1798147500#page=4"
         },
         {
           "emoji": "🏦",
-          "title": "Banks restrict AI agents from customer financial accounts",
+          "title": "Uzbekistan advances banking reforms with potential state-bank privatizations",
           "bullets": [
-            "AP reported AI firms are building tools that act inside financial accounts.",
-            "Charles Schwab has blocked AI agents from its platforms.",
-            "Bank of America, Chase and Citi are restricting agent activity."
+            "Uzbekistan is pursuing broader economic reform under President Shavkat Mirziyoyev.",
+            "New banking plans could mark a turning point for the state-controlled sector.",
+            "The reforms aim to open more of the economy to market forces."
           ],
-          "source": "Associated Press via News Channel Nebraska",
-          "url": "https://southeast.newschannelnebraska.com/story/370539042/ap-technology-summarybrief-at-308-am-est-1"
+          "source": "Gulf Times",
+          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/26/business-20261226-1-1798233507.pdf#page=1"
+        },
+        {
+          "emoji": "🛢️",
+          "title": "Oil and inflation risks remain focus for businesses heading into year-end",
+          "bullets": [
+            "AP said tensions curtailed oil shipments through the Strait of Hormuz.",
+            "Higher global oil prices continued feeding inflation concerns.",
+            "Fed officials remained focused on returning inflation to 2%."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/7e08ac5fc9aae1319b448aaea741e803"
         }
       ]
     },
     "tech": {
       "label": "Tech",
       "icon": "💻",
-      "subtitle": "Top technology and AI stories",
+      "subtitle": "Technology and AI developments",
       "articles": [
         {
+          "emoji": "🔒",
+          "title": "AI-powered hack hits more than 50 Chinese payment firms, report says",
+          "bullets": [
+            "Caixin reported attacks on more than 50 Chinese payment institutions.",
+            "Reuters and Bloomberg cited the report on Christmas Eve cyberattacks.",
+            "Accounts were reportedly drained through bank-enterprise payment links."
+          ],
+          "source": "Reuters / Bloomberg / Caixin",
+          "url": "https://www.ceoexpress.com/rss/rsscenterfull.aspx?newsid=31&rssid=3791&tab=nc"
+        },
+        {
           "emoji": "🧠",
-          "title": "Trump to sign sweeping AI-chip export-control bill",
+          "title": "Trump AI task force tells agencies to use existing laws for oversight",
           "bullets": [
-            "The bill restricts China's access to advanced American computing chips.",
-            "Congress passed it unanimously after concerns over chip diversion.",
-            "China criticized the measure and warned of economic countermeasures."
+            "A memo directed U.S. agencies to police AI under existing laws.",
+            "The approach set no new safety rules for AI companies.",
+            "The policy drew attention from privacy and technology advocates."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1"
+          "source": "The Next Web / This Week in Tech",
+          "url": "https://twit.show/twit/"
         },
         {
-          "emoji": "🇨🇳",
-          "title": "China warns of countermeasures over US AI export controls",
+          "emoji": "📡",
+          "title": "FCC targets some connected devices with fines and possible retroactive bans",
           "bullets": [
-            "China said it may act to protect companies from US AI restrictions.",
-            "The bill targets advanced chips and chipmaking equipment access.",
-            "Beijing said the measure could disrupt global semiconductor supply chains."
+            "The FCC investigated eight products in July, according to a tech briefing.",
+            "It proposed $25,000 fines and threatened retroactive bans.",
+            "A public notice was announced on December 22."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/29ab5417399aa13a38c2d23db64baa0e"
+          "source": "This Week in Tech",
+          "url": "https://twit.show/twit/"
         },
         {
-          "emoji": "🖥️",
-          "title": "Hygon unveils high-memory Chinese AI accelerator",
+          "emoji": "⚛️",
+          "title": "Israel launches quantum-computing center for startups",
           "bullets": [
-            "Hygon introduced an AI accelerator with 288GB memory, TechRadar reported.",
-            "The company said it can support training models up to 10 trillion parameters.",
-            "The chip has reportedly only shipped as engineering samples."
+            "Israel announced a center giving startups access to advanced quantum computers.",
+            "The facility will provide research tools and technical expertise.",
+            "Officials said it helps startups test technologies without large upfront investment."
           ],
-          "source": "TechRadar",
-          "url": "https://www.techradar.com/pro/chinas-supercomputer-champion-looks-to-break-us-ai-hegemony-with-first-288gb-gpu"
+          "source": "Xinhua / Global New Light of Myanmar",
+          "url": "https://www.moi.gov.mm/nlm/sites/default/files/newspaper-pdf/2026-12/27_Dec_26_gnlm%20.pdf#page=10"
         },
         {
-          "emoji": "🏛️",
-          "title": "AI tools accelerate bill drafting in Congress",
+          "emoji": "📚",
+          "title": "Study estimates more than 128,000 AI-hallucinated citations in research databases",
           "bullets": [
-            "Axios reported Congress is seeing a sharp rise in introduced bills.",
-            "The House CAO authorized Microsoft Copilot and bought 6,000 licenses.",
-            "Axios linked AI tools to faster legislative drafting workflows."
+            "A Nature-published study examined AI-hallucinated citations in major research databases.",
+            "The study estimated 128,193 such citations in 2025.",
+            "The findings raised concerns about AI’s impact on scholarly reliability."
           ],
-          "source": "Axios",
-          "url": "https://www.axios.com"
-        },
-        {
-          "emoji": "🛰️",
-          "title": "SpaceX explains drone-speed restrictions in Ukraine",
-          "bullets": [
-            "AP reported SpaceX offered an explanation for satellite-system speed restrictions.",
-            "The restrictions affected Ukrainian drones used against Russian forces.",
-            "The item appeared in AP's latest technology summary."
-          ],
-          "source": "Associated Press via News Channel Nebraska",
-          "url": "https://southeast.newschannelnebraska.com/story/370539042/ap-technology-summarybrief-at-308-am-est-1"
+          "source": "Nature / AI.info",
+          "url": "https://ai.info/daily/2026-12-27"
         }
       ]
     }
