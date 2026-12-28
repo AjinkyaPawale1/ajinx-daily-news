@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-28",
+  "displayDate": "Monday, December 28, 2026",
+  "categories": {
+    "us": {
+      "label": "US News",
+      "icon": "🇺🇸",
+      "subtitle": "Top domestic stories from the last 1–2 days",
+      "articles": [
+        {
+          "emoji": "⚓",
+          "title": "U.S. strikes Cuban naval shipyard in major escalation",
+          "bullets": [
+            "Trump said U.S. airstrikes targeted Cuba’s drone and missile program.",
+            "AP reported Cuban officials planned a Monday news conference.",
+            "Incoming Senate Majority Leader Chuck Schumer said Congress was not consulted."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1"
+        },
+        {
+          "emoji": "💻",
+          "title": "Trump lets AI chip export-control bill become law without signature",
+          "bullets": [
+            "The bill is set to become law on January 1.",
+            "It tightens rules for advanced U.S. chip exports.",
+            "Congress passed the measure unanimously after concerns over China access."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d"
+        },
+        {
+          "emoji": "🛕",
+          "title": "Six wounded in California Sikh place-of-worship shooting",
+          "bullets": [
+            "Reuters reported six people were wounded Sunday in California.",
+            "Local sheriff’s officials described the incident as apparently targeted.",
+            "Investigators were still examining the motive."
+          ],
+          "source": "Reuters via StreetInsider",
+          "url": "https://www.streetinsider.com/Reuters/US%2Bpower%2Buse%2Bto%2Bbeat%2Brecord%2Bhighs%2Bin%2B2026%2Band%2B2027%2Bas%2BAI%2Buse%2Bsurges%2C%2BEIA%2Bsays/images/news2/267/26740975/LYNXMPEM6613B.jpg"
+        },
+        {
+          "emoji": "✈️",
+          "title": "Airlines cancel or reroute Cuba flights after U.S. strikes",
+          "bullets": [
+            "Reuters reported Lufthansa and American Airlines adjusted Cuba operations Monday.",
+            "Some carriers canceled flights or avoided Cuban airspace.",
+            "The disruption followed U.S. strikes in Havana."
+          ],
+          "source": "Reuters via StreetInsider",
+          "url": "https://www.streetinsider.com/Reuters/US%2Bpower%2Buse%2Bto%2Bbeat%2Brecord%2Bhighs%2Bin%2B2026%2Band%2B2027%2Bas%2BAI%2Buse%2Bsurges%2C%2BEIA%2Bsays/images/news2/267/26740975/LYNXMPEM6613B.jpg"
+        },
+        {
+          "emoji": "🚇",
+          "title": "Federal officials threaten New York crime intervention after subway killing",
+          "bullets": [
+            "A federal intervention threat followed a fatal subway-station beating.",
+            "The report cited Director of National Intelligence Jay Clayton.",
+            "New York officials were urged to address city crime."
+          ],
+          "source": "The Capital Examiner",
+          "url": "https://www.capitalexaminer.com/world.php"
+        }
+      ]
+    },
+    "global": {
+      "label": "Global",
+      "icon": "🌍",
+      "subtitle": "Top worldwide developments from the last 1–2 days",
+      "articles": [
+        {
+          "emoji": "🇨🇺",
+          "title": "Russia, China and U.S. allies condemn Cuba strike",
+          "bullets": [
+            "China strongly condemned the U.S. strike on Cuba.",
+            "Mexico and Germany also criticized the action, according to reports.",
+            "Cuba’s president called the attack limited but unjustified."
+          ],
+          "source": "ABC News / Reuters via NowUCCA",
+          "url": "https://nowucca.com/news/latest/"
+        },
+        {
+          "emoji": "🇷🇸",
+          "title": "Student-backed candidate claims Serbia presidential landslide",
+          "bullets": [
+            "Radomir Saičić’s camp claimed 86.6% in preliminary results.",
+            "The election followed the ouster of Aleksandar Vučić.",
+            "Official results were not yet released in the report."
+          ],
+          "source": "Associated Press via Winnipeg Free Press",
+          "url": "https://www.winnipegfreepress.com/world/2026/12/28/ap-news-in-brief-at-1204-a-m-est-544"
+        },
+        {
+          "emoji": "🦠",
+          "title": "Congo’s confirmed Ebola cases top 14,000",
+          "bullets": [
+            "A news brief reported confirmed Ebola cases exceeded 14,000.",
+            "The outbreak remained a major public-health emergency.",
+            "Authorities continued tracking confirmed infections."
+          ],
+          "source": "NowUCCA",
+          "url": "https://nowucca.com/news/latest/"
+        },
+        {
+          "emoji": "💣",
+          "title": "Pakistan funeral suicide bombing kills at least 27",
+          "bullets": [
+            "A suicide bombing hit a funeral in northwestern Pakistan.",
+            "At least 27 people were reported killed.",
+            "The attack was included in international news updates."
+          ],
+          "source": "PBS NewsHour via The Capital Examiner",
+          "url": "https://www.capitalexaminer.com/world.php"
+        },
+        {
+          "emoji": "🇧🇩",
+          "title": "Sheikh Hasina heads toward Bangladesh border from India",
+          "bullets": [
+            "Reuters-linked metadata said Hasina landed in Kolkata.",
+            "She headed toward the border after more than two years in exile.",
+            "Anti-Hasina protesters detonated crude bombs on the Bangladeshi side."
+          ],
+          "source": "Reuters via Analyzed News",
+          "url": "https://www.analyzednews.com/?category=&origin=&page=1&q=India"
+        }
+      ]
+    },
+    "india": {
+      "label": "India News",
+      "icon": "🇮🇳",
+      "subtitle": "Top India stories from the last 1–2 days",
+      "articles": [
+        {
+          "emoji": "🏦",
+          "title": "Axis Bank discloses cybersecurity incident",
+          "bullets": [
+            "Axis Bank reported a cybersecurity incident in an exchange filing.",
+            "The disclosure was flagged in Reuters-linked news metadata.",
+            "Details of operational impact were not included in the search result."
+          ],
+          "source": "Reuters via Analyzed News",
+          "url": "https://www.analyzednews.com/?category=&origin=&page=1&q=India"
+        },
+        {
+          "emoji": "💉",
+          "title": "ICMR plans lower-cost immunotherapy cancer trials",
+          "bullets": [
+            "ICMR plans trials using lower-dose immunotherapy approaches.",
+            "The effort aims to expand access to advanced cancer treatment.",
+            "The item was listed from The Indian Express front page."
+          ],
+          "source": "Indian Express via NEXT IAS",
+          "url": "https://www.nextias.com/ca/headlines-of-the-day/28-12-2026/91735/"
+        },
+        {
+          "emoji": "🌧️",
+          "title": "IMD forecasts rain and snowfall through December 28",
+          "bullets": [
+            "The IMD predicted light to moderate rain and snowfall until December 28.",
+            "Conditions were expected to improve from December 29.",
+            "Special trains continued between Srinagar, Katra and New Delhi."
+          ],
+          "source": "The Hindu",
+          "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_delhi.28_12_2026.pdf#page=14"
+        },
+        {
+          "emoji": "🏝️",
+          "title": "Congress questions Great Nicobar project approvals",
+          "bullets": [
+            "Congress accused the government of bulldozing the Nicobar project.",
+            "Jairam Ramesh sought release of a high-powered committee report.",
+            "Pawan Khera criticized the government over land and rights issues."
+          ],
+          "source": "The Hindu",
+          "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_delhi.28_12_2026.pdf#page=14"
+        },
+        {
+          "emoji": "⚖️",
+          "title": "Telangana minister questions handling of oocyte trafficking case",
+          "bullets": [
+            "Bandi Sanjay Kumar questioned the whereabouts of alleged prime accused Kiran.",
+            "He accused state leaders of shielding the accused.",
+            "The remarks came at ABVP’s national conference in Secunderabad."
+          ],
+          "source": "The Hindu",
+          "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_delhi.28_12_2026.pdf#page=14"
+        }
+      ]
+    },
+    "stocks": {
+      "label": "US Stocks",
+      "icon": "📈",
+      "subtitle": "Top U.S. market movers and themes",
+      "articles": [
+        {
+          "emoji": "📉",
+          "title": "Nasdaq futures drop as Cuba strike and chip curbs hit sentiment",
+          "bullets": [
+            "AP reported Nasdaq futures fell 1.1% early Monday.",
+            "Investors moved toward safe-haven assets after the Cuba strike.",
+            "AI-related shares were also pressured by chip-export controls."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe"
+        },
+        {
+          "emoji": "🖥️",
+          "title": "Super Micro leads large-cap premarket decliners",
+          "bullets": [
+            "Swingfolio reported SMCI fell 6.53% premarket.",
+            "The move followed a proposal to raise authorized shares.",
+            "AI hardware names broadly weakened in early trading."
+          ],
+          "source": "Swingfolio",
+          "url": "https://swingfolio.com/daily/us/2026-12-28/morning"
+        },
+        {
+          "emoji": "⛏️",
+          "title": "Rare-earth stocks jump on China export-curb concerns",
+          "bullets": [
+            "Critical Metals rose 11.90% in premarket trading, according to Swingfolio.",
+            "MP Materials gained 4.05% in the same report.",
+            "The catalyst was concern over possible Chinese export curbs."
+          ],
+          "source": "Swingfolio",
+          "url": "https://swingfolio.com/daily/us/2026-12-28/morning"
+        },
+        {
+          "emoji": "🧠",
+          "title": "Nvidia and chip stocks fall before the open",
+          "bullets": [
+            "Investing.com reported Nvidia fell 4.3% premarket.",
+            "Micron dropped 3.3%, while Intel fell 2.7%.",
+            "Chip stocks reacted to tighter AI export restrictions."
+          ],
+          "source": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498"
+        },
+        {
+          "emoji": "🪙",
+          "title": "Coinbase falls after reported Christmas Day security breach",
+          "bullets": [
+            "Coinbase fell 4.3% in premarket trading, Investing.com reported.",
+            "Attackers exploited a deposit-processing vulnerability, according to the report.",
+            "Blockchain analysts estimated about $86 million was drained."
+          ],
+          "source": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498"
+        }
+      ]
+    },
+    "business": {
+      "label": "Business",
+      "icon": "💼",
+      "subtitle": "Top corporate and economic stories",
+      "articles": [
+        {
+          "emoji": "✈️",
+          "title": "Airlines adjust Cuba service after U.S. military strikes",
+          "bullets": [
+            "Reuters reported Lufthansa and American Airlines changed Cuba operations.",
+            "Some flights were canceled or rerouted away from Cuban airspace.",
+            "The move added disruption to Cuba’s aviation market."
+          ],
+          "source": "Reuters via StreetInsider",
+          "url": "https://www.streetinsider.com/Reuters/US%2Bpower%2Buse%2Bto%2Bbeat%2Brecord%2Bhighs%2Bin%2B2026%2Band%2B2027%2Bas%2BAI%2Buse%2Bsurges%2C%2BEIA%2Bsays/images/news2/267/26740975/LYNXMPEM6613B.jpg"
+        },
+        {
+          "emoji": "🏭",
+          "title": "Singapore charges Megaspeed in Nvidia AI-chip transfer case",
+          "bullets": [
+            "Megaspeed faces charges over alleged fraudulent server transfers.",
+            "Singapore police cited 576 servers containing Nvidia advanced chips.",
+            "The case is linked to a wider U.S. investigation."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/98d10c6a918aaebd940a7efabb7768c2"
+        },
+        {
+          "emoji": "💵",
+          "title": "AI volatility prompts Asia market-stabilization measures",
+          "bullets": [
+            "AP reported regulators across Asia are trying to counter volatility.",
+            "South Korea expanded its Kospi stabilization fund.",
+            "Taiwan activated its stock stabilization fund last month."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/3e174e88e48daf3d6eea18df1e387463"
+        },
+        {
+          "emoji": "🛢️",
+          "title": "Oil stays above pre-Iran-strike levels amid geopolitical risk",
+          "bullets": [
+            "AP said Brent remained above its pre-February $72 level.",
+            "Markets reacted to the latest U.S. strike on Cuba.",
+            "Travel stocks, especially cruise lines, fell early Monday."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe"
+        },
+        {
+          "emoji": "📊",
+          "title": "No major U.S. earnings scheduled for Monday",
+          "bullets": [
+            "Kiplinger reported no noteworthy Monday earnings releases.",
+            "The week is shortened by the New Year’s Day market closure.",
+            "Several reports were scheduled later in the week."
+          ],
+          "source": "Kiplinger",
+          "url": "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks"
+        }
+      ]
+    },
+    "tech": {
+      "label": "Tech",
+      "icon": "💻",
+      "subtitle": "Top technology stories",
+      "articles": [
+        {
+          "emoji": "🔒",
+          "title": "New U.S. AI chip export curbs set to become law",
+          "bullets": [
+            "The export-controls bill becomes law January 1 without Trump’s signature.",
+            "It targets foreign-adversary access to advanced U.S. chips.",
+            "The measure followed controversy over Nvidia technology reaching China."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d"
+        },
+        {
+          "emoji": "🧾",
+          "title": "Singapore’s Megaspeed charged over Nvidia-chip server transfers",
+          "bullets": [
+            "Authorities charged Megaspeed International on Monday.",
+            "The case involves servers containing Nvidia artificial-intelligence chips.",
+            "Five individuals and seven companies have been charged in related investigations."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/98d10c6a918aaebd940a7efabb7768c2"
+        },
+        {
+          "emoji": "🌐",
+          "title": "Analysts assess global impact of U.S. chip controls",
+          "bullets": [
+            "AP said the measures affect U.S., Dutch, South Korean and Japanese suppliers.",
+            "Chinese AI developers may face short-term model-training delays.",
+            "Chinese firms are accelerating domestic AI chip development."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd"
+        },
+        {
+          "emoji": "🤖",
+          "title": "China’s MiniMax model designs 55nm AI accelerator",
+          "bullets": [
+            "Tom’s Hardware reported the design has run on FPGA systems.",
+            "The project used China-made electronic design automation tools.",
+            "The chip has not yet been built in silicon."
+          ],
+          "source": "Tom’s Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas"
+        },
+        {
+          "emoji": "🛡️",
+          "title": "Chinese state banks plan higher cybersecurity budgets",
+          "bullets": [
+            "Techmeme cited Reuters on planned 2027 cybersecurity-budget increases.",
+            "China’s largest state-owned banks may raise budgets by up to 15%.",
+            "The spending aims to counter AI-assisted hacking and upgrade encryption."
+          ],
+          "source": "Reuters via Techmeme",
+          "url": "https://www.techmeme.com/river?_bhlid=5e363c68784f52a77aaabcf580ef7d7b2cfe437e"
+        }
+      ]
+    }
+  }
+}
