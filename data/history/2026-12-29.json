@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-29",
+  "displayDate": "Tuesday, December 29, 2026",
+  "categories": {
+    "us": {
+      "label": "US News",
+      "icon": "🇺🇸",
+      "subtitle": "Top domestic stories",
+      "articles": [
+        {
+          "emoji": "🇨🇺",
+          "title": "White House faces pressure to justify U.S. strikes on Cuba",
+          "bullets": [
+            "Lawmakers demanded evidence that Cuba posed a direct threat.",
+            "Allies urged Washington to avoid further military escalation.",
+            "Trump defended the strikes and warned more action was possible."
+          ],
+          "source": "Reuters via StreetInsider",
+          "url": "https://new.streetinsider.com/Reuters/Market%2Banalysts%2Breact%2Bto%2BDemocratic%2Bsweep%2Bin%2BUS%2Bmidterms/images/news2/272/27284131/LYNXNPEMA307K.jpg"
+        },
+        {
+          "emoji": "🏛️",
+          "title": "Congressional Democrats push War Powers response after Cuba attack",
+          "bullets": [
+            "Democrats criticized the administration’s rationale for the strikes.",
+            "Some Republicans also questioned bypassing Congress on military action.",
+            "Incoming House leaders signaled health-care cuts would be an early priority."
+          ],
+          "source": "Axios",
+          "url": "https://www.axios.com/newsletters/axios-pm-3227e498-253f-4bfa-9057-8c5bfabfa9fe"
+        },
+        {
+          "emoji": "✈️",
+          "title": "Travel disruption grows after Cuba strike and FAA restrictions",
+          "bullets": [
+            "More than 700 flights were canceled Monday, according to ABC’s broadcast summary.",
+            "Airlines faced new routing concerns around Cuba-linked airspace.",
+            "Holiday travel volumes remained heavy before New Year’s Eve."
+          ],
+          "source": "ABC News / Good Morning America",
+          "url": "https://www.youtube.com/watch?v=_52O3gRW9l8"
+        },
+        {
+          "emoji": "📊",
+          "title": "FBI preliminary data shows hate-crime shifts across religious groups",
+          "bullets": [
+            "Reported anti-Muslim, anti-Sikh and anti-Latter-day Saint hate crimes rose.",
+            "Axios said national hate-crime totals declined overall in preliminary data.",
+            "The figures came from an Axios analysis of FBI data."
+          ],
+          "source": "Axios",
+          "url": "https://www.axios.com/newsletters/axios-pm-3227e498-253f-4bfa-9057-8c5bfabfa9fe"
+        },
+        {
+          "emoji": "💊",
+          "title": "Reuters reports retreat in U.S. domestic drug enforcement",
+          "bullets": [
+            "Reuters described a broad pullback in domestic drug enforcement this year.",
+            "The shift deepened after Trump returned to the White House.",
+            "The report appeared among Reuters’ top-news listings Tuesday."
+          ],
+          "source": "Reuters via StreetInsider",
+          "url": "https://www.streetinsider.com/Reuters/UK%2Btargets%2B135%2BRussian%2Bshadow%2Bfleet%2Btankers%2Bwith%2Bfresh%2Bsanctions/images/news2/250/25074671/LYNXMPEL6K0TD.jpg"
+        }
+      ]
+    },
+    "global": {
+      "label": "Global",
+      "icon": "🌍",
+      "subtitle": "Top worldwide stories",
+      "articles": [
+        {
+          "emoji": "🇨🇺",
+          "title": "World leaders criticize U.S. attack on Cuba",
+          "bullets": [
+            "AP called it the most significant U.S. action against Cuba since 1961.",
+            "China and France urged Washington to avoid further attacks.",
+            "Cuba’s president called the strikes an international crime."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/6abbc8ff56392875063e3f21aeb073dd"
+        },
+        {
+          "emoji": "🇫🇮",
+          "title": "Putin says Russian missile entered Finland by malfunction",
+          "bullets": [
+            "Putin said the missile entry last week was a technical malfunction.",
+            "He pledged steps to prevent similar incidents.",
+            "The episode heightened security concerns near Russia’s border."
+          ],
+          "source": "AP via News Channel Nebraska",
+          "url": "https://metro.newschannelnebraska.com/story/370539543/ap-news-summary-at-149-am-est"
+        },
+        {
+          "emoji": "🇧🇩",
+          "title": "Sheikh Hasina blocked from returning to Bangladesh from India",
+          "bullets": [
+            "Bangladesh’s ousted leader attempted to return from exile in India.",
+            "Authorities blocked her at the border, according to AP’s summary.",
+            "Her attempted return followed years of political upheaval."
+          ],
+          "source": "AP via News Channel Nebraska",
+          "url": "https://metro.newschannelnebraska.com/story/370539543/ap-news-summary-at-149-am-est"
+        },
+        {
+          "emoji": "🇲🇿",
+          "title": "Gunmen kill at least 34 at church in northern Mozambique",
+          "bullets": [
+            "The attack occurred in Mozambique’s Niassa province on December 20.",
+            "Aid to the Church in Need reported the casualty toll.",
+            "Reuters carried the update on Tuesday."
+          ],
+          "source": "Reuters via The Star",
+          "url": "https://d3ahdtrm1vsak0.cloudfront.net/news/world"
+        },
+        {
+          "emoji": "🏥",
+          "title": "MSF suspends work at two South Sudan clinics after armed incident",
+          "bullets": [
+            "Médecins Sans Frontières paused activities for at least six weeks.",
+            "The charity said staff members were held at gunpoint.",
+            "The suspension affects two clinics in South Sudan."
+          ],
+          "source": "Reuters via StreetInsider",
+          "url": "https://www.streetinsider.com/Reuters/UK%2Btargets%2B135%2BRussian%2Bshadow%2Bfleet%2Btankers%2Bwith%2Bfresh%2Bsanctions/images/news2/250/25074671/LYNXMPEL6K0TD.jpg"
+        }
+      ]
+    },
+    "india": {
+      "label": "India News",
+      "icon": "🇮🇳",
+      "subtitle": "Top India stories",
+      "articles": [
+        {
+          "emoji": "🚢",
+          "title": "India condemns attack on commercial vessel near Strait of Hormuz",
+          "bullets": [
+            "One Indian sailor was killed in the attack.",
+            "Sixteen other Indian seafarers were reported safe.",
+            "New Delhi condemned the targeting of the vessel."
+          ],
+          "source": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/amp"
+        },
+        {
+          "emoji": "🌫️",
+          "title": "Dense fog disrupts trains across Delhi and North India",
+          "bullets": [
+            "Several long-distance trains ran more than 100 minutes late.",
+            "IMD issued warnings across parts of North India.",
+            "Departures from New Delhi were repeatedly rescheduled."
+          ],
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/india-breaking-news-today-live-updates-29-december-2026-train-flight-delay-jaipur-child-abuse-parliament-tribal-rights-modi-rahul-gandhi-11024974/lite/"
+        },
+        {
+          "emoji": "🏔️",
+          "title": "Kashmir avalanche toll rises as snowfall paralyzes region",
+          "bullets": [
+            "Hindustan Times reported the avalanche toll rose to 23.",
+            "Heavy snow cut off villages and disrupted power.",
+            "Officials continued evacuation and recovery operations."
+          ],
+          "source": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/india-news/page-9649"
+        },
+        {
+          "emoji": "🗳️",
+          "title": "BJP names N. Biren Singh to lead Manipur election committee",
+          "bullets": [
+            "Former chief minister N. Biren Singh will chair the committee.",
+            "Sapam Ranjan Singh was appointed state party president.",
+            "The appointments come ahead of Manipur election preparations."
+          ],
+          "source": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/amp"
+        },
+        {
+          "emoji": "💻",
+          "title": "Nine Indian banks report cyber incidents in December",
+          "bullets": [
+            "Hindustan Times listed nine banks affected by cyber incidents.",
+            "Axis Bank earlier paused some digital services as a precaution.",
+            "Banks and regulators faced renewed scrutiny over cyber resilience."
+          ],
+          "source": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/india-news/page-9649"
+        }
+      ]
+    },
+    "stocks": {
+      "label": "US Stocks",
+      "icon": "📈",
+      "subtitle": "Market movers and trading themes",
+      "articles": [
+        {
+          "emoji": "📉",
+          "title": "U.S. stock futures point lower in holiday-shortened week",
+          "bullets": [
+            "Dow and Nasdaq futures slipped about 0.2%.",
+            "Travel stocks remained under pressure after U.S. strikes on Cuba.",
+            "Investors awaited Fed minutes due Wednesday."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
+        },
+        {
+          "emoji": "🧠",
+          "title": "Big Tech weighs on Wall Street after recent gains",
+          "bullets": [
+            "AP said Wall Street gave back some recent gains Monday.",
+            "Big Tech stocks were among the heaviest market drags.",
+            "Travel-related companies also declined after the Cuba strikes."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be"
+        },
+        {
+          "emoji": "⛏️",
+          "title": "Rare-earth stocks rally on fears of Chinese export retaliation",
+          "bullets": [
+            "USA Rare Earth jumped 13.1%, according to UOB’s market brief.",
+            "Critical Metals climbed 19.4% in the same session.",
+            "Investors weighed possible Chinese responses to U.S. chip limits."
+          ],
+          "source": "UOB Kay Hian / Reuters market data",
+          "url": "https://assets.uobkh.com/uploads/Wealth_Daily_20261229_14ac4fb276.pdf#page=3"
+        },
+        {
+          "emoji": "💵",
+          "title": "Dollar Tree and defensive stocks outperform in weaker market",
+          "bullets": [
+            "Dollar Tree rose 4.26% in Monday’s trading summary.",
+            "Dollar General gained 3.52%.",
+            "Consumer staples held up as broader indexes slipped."
+          ],
+          "source": "OneMoreMoney",
+          "url": "https://onemoremoney.com/onemorestock/after-the-bell-2026-12-28/"
+        },
+        {
+          "emoji": "🧬",
+          "title": "Moderna drops as investors pare positions after huge 2026 run",
+          "bullets": [
+            "Moderna fell 6.39% in Monday’s market-mover summary.",
+            "CNBC noted the stock remained up more than 600% for the year.",
+            "Analysts debated near-term sales contribution from a rare-disease treatment."
+          ],
+          "source": "OneMoreMoney / CNBC / UOB Kay Hian",
+          "url": "https://onemoremoney.com/onemorestock/after-the-bell-2026-12-28/"
+        }
+      ]
+    },
+    "business": {
+      "label": "Business",
+      "icon": "💼",
+      "subtitle": "Corporate and economic stories",
+      "articles": [
+        {
+          "emoji": "✈️",
+          "title": "American Airlines pauses Cuba flights after FAA ban",
+          "bullets": [
+            "CNBC reported the carrier paused Cuba flights until at least January 2.",
+            "The move followed restrictions after U.S. strikes on Cuba.",
+            "Jamaica warned diversions could disrupt tourism flows."
+          ],
+          "source": "CNBC via RedScroll",
+          "url": "https://redscroll.site/edition/2026-12-29"
+        },
+        {
+          "emoji": "📦",
+          "title": "U.S. goods trade deficit widens to record $162.7 billion",
+          "bullets": [
+            "The Census Bureau said the goods gap widened 8.7%.",
+            "The deficit exceeded the previous March 2025 record.",
+            "Imports remained elevated amid tariff-related trade distortions."
+          ],
+          "source": "Gulf Times / Reuters",
+          "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/29/business-20261229-1-1798492734.pdf?ts=1798492734#page=4"
+        },
+        {
+          "emoji": "🏥",
+          "title": "UnitedHealth proposes cash deal valued at up to $30 per share",
+          "bullets": [
+            "UnitedHealth proposed $28 per share in cash.",
+            "The offer includes up to $2 more for delays.",
+            "The deal details appeared in Tuesday’s market brief."
+          ],
+          "source": "UOB Kay Hian",
+          "url": "https://assets.uobkh.com/uploads/Wealth_Daily_20261229_14ac4fb276.pdf#page=3"
+        },
+        {
+          "emoji": "🛡️",
+          "title": "Cybersecurity vendor expands file-access controls for AI agents",
+          "bullets": [
+            "The company can identify suspicious activity for customers.",
+            "It can restrict files accessed by employees and automated agents.",
+            "The service targets risks from workplace AI automation."
+          ],
+          "source": "UOB Kay Hian",
+          "url": "https://assets.uobkh.com/uploads/Wealth_Daily_20261229_14ac4fb276.pdf#page=3"
+        },
+        {
+          "emoji": "🏨",
+          "title": "Shanghai becomes first mainland Chinese city above 10 million inbound visits",
+          "bullets": [
+            "Reuters reported the tourism milestone on Tuesday.",
+            "Expanded visa-free entry helped boost visits.",
+            "Shopping and social-media tourism also supported demand."
+          ],
+          "source": "Reuters via StreetInsider",
+          "url": "https://new.streetinsider.com/Reuters/Market%2Banalysts%2Breact%2Bto%2BDemocratic%2Bsweep%2Bin%2BUS%2Bmidterms/images/news2/272/27284131/LYNXNPEMA307K.jpg"
+        }
+      ]
+    },
+    "tech": {
+      "label": "Tech",
+      "icon": "🧪",
+      "subtitle": "Technology headlines",
+      "articles": [
+        {
+          "emoji": "🧩",
+          "title": "Trump lets tougher AI chip export controls become law",
+          "bullets": [
+            "The chip-export measure becomes law on January 1.",
+            "Trump said he would not sign it but would allow enactment.",
+            "Congress passed the measure unanimously after Nvidia-related scrutiny."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d"
+        },
+        {
+          "emoji": "🖥️",
+          "title": "Singapore charges Megaspeed over alleged China server shipments",
+          "bullets": [
+            "Singapore charged Megaspeed International on December 28.",
+            "Authorities alleged money laundering and export violations.",
+            "The case involves 576 servers valued at $161.84 million."
+          ],
+          "source": "ByteBrief",
+          "url": "https://bytebrief.ai/brief"
+        },
+        {
+          "emoji": "📚",
+          "title": "Springer Nature websites remain offline after cyberattack",
+          "bullets": [
+            "The publisher was hit by a cyberattack on December 24.",
+            "Systems remained offline for days, according to tech roundups.",
+            "The outage affected Springer Nature’s online services."
+          ],
+          "source": "The Verge via RedScroll / ByteBrief",
+          "url": "https://redscroll.site/edition/2026-12-29"
+        },
+        {
+          "emoji": "🤖",
+          "title": "Investors prepare for tougher test of AI trade in 2027",
+          "bullets": [
+            "Reuters said investors are looking beyond AI infrastructure winners.",
+            "Markets are focusing on companies using AI to cut costs.",
+            "Concerns include data-center spending and public backlash."
+          ],
+          "source": "Reuters via StreetInsider",
+          "url": "https://www.streetinsider.com/Reuters/Intel%27s%2Bquarterly%2Brevenue%2Btops%2Bexpectations%2Bas%2Binvestors%2Bawait%2Bnew%2BCEO/images/news2/242/24273410/LYNXNPEL0T0ZV.jpg"
+        },
+        {
+          "emoji": "💾",
+          "title": "SK Hynix starts early mass production of HBM4E memory chips",
+          "bullets": [
+            "SK Hynix announced early mass production on Sunday.",
+            "The next-generation memory targets AI computing demand.",
+            "Samsung and SK Hynix shares rose in Asian trading."
+          ],
+          "source": "AP",
+          "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
+        }
+      ]
+    }
+  }
+}
