@@ -1,376 +1,376 @@
 {
-  "date": "2026-12-30",
-  "displayDate": "Wednesday, December 30, 2026",
+  "date": "2026-12-31",
+  "displayDate": "Thursday, December 31, 2026",
   "categories": {
     "us": {
       "label": "US News",
       "icon": "🇺🇸",
-      "subtitle": "Top domestic stories from the last 1–2 days",
+      "subtitle": "Top domestic headlines from the last 1–2 days",
       "articles": [
         {
-          "emoji": "🇨🇺",
-          "title": "US faces UN criticism after strikes on Cuba",
+          "emoji": "🚗",
+          "title": "Trump signs 15-year ban on Chinese autos entering US market",
           "bullets": [
-            "The Security Council met after US airstrikes on Cuban military targets.",
-            "Cuba denied posing a direct threat to the US homeland.",
-            "Trump defended the strikes and left open further action."
+            "The Connected Vehicle Security Act passed Congress with bipartisan support in December.",
+            "The ban blocks Chinese vehicles from the US for at least 15 years.",
+            "China accused Washington of weaponizing trade and overstretching national security claims."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895"
-        },
-        {
-          "emoji": "⚖️",
-          "title": "Judge questions paid early access to Trump’s Truth Social posts",
-          "bullets": [
-            "A federal judge criticized paid early access to Trump’s platform posts.",
-            "AP said Wall Street firms could receive market-moving posts before the public.",
-            "The ruling raised constitutional and market-fairness concerns."
-          ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad"
-        },
-        {
-          "emoji": "🌨️",
-          "title": "Winter storm threatens California New Year’s events",
-          "bullets": [
-            "AP listed a major winter storm among Wednesday’s top US stories.",
-            "The storm threatened New Year’s celebrations in California.",
-            "Officials monitored travel and public-event disruptions."
-          ],
-          "source": "Associated Press",
-          "url": "https://www.youtube.com/watch?v=C_FRPYD0rOg"
-        },
-        {
-          "emoji": "👮",
-          "title": "Oregon police say woman killed by officer was unarmed",
-          "bullets": [
-            "Oregon State Police said Katie Timmerman was unarmed when shot.",
-            "The shooting happened December 15 in a grocery store parking lot.",
-            "NPR reported the update in its early Wednesday news briefing."
-          ],
-          "source": "NPR",
-          "url": "https://podscan.fm/podcasts/npr-news-now-7/episodes/3am-et-december-30-the-latest-headlines-from-npr-1"
+          "source": "AP",
+          "url": "https://apnews.com/article/c5a9fdb08871ad61013e6ed2a78d191d"
         },
         {
           "emoji": "🏛️",
-          "title": "House Democrats prepare Medicaid reversal as first priority",
+          "title": "Trump-aligned commission moves to fast-track Washington public-space projects",
           "bullets": [
-            "Incoming Speaker Hakeem Jeffries outlined Democrats’ first House priority.",
-            "He said Democrats would move to reverse Medicaid cuts.",
-            "The new House majority takes control in early January."
+            "The National Capital Planning Commission scheduled a special New Year’s Eve meeting.",
+            "D.C. officials say the timing comes before Democrats gain more panel influence.",
+            "Several Trump-backed landmark projects are expected to be considered quickly."
           ],
-          "source": "Axios",
-          "url": "https://www.axios.com/newsletters/axios-pm-3227e498-253f-4bfa-9057-8c5bfabfa9fe"
+          "source": "Reuters via Devdiscourse",
+          "url": "https://www.devdiscourse.com/article/international/4027564-reuters-us-domestic-news-summary"
+        },
+        {
+          "emoji": "💸",
+          "title": "Trump orders restrictions on US money transfers to Somalia",
+          "bullets": [
+            "The order restricts money transfers from or through the United States to Somalia.",
+            "The White House cited concerns about funds reaching al-Shabaab.",
+            "Exceptions remain for certain permitted activities."
+          ],
+          "source": "Tangent Daily",
+          "url": "https://tangent.rocks/news/"
+        },
+        {
+          "emoji": "⚖️",
+          "title": "Judge limits prosecution bid for psychiatric exam in Lindsay Clancy retrial",
+          "bullets": [
+            "Prosecutors sought another psychiatric examination before Clancy’s second trial.",
+            "A Massachusetts judge declined to allow the request for now.",
+            "Her first trial ended in a mistrial after jurors deadlocked."
+          ],
+          "source": "Reuters via Devdiscourse",
+          "url": "https://www.devdiscourse.com/article/international/4027564-reuters-us-domestic-news-summary"
+        },
+        {
+          "emoji": "🌧️",
+          "title": "Major winter storm threatens Southern California holiday events",
+          "bullets": [
+            "A powerful storm system was forecast to hit Los Angeles around New Year’s.",
+            "Northern California had already seen heavy impacts from the system.",
+            "Organizers were assessing whether New Year’s Day events could proceed."
+          ],
+          "source": "ABC News",
+          "url": "https://www.youtube.com/watch?v=wiZH-LVSH00"
         }
       ]
     },
     "global": {
       "label": "Global",
       "icon": "🌍",
-      "subtitle": "Top worldwide stories from the last 1–2 days",
+      "subtitle": "Major worldwide developments from the last 1–2 days",
       "articles": [
         {
-          "emoji": "☢️",
-          "title": "Kim Jong Un vows to expand North Korea’s nuclear forces",
+          "emoji": "🕊️",
+          "title": "Russia and Ukraine begin 48-hour New Year ceasefire and prisoner swap",
           "bullets": [
-            "Kim cited an international order destabilized by the United States.",
-            "He pledged to further expand North Korea’s nuclear forces.",
-            "State media said he emphasized North Korea’s nuclear-state status."
+            "The ceasefire began Thursday to mark the New Year holiday.",
+            "Both sides exchanged hundreds of prisoners through an operation in Belarus.",
+            "Another holiday ceasefire is planned for Orthodox Christmas."
           ],
-          "source": "Associated Press",
-          "url": "https://central.newschannelnebraska.com/story/370539822/ap-news-summary-at-139-am-est"
+          "source": "AP",
+          "url": "https://apnews.com/article/bd174b4676c52a669054ea42af13f14a"
         },
         {
-          "emoji": "🛢️",
-          "title": "Houthi-linked tensions hit Saudi refinery area, crew reported safe",
+          "emoji": "🇨🇺",
+          "title": "Global criticism grows after US strikes on Cuba",
           "bullets": [
-            "Maritime authorities said a tanker was struck near a Saudi refinery.",
-            "The crew was reported safe after the incident.",
-            "Houthis threatened nearby ports amid regional tensions."
+            "China joined international condemnation of the US attack on Cuba.",
+            "Trump said the strikes were partly aimed at countering communism in the hemisphere.",
+            "Video showed damage from the strikes in Havana."
           ],
-          "source": "Reuters / Ballot Desk roundup",
-          "url": "https://www.youtube.com/watch?v=tV2mKtV6szQ"
+          "source": "Reuters via Devdiscourse / ABC News",
+          "url": "https://www.devdiscourse.com/article/international/4027564-reuters-us-domestic-news-summary"
         },
         {
-          "emoji": "🇺🇦",
-          "title": "Russia launches large missile and drone attack on Ukraine",
+          "emoji": "⚓",
+          "title": "Tensions rise near Strait of Hormuz after mine strikes",
           "bullets": [
-            "Ukraine reported about 55 missiles and nearly 350 drones overnight.",
-            "President Volodymyr Zelenskiy announced the figures Wednesday.",
-            "The winter attack targeted power and heating infrastructure."
+            "BBC reported mine strikes amid heightened US-Iran military tensions.",
+            "The Strait of Hormuz remains a critical global energy route.",
+            "The incidents followed months of regional military escalation."
           ],
-          "source": "Reuters / RealFeed",
-          "url": "https://realfeed.in/hourly-brief-wed-30-dec-5-45-pm-ist/"
+          "source": "BBC World Service via Podscan",
+          "url": "https://podscan.fm/podcasts/bbc-news/episodes/31122026-1201-gmt"
         },
         {
-          "emoji": "🚢",
-          "title": "China conducts patrols around disputed Scarborough Shoal",
+          "emoji": "🇸🇩",
+          "title": "Drone attack in Sudan kills cameraman, BBC bulletin reports",
           "bullets": [
-            "Beijing announced naval and air patrols in the South China Sea.",
-            "The patrols focused on the disputed Scarborough Shoal.",
-            "The move added to regional maritime tensions."
+            "A cameraman named Al-Tayeb Hassan was reported killed in Gedaref.",
+            "Colleagues described the attack as coordinated drone strikes on a hotel.",
+            "The incident came amid continuing violence in Sudan."
           ],
-          "source": "Reuters / Ballot Desk roundup",
-          "url": "https://www.youtube.com/watch?v=tV2mKtV6szQ"
+          "source": "BBC World Service via Podscan",
+          "url": "https://podscan.fm/podcasts/bbc-news/episodes/31122026-1201-gmt"
         },
         {
-          "emoji": "🇧🇩",
-          "title": "Bangladesh launches security operation after Hasina border episode",
+          "emoji": "🛒",
+          "title": "Woolworths expects January recovery after cyberattacks disrupt sales",
           "bullets": [
-            "Bangladesh began a nationwide security operation late Tuesday.",
-            "The move followed Sheikh Hasina’s failed return from India.",
-            "Police said more details would be provided at headquarters."
+            "Australia’s largest supermarket chain said online services should resume in January.",
+            "The attacks reduced sales by about AU$1 billion since early December.",
+            "Critical systems and core cloud infrastructure were again operational."
           ],
-          "source": "Reuters / RealFeed",
-          "url": "https://realfeed.in/hourly-brief-wed-30-dec-5-45-pm-ist/"
+          "source": "AP",
+          "url": "https://apnews.com/article/2e6957c3859ccddcdff5d13004335ba8"
         }
       ]
     },
     "india": {
       "label": "India News",
       "icon": "🇮🇳",
-      "subtitle": "Top India stories from the last 1–2 days",
+      "subtitle": "Top India headlines from the last 1–2 days",
       "articles": [
         {
-          "emoji": "🛡️",
-          "title": "RBI asks banks to simulate AI-era cyberattack scenarios",
+          "emoji": "🗳️",
+          "title": "Government forms Delimitation Commission to redraw electoral boundaries",
           "bullets": [
-            "India’s central bank asked banks to test cyberattack and fraud scenarios.",
-            "The exercise covers more than two dozen threat simulations.",
-            "Officials cited rising AI-powered threats against financial firms."
+            "Retired Supreme Court judge Satish Chandra Sharma will chair the commission.",
+            "Chief Election Commissioner Gyanesh Kumar is also a member.",
+            "The commission is tasked with redrawing boundaries by December 2028."
           ],
-          "source": "Reuters / Analyzed News",
-          "url": "https://www.analyzednews.com/?category=&origin=&page=1&q=India"
+          "source": "The Indian Express / PTI via NEXT IAS and Tabla",
+          "url": "https://www.nextias.com/ca/headlines-of-the-day/31-12-2026/91949"
         },
         {
           "emoji": "🏦",
-          "title": "Jio Financial reports cyber incident at payments bank unit",
+          "title": "RBI asks banks to simulate cyberattack and fraud scenarios",
           "bullets": [
-            "Jio Financial Services reported a cyber incident at its payments bank unit.",
-            "The disclosure came amid broader scrutiny of financial-sector cyber risks.",
-            "Reuters listed the incident in Wednesday’s India business updates."
+            "The central bank directed banks to test more than two dozen threat scenarios.",
+            "The exercise reflects concern over AI-powered cyber and fraud risks.",
+            "Reuters reported the instruction to RBI-regulated entities."
           ],
-          "source": "Reuters / StreetInsider",
-          "url": "https://new.streetinsider.com/Reuters/Qatar%2Bsays%2Bits%2Bmediation%2Befforts%2Bbetween%2BUS%2Band%2BIran%2Bcontinue%2Bto%2Bprevent%2Bescalation/images/news2/273/27309224/LYNXNPEMA603Z.jpg"
+          "source": "Reuters via Tabla",
+          "url": "https://www.tabla.com.sg/news/india/india-2-minutes-week-jan-1"
         },
         {
-          "emoji": "🏭",
-          "title": "Vedanta targets $50 billion revenue within two years",
+          "emoji": "❄️",
+          "title": "Avalanche deaths rise as severe winter weather hits northern India",
           "bullets": [
-            "Vedanta set a $50 billion revenue target for the next two years.",
-            "The group also targeted $20 billion in profits.",
-            "The metals-to-oil conglomerate framed it as a new growth phase."
+            "Four Indian soldiers were killed in an avalanche in Kashmir’s Kupwara district.",
+            "Severe winter weather has killed 13 people since December 25.",
+            "Cold conditions disrupted New Year plans across northern India."
           ],
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/india/indias-vedanta-group-targets-50-billion-revenue-20-billion-profit-over-next-two-2026-12-30/"
+          "source": "AFP via Tabla",
+          "url": "https://www.tabla.com.sg/news/india/india-2-minutes-week-jan-1"
         },
         {
-          "emoji": "🚄",
-          "title": "Lok Sabha passes Railways Amendment Bill for high-speed rail",
+          "emoji": "🏛️",
+          "title": "Parliament Winter Session ends with high productivity figures",
           "bullets": [
-            "The Lok Sabha passed the Railways Amendment Bill by voice vote.",
-            "The bill creates a legal framework for high-speed rail.",
-            "Ashwini Vaishnaw said it does not privatize the corridor."
+            "Lok Sabha recorded 141% productivity during the Winter Session.",
+            "Rajya Sabha recorded 119% productivity, according to listed reports.",
+            "Debates included tribal rights, labour issues and other national matters."
           ],
-          "source": "The Hindu / RealFeed",
-          "url": "https://realfeed.in/hourly-brief-wed-30-dec-1-45-am-ist/"
+          "source": "The Hindu / PIB via NEXT IAS",
+          "url": "https://www.nextias.com/ca/headlines-of-the-day/31-12-2026/91949"
         },
         {
-          "emoji": "🌾",
-          "title": "India warns El Niño may stress wheat, mustard and lentils",
+          "emoji": "🤝",
+          "title": "India-US interim trade deal excludes clawback terms",
           "bullets": [
-            "Very strong El Niño conditions are expected into March–May 2027.",
-            "The government said key winter crops face weather stress.",
-            "Reservoir storage was tracked by the Central Water Commission."
+            "Reports said the interim trade deal contains no clawback provisions.",
+            "Prime Minister Narendra Modi asked ministers to publicize recent trade-deal benefits.",
+            "The issue appeared in national political and economic coverage."
           ],
-          "source": "The Economic Times / RealFeed",
-          "url": "https://realfeed.in/hourly-brief-wed-30-dec-12-45-pm-ist/"
+          "source": "The Hindu / Indian Express via NEXT IAS",
+          "url": "https://www.nextias.com/ca/headlines-of-the-day/31-12-2026/91949"
         }
       ]
     },
     "stocks": {
       "label": "US Stocks",
       "icon": "📈",
-      "subtitle": "Top US market movers from the last 1–2 days",
+      "subtitle": "Key US market movers and trading themes",
       "articles": [
         {
-          "emoji": "💉",
-          "title": "Moderna rises after favorable vaccine patent ruling",
+          "emoji": "📉",
+          "title": "S&P 500 heads for longest monthly losing streak since 2011",
           "bullets": [
-            "Moderna climbed 6.9%, the top S&P 500 gainer Tuesday.",
-            "Reports linked the move to a COVID vaccine patent case.",
-            "Arbutus fell after the same legal development."
+            "US markets pointed lower before Thursday’s open.",
+            "The S&P 500 was on track for a fourth straight monthly decline.",
+            "Technology and travel shares weighed on broader indexes."
           ],
-          "source": "Associated Press / OneMoreMoney",
-          "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
+          "source": "AP",
+          "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
         },
         {
-          "emoji": "🔐",
-          "title": "Cybersecurity stocks climb after breach concerns",
+          "emoji": "🧑‍💻",
+          "title": "Cybersecurity stocks rally after Google Gemini code theft",
           "bullets": [
-            "CrowdStrike and Palo Alto Networks rose 3.7% premarket Wednesday.",
-            "Fortinet added 3.8% in premarket trading.",
-            "Reuters cited concerns over stolen AI code and cyberweapons."
+            "Cybersecurity shares advanced following Google’s disclosed AI-code intrusion.",
+            "AP cited gains in cyber and related companies during Wednesday trading.",
+            "The move contrasted with broader technology weakness."
           ],
-          "source": "Reuters / StreetInsider",
-          "url": "https://new.streetinsider.com/Reuters/Wall%2BSt%2Bfutures%2Bsubdued%2Bas%2BAI%2Bjitters%2Bpersist%3B%2BFed%2Bminutes%2Bon%2Btap/27525025.html"
+          "source": "AP",
+          "url": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad"
         },
         {
-          "emoji": "🧊",
-          "title": "IonQ jumps ahead of S&P MidCap 400 inclusion",
+          "emoji": "👻",
+          "title": "Snap shares rise after $350 million state settlement",
           "bullets": [
-            "IonQ rose 8.39% in Tuesday trading.",
-            "S&P Dow Jones Indices said it will join the S&P MidCap 400.",
-            "The change is scheduled before trading opens January 4."
+            "Snap agreed to settle claims brought by dozens of states.",
+            "The claims alleged Snapchat used addictive features harmful to children.",
+            "AP reported Snap shares climbed 5.7% after the agreement."
           ],
-          "source": "StockTitan / S&P Dow Jones Indices",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+          "source": "AP",
+          "url": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad"
         },
         {
-          "emoji": "🚢",
-          "title": "Cruise stocks sink after US strikes on Cuba",
+          "emoji": "🟠",
+          "title": "Copper futures jump after surprise US tariff announcement",
           "bullets": [
-            "Major cruise operators declined after the US strike on Cuba.",
-            "Axios cited Royal Caribbean, Viking, Carnival and Norwegian Cruise Line.",
-            "Investors weighed Caribbean travel and geopolitical risk."
+            "Copper futures surged about 8%, according to AP’s market report.",
+            "Trump announced new tariffs on refined copper imports late Wednesday.",
+            "The move surprised markets during thin holiday trading."
           ],
-          "source": "Axios",
-          "url": "https://www.axios.com/2026/12/29/cruise-line-cuba"
+          "source": "AP",
+          "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
         },
         {
-          "emoji": "🤖",
-          "title": "Big Tech pullback weighs on Nasdaq and S&P 500",
+          "emoji": "₿",
+          "title": "Bitcoin rises Thursday but remains sharply lower for 2026",
           "bullets": [
-            "The Nasdaq fell 0.6% Tuesday to 24,936.33.",
-            "The S&P 500 declined 0.5%, with 58% of components lower.",
-            "AP said highly valued tech shares were heavy market weights."
+            "Bitcoin was up sharply in Thursday trading, AP reported.",
+            "It remained down nearly 42% for the year.",
+            "The decline would be its steepest annual drop since 2022."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/a258be904578b15928e8122c9aebd531"
+          "source": "AP",
+          "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
         }
       ]
     },
     "business": {
       "label": "Business",
       "icon": "💼",
-      "subtitle": "Top corporate and economy stories from the last 1–2 days",
+      "subtitle": "Corporate and economic stories shaping markets",
       "articles": [
         {
-          "emoji": "🍼",
-          "title": "Reckitt to pay up to $425 million in baby-formula settlement",
+          "emoji": "🚙",
+          "title": "Chinese auto ban hands win to US automakers",
           "bullets": [
-            "Reckitt agreed to pay up to $425 million.",
-            "The settlement covers more than 15,000 US baby-formula claims.",
-            "Reuters listed the agreement in Wednesday corporate news."
+            "Trump signed legislation banning Chinese vehicles from the US for at least 15 years.",
+            "The measure benefits domestic automakers facing fast-growing Chinese competition.",
+            "China said the law violates market-economy principles."
           ],
-          "source": "Reuters / StreetInsider",
-          "url": "https://www.streetinsider.com/Reuters/Stocks%2Bmixed%2Bbut%2Bworld%2Bindex%2Bhits%2Brecord%2Bhigh%3B%2BTreasury%2Byields%2Bfall/x"
+          "source": "AP",
+          "url": "https://apnews.com/article/c5a9fdb08871ad61013e6ed2a78d191d"
         },
         {
-          "emoji": "🖥️",
-          "title": "RS Group warns cyber incident will hit profit and sales",
+          "emoji": "📱",
+          "title": "Snap agrees to $350 million settlement over youth-safety claims",
           "bullets": [
-            "UK industrial supplier RS Group reported a cybersecurity incident.",
-            "The company expects profit and sales to be affected.",
-            "Reuters carried the update Wednesday morning."
+            "A bipartisan group of attorneys general brought claims against Snap.",
+            "The settlement concerns allegations about addictive features affecting children.",
+            "Meta welcomed Snap’s move toward common teen-safety standards."
           ],
-          "source": "Reuters / StreetInsider",
-          "url": "https://www.streetinsider.com/Reuters/Stocks%2Bmixed%2Bbut%2Bworld%2Bindex%2Bhits%2Brecord%2Bhigh%3B%2BTreasury%2Byields%2Bfall/x"
+          "source": "Axios / AP",
+          "url": "https://www.axios.com/newsletters/axios-pm-fc9fda64-35a0-4d75-b070-0ced5894a5c1"
         },
         {
-          "emoji": "💵",
-          "title": "US goods trade deficit widens to record level",
+          "emoji": "🏈",
+          "title": "Netflix sets streaming NFL record with Bills-Broncos Christmas game",
           "bullets": [
-            "The goods trade gap widened 8.7% in the latest data.",
-            "The deficit reached $162.7 billion, above a March 2025 record.",
-            "Imports remained elevated after earlier tariff-related stocking."
+            "Buffalo’s 24-20 win over Denver averaged 36 million US viewers.",
+            "The game became the most-streamed NFL game in US history.",
+            "Netflix said viewers in nearly 200 countries watched its Christmas games."
           ],
-          "source": "Reuters / KFH Treasury",
-          "url": "https://www.kfh.com/dam/jcr%3A61aedb5d-0d06-4826-a709-084763b60d32/KFH%20Daily_2026.12.30.pdf#page=6"
+          "source": "AP",
+          "url": "https://apnews.com/article/fefd92abee7c29ea0a2c77b81c14363b"
         },
         {
-          "emoji": "🏭",
-          "title": "China factory sector expected to extend December decline",
+          "emoji": "🛍️",
+          "title": "Woolworths cyberattacks erase about $647 million in sales",
           "bullets": [
-            "A Reuters poll expected China’s factory sector to keep contracting.",
-            "The report was listed in Wednesday global business updates.",
-            "Investors watched upcoming China PMI data for confirmation."
+            "The Australian retailer said December cyberattacks reduced sales by AU$1 billion.",
+            "Online shopping and delivery services are expected to resume in January.",
+            "The company said critical systems were again operational."
           ],
-          "source": "Reuters / StreetInsider",
-          "url": "https://www.streetinsider.com/Reuters/Stocks%2Bmixed%2Bbut%2Bworld%2Bindex%2Bhits%2Brecord%2Bhigh%3B%2BTreasury%2Byields%2Bfall/x"
+          "source": "AP",
+          "url": "https://apnews.com/article/2e6957c3859ccddcdff5d13004335ba8"
         },
         {
-          "emoji": "🛢️",
-          "title": "Oil falls despite Houthi strikes and US-Cuba tensions",
+          "emoji": "🏦",
+          "title": "Yes Bank shares tumble after proposed $7.5 billion SMBC deal",
           "bullets": [
-            "Oil prices fell more than 1% Wednesday.",
-            "Markets shrugged off Houthi strikes in Saudi Arabia and Cuba tensions.",
-            "A rise in US crude stockpiles pressured prices."
+            "Yes Bank shares fell more than 8% on Thursday.",
+            "The deal could hand control to Japan’s Sumitomo Mitsui Banking Corp.",
+            "Investors reacted to dilution concerns from the planned share expansion."
           ],
-          "source": "Reuters / KFH Treasury",
-          "url": "https://www.kfh.com/dam/jcr%3A61aedb5d-0d06-4826-a709-084763b60d32/KFH%20Daily_2026.12.30.pdf#page=6"
+          "source": "Reuters via Analyzed News",
+          "url": "https://www.reuters.com/world/india/indias-yes-bank-shares-drop-after-75-billion-smbc-deal-sparks-dilution-concerns-2026-12-31/"
         }
       ]
     },
     "tech": {
       "label": "Tech",
       "icon": "💻",
-      "subtitle": "Top technology stories from the last 1–2 days",
+      "subtitle": "Top technology and cybersecurity stories",
       "articles": [
         {
           "emoji": "🤖",
-          "title": "Top AI CEOs set to testify before Congress in February",
+          "title": "Google says hacker stole Gemini 4 AI model code over Christmas",
           "bullets": [
-            "CEOs of leading AI companies will testify before a House panel.",
-            "OpenAI, Anthropic, Google and Meta leaders are among expected witnesses.",
-            "The hearing follows rising AI security and regulation concerns."
+            "Google said code was taken from Gemini 4 models during a Christmas intrusion.",
+            "The attacker exploited a vulnerability involving an employee credential.",
+            "Google said it saw no sign of model tampering or customer-data access."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/b4fd384c4003a33f806ebacef25f53f0"
+          "source": "AP",
+          "url": "https://apnews.com/article/a51f30e04f8287febea1b03cefcbf938"
         },
         {
-          "emoji": "🧩",
-          "title": "New US chip export curbs threaten China AI supply chains",
+          "emoji": "🕵️",
+          "title": "AP investigation shows AI powering Cambodian scam operations",
           "bullets": [
-            "New controls on US chip exports are due to take effect soon.",
-            "The rules could disrupt semiconductor supply chains and China AI development.",
-            "Analysts said China may accelerate domestic self-reliance."
+            "AP analyzed a scammer’s drive containing more than 250,000 files.",
+            "The files showed scripts, stolen media and AI tools used in fraud operations.",
+            "Meta said it removed 17.7 million scam-center-linked accounts since January 2025."
           ],
-          "source": "Associated Press",
-          "url": "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd"
+          "source": "AP",
+          "url": "https://apnews.com/article/b1d2677a2f4d23a78653bc71b4aebb95"
         },
         {
-          "emoji": "🔒",
-          "title": "AI-code breach fears lift cybersecurity shares",
+          "emoji": "💬",
+          "title": "ChatGPT helped trafficking victim seek help from Cambodian scam compound",
           "bullets": [
-            "Cybersecurity stocks rose in premarket trading Wednesday.",
-            "Reports cited concern that stolen AI code could enable cyberweapons.",
-            "CrowdStrike, Palo Alto Networks and Fortinet were among gainers."
+            "AP reported Cheng was trapped in a scam compound and used ChatGPT for help.",
+            "The case illustrates technology’s role in both fraud and victim assistance.",
+            "UN and Interpol estimates say hundreds of thousands are affected globally."
           ],
-          "source": "StockTitan / Seeking Alpha",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+          "source": "AP",
+          "url": "https://apnews.com/article/518b7dad9009e992d5f9df55733250d1"
         },
         {
-          "emoji": "📱",
-          "title": "India to require SIM binding for new messaging-app accounts",
+          "emoji": "🔐",
+          "title": "Google rolls out encryption-related safeguards for Gemini prompts",
           "bullets": [
-            "New messaging-app accounts must use SIM binding from January 1, 2027.",
-            "The rule was reported by The Hindu BusinessLine.",
-            "It is part of India’s telecom and fraud-control measures."
+            "Google said new safeguards target AI misuse against cryptographic systems.",
+            "The company warned some legitimate prompts may be refused unnecessarily.",
+            "The move followed discussions with defenders and the US government."
           ],
-          "source": "The Hindu BusinessLine / RealFeed",
-          "url": "https://realfeed.in/hourly-brief-wed-30-dec-5-45-pm-ist/"
+          "source": "Tom’s Guide",
+          "url": "https://www.tomsguide.com/ai/google-warns-gemini-may-start-refusing-some-prompts-as-new-encryption-guardrails-roll-out"
         },
         {
-          "emoji": "📰",
-          "title": "Axios CEO says AI is reshaping local-news economics",
+          "emoji": "📵",
+          "title": "Greece to begin nationwide social media ban for children under 15",
           "bullets": [
-            "Axios described using AI to assemble, distribute and support local journalism.",
-            "The company said AI helped cut costs for local newsrooms.",
-            "The article also called for regulation to reduce AI harms."
+            "Children under 15 will be barred from social media accounts starting January 1.",
+            "Axios reported Greece is the first EU country to implement such a national ban.",
+            "The measure is part of wider concern about teen safety online."
           ],
-          "source": "The Atlantic",
-          "url": "https://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964/?utm_source=openai"
+          "source": "Axios",
+          "url": "https://www.axios.com/newsletters/axios-pm-fc9fda64-35a0-4d75-b070-0ced5894a5c1"
         }
       ]
     }
